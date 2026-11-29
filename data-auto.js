@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-29T06:00:03.559Z",
+ "updated": "2026-11-29T08:30:04.271Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T06:00:03.559Z"
+   "at": "2026-11-29T08:30:04.271Z"
   },
   "fbl": {
    "standings": [
@@ -1061,7 +1061,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T06:00:03.559Z"
+   "at": "2026-11-29T08:30:04.271Z"
   },
   "cup": {
    "standings": [],
@@ -1092,7 +1092,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T06:00:03.559Z"
+   "at": "2026-11-29T08:30:04.271Z"
   }
  },
  "telegram": {
@@ -2185,7 +2185,7 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-11-29T06:00:03.559Z"
+  "at": "2026-11-29T08:30:04.271Z"
  },
  "vk": {
   "posts": [
@@ -2263,7 +2263,7 @@ const AUTO = {
     "text": "ГУФСИН - САДОВОД",
     "photos": [],
     "video": {
-     "title": "ГУФСИН - САДОВОД",
+     "title": "ГУФСИН - ФК САДОВОД. 4 тур 1 лиги города Красноярска по футзалу",
      "image": "https://sun9-45.userapi.com/impg/vQjoNovKDn04fso7f_3wqFb28V9qEAG8MkFUJg/XrGiAilSvts.jpg?size=800x450&quality=95&keep_aspect_ratio=1&background=000000&sign=fd30b0e5982a6e8d2a55c94bef1ae022&type=video_thumb",
      "clip": false,
      "link": "https://vk.ru/video-218166313_456239655"
@@ -2869,7 +2869,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-29T06:00:03.559Z",
+  "at": "2026-11-29T08:30:04.271Z",
   "via": "widget"
  }
 };
