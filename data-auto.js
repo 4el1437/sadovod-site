@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-29T01:50:04.491Z",
+ "updated": "2026-11-29T02:10:04.103Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T01:50:04.491Z"
+   "at": "2026-11-29T02:10:04.103Z"
   },
   "fbl": {
    "standings": [
@@ -245,6 +245,16 @@ const AUTO = {
      "pts": 13
     },
     {
+     "team": "ВИТЭН",
+     "p": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 56,
+     "ga": 25,
+     "pts": 12
+    },
+    {
      "team": "ПОБЕДА",
      "p": 3,
      "w": 3,
@@ -252,16 +262,6 @@ const AUTO = {
      "l": 0,
      "gf": 44,
      "ga": 8,
-     "pts": 9
-    },
-    {
-     "team": "ВИТЭН",
-     "p": 4,
-     "w": 3,
-     "d": 0,
-     "l": 1,
-     "gf": 42,
-     "ga": 22,
      "pts": 9
     },
     {
@@ -276,12 +276,12 @@ const AUTO = {
     },
     {
      "team": "КФСПбГУГА",
-     "p": 5,
+     "p": 6,
      "w": 3,
      "d": 0,
-     "l": 2,
-     "gf": 34,
-     "ga": 33,
+     "l": 3,
+     "gf": 37,
+     "ga": 47,
      "pts": 9
     },
     {
@@ -1061,7 +1061,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T01:50:04.491Z"
+   "at": "2026-11-29T02:10:04.103Z"
   },
   "cup": {
    "standings": [],
@@ -1092,7 +1092,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T01:50:04.491Z"
+   "at": "2026-11-29T02:10:04.103Z"
   }
  },
  "telegram": {
@@ -2184,8 +2184,9 @@ const AUTO = {
     "finished": false
    }
   ],
-  "ok": true,
-  "at": "2026-11-29T01:50:04.491Z"
+  "ok": false,
+  "at": "2026-11-29T01:50:04.491Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2193\ncurl: (28) Connection timed out after 15001 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -2869,7 +2870,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-29T01:50:04.491Z",
+  "at": "2026-11-29T02:10:04.103Z",
   "via": "widget"
  }
 };
