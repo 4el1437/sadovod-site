@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-29T13:20:04.000Z",
+ "updated": "2026-11-29T13:30:03.824Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T13:20:04.000Z"
+   "at": "2026-11-29T13:30:03.824Z"
   },
   "fbl": {
    "standings": [
@@ -1061,7 +1061,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T13:20:04.000Z"
+   "at": "2026-11-29T13:30:03.824Z"
   },
   "cup": {
    "standings": [],
@@ -1092,7 +1092,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T13:20:04.000Z"
+   "at": "2026-11-29T13:30:03.824Z"
   }
  },
  "telegram": {
@@ -2260,10 +2260,24 @@ const AUTO = {
       "opp": true,
       "post": 2233,
       "at": "2026-11-29T13:14:07+00:00"
+     },
+     {
+      "score": "10:5",
+      "scorer": "Андрей Суздаль",
+      "assist": "Анатолий Антропов",
+      "post": 2234,
+      "at": "2026-11-29T13:20:49+00:00"
+     },
+     {
+      "score": "11:5",
+      "scorer": "Андрей Пикалов",
+      "assist": "Василий Прокофьев",
+      "post": 2235,
+      "at": "2026-11-29T13:20:49+00:00"
      }
     ],
     "score": [
-     9,
+     11,
      5
     ],
     "date": "2026-11-29",
@@ -2276,7 +2290,8 @@ const AUTO = {
      "photo": "https://cdn4.telesco.pe/file/PR23cv8j5jGJ49hWoxsR5geuRHceynRwpq8z2skWkojMuwFJ5vkQTYsptQHr7vdj0v9VWW41KI0Ktj8AuD4yDC65_dWzf0fqiqV_m1ZTUVqoO7sPtnkgowUfQNJ0Jd2wLINMmAcwUj6CBPmqrieLbt6YeqFfVljsLs1dU-UQA6xfRSht5GNRIC6ayBG1S53RdHABhLrj6ABAca32XX4xNPDRWq_gVkehWBG5B3D3edmba8pCTTU-FjunjUJ-GteWDxKZhAx8uVzc241nWvVCGCWf7OZjcq0F29UtcjsBcBAYoxKhHIBSrHd4NU6Fc-LVPVyWioMUjKx7BetcZ4UT3Q.jpg"
     },
     "stream": "https://vk.ru/video-214784904_456239402",
-    "finished": false,
+    "endAt": "2026-11-29T13:20:49+00:00",
+    "finished": true,
     "lineup": [
      "Александр Андриевич",
      "Василий Прокофьев",
@@ -2284,9 +2299,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-11-29T13:15:20.089Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2212\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+  "ok": true,
+  "at": "2026-11-29T13:30:03.824Z"
  },
  "vk": {
   "posts": [
@@ -3009,7 +3023,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-29T13:20:04.000Z",
+  "at": "2026-11-29T13:30:03.824Z",
   "via": "widget"
  }
 };
