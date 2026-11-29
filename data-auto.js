@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-29T13:30:03.824Z",
+ "updated": "2026-11-29T13:40:04.528Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T13:30:03.824Z"
+   "at": "2026-11-29T13:40:04.528Z"
   },
   "fbl": {
    "standings": [
@@ -1061,7 +1061,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T13:30:03.824Z"
+   "at": "2026-11-29T13:40:04.528Z"
   },
   "cup": {
    "standings": [],
@@ -1092,7 +1092,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T13:30:03.824Z"
+   "at": "2026-11-29T13:40:04.528Z"
   }
  },
  "telegram": {
@@ -2299,8 +2299,9 @@ const AUTO = {
     ]
    }
   ],
-  "ok": true,
-  "at": "2026-11-29T13:30:03.824Z"
+  "ok": false,
+  "at": "2026-11-29T13:30:03.824Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15000 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -2311,7 +2312,7 @@ const AUTO = {
     "photos": [],
     "video": {
      "title": "Live: ФК «Садовод» | Красноярск",
-     "image": "https://iv.okcdn.ru/getVideoPreview?mid=17784921671677&type=32&tkn=EhjKRdyC4m1SqJh1VlbV2oPhndQ&fn=vid_l",
+     "image": "https://iv.okcdn.ru/getVideoPreview?mid=17784921671677&type=39&tkn=LWU7efJIh4P4imXa_zzOO8m7cfk&fn=vid_x&scl=4",
      "clip": false,
      "link": "https://vk.ru/video-214784904_456239402"
     },
@@ -3023,7 +3024,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-29T13:30:03.824Z",
+  "at": "2026-11-29T13:40:04.528Z",
   "via": "widget"
  }
 };
