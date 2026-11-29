@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-29T13:50:04.432Z",
+ "updated": "2026-11-29T14:50:04.042Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T13:50:04.432Z"
+   "at": "2026-11-29T14:50:04.042Z"
   },
   "fbl": {
    "standings": [
@@ -1061,7 +1061,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T13:50:04.432Z"
+   "at": "2026-11-29T14:50:04.042Z"
   },
   "cup": {
    "standings": [],
@@ -1092,7 +1092,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T13:50:04.432Z"
+   "at": "2026-11-29T14:50:04.042Z"
   }
  },
  "telegram": {
@@ -2306,11 +2306,25 @@ const AUTO = {
     ]
    }
   ],
-  "ok": true,
-  "at": "2026-11-29T13:50:04.432Z"
+  "ok": false,
+  "at": "2026-11-29T13:50:04.432Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4108,
+    "date": "2026-11-29T14:51:14.000Z",
+    "text": "❗️ИТОГ МАТЧА ❗️ \n \nЕщё одна победа на фбл. Продолжаем покорение футзала! \n \nДальше больше!🌟",
+    "photos": [
+     {
+      "big": "https://sun9-47.userapi.com/s/v1/ig2/LNsS-PZLhn6YJgXvNjLAenF1hVo_VAXFTWgOZjyAkDsjOGPFLHaN4Wz6K_jy5qo88cYkdX2hgQZKw9G6_s7ovBTf.jpg?quality=95&crop=0,0,1121,1401&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1121x1401&from=bu&cs=640x0",
+      "small": "https://sun9-47.userapi.com/s/v1/ig2/LNsS-PZLhn6YJgXvNjLAenF1hVo_VAXFTWgOZjyAkDsjOGPFLHaN4Wz6K_jy5qo88cYkdX2hgQZKw9G6_s7ovBTf.jpg?quality=95&crop=0,0,1121,1401&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1121x1401&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4108"
+   },
    {
     "id": 4107,
     "date": "2026-11-29T12:46:53.000Z",
@@ -3030,7 +3044,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-29T13:50:04.432Z",
+  "at": "2026-11-29T14:50:04.042Z",
   "via": "widget"
  }
 };
