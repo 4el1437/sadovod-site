@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-29T12:29:52.215Z",
+ "updated": "2026-11-29T12:40:04.135Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T12:29:52.215Z"
+   "at": "2026-11-29T12:40:04.135Z"
   },
   "fbl": {
    "standings": [
@@ -1061,7 +1061,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T12:29:52.215Z"
+   "at": "2026-11-29T12:40:04.135Z"
   },
   "cup": {
    "standings": [],
@@ -1092,7 +1092,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T12:29:52.215Z"
+   "at": "2026-11-29T12:40:04.135Z"
   }
  },
  "telegram": {
@@ -2174,8 +2174,32 @@ const AUTO = {
     "t": "fbl",
     "opponent": "ПОБЕДА",
     "round": "6 тур",
-    "goals": [],
-    "score": null,
+    "goals": [
+     {
+      "score": "2:0",
+      "scorer": "Андрей Суздаль",
+      "assist": "Александр Дьяченко",
+      "post": 2219,
+      "at": "2026-11-29T12:30:07+00:00"
+     },
+     {
+      "score": "2:1",
+      "opp": true,
+      "post": 2220,
+      "at": "2026-11-29T12:30:11+00:00"
+     },
+     {
+      "score": "3:1",
+      "scorer": "Антропов",
+      "assist": "Дьяченко",
+      "post": 2221,
+      "at": "2026-11-29T12:39:57+00:00"
+     }
+    ],
+    "score": [
+     3,
+     1
+    ],
     "date": "2026-11-29",
     "time": "19:20",
     "venue": "МФК СФУ",
@@ -2185,6 +2209,7 @@ const AUTO = {
      "id": 2216,
      "photo": "https://cdn4.telesco.pe/file/PR23cv8j5jGJ49hWoxsR5geuRHceynRwpq8z2skWkojMuwFJ5vkQTYsptQHr7vdj0v9VWW41KI0Ktj8AuD4yDC65_dWzf0fqiqV_m1ZTUVqoO7sPtnkgowUfQNJ0Jd2wLINMmAcwUj6CBPmqrieLbt6YeqFfVljsLs1dU-UQA6xfRSht5GNRIC6ayBG1S53RdHABhLrj6ABAca32XX4xNPDRWq_gVkehWBG5B3D3edmba8pCTTU-FjunjUJ-GteWDxKZhAx8uVzc241nWvVCGCWf7OZjcq0F29UtcjsBcBAYoxKhHIBSrHd4NU6Fc-LVPVyWioMUjKx7BetcZ4UT3Q.jpg"
     },
+    "stream": "https://vk.ru/video-214784904_456239401",
     "finished": false,
     "lineup": [
      "Александр Андриевич",
@@ -2193,9 +2218,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-11-29T12:20:04.457Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-11-29T12:40:04.135Z"
  },
  "vk": {
   "posts": [
@@ -2905,7 +2929,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-29T12:29:52.215Z",
+  "at": "2026-11-29T12:40:04.135Z",
   "via": "widget"
  }
 };
