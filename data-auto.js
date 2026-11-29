@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-29T09:00:03.968Z",
+ "updated": "2026-11-29T09:40:04.182Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T09:00:03.968Z"
+   "at": "2026-11-29T09:40:04.182Z"
   },
   "fbl": {
    "standings": [
@@ -1061,7 +1061,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T09:00:03.968Z"
+   "at": "2026-11-29T09:40:04.182Z"
   },
   "cup": {
    "standings": [],
@@ -1092,7 +1092,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T09:00:03.968Z"
+   "at": "2026-11-29T09:40:04.182Z"
   }
  },
  "telegram": {
@@ -2185,10 +2185,23 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-11-29T09:00:03.968Z"
+  "at": "2026-11-29T09:40:04.182Z"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4105,
+    "date": "2026-11-29T09:34:18.000Z",
+    "text": "ФК САДОВОД - ПОБЕДА. 6 тур 2 дивизиона ФБЛ",
+    "photos": [],
+    "video": {
+     "title": "ФК САДОВОД - ПОБЕДА. 6 тур 2 дивизиона ФБЛ",
+     "image": "https://sun9-16.userapi.com/impg/0mDhP9B4SMr2Ze8ARaD81hu55fQOGnjhKSYsbg/McH8ZLZlmnM.jpg?size=800x450&quality=95&keep_aspect_ratio=1&background=000000&sign=bfbb8b0f8256f2a6d20db9e72b48a8e8&type=video_thumb",
+     "clip": false,
+     "link": "https://vk.ru/video-214784904_456239401"
+    },
+    "link": "https://vk.ru/wall-214784904_4105"
+   },
    {
     "id": 4104,
     "date": "2026-11-29T09:00:05.000Z",
@@ -2882,7 +2895,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-29T09:00:03.968Z",
+  "at": "2026-11-29T09:40:04.182Z",
   "via": "widget"
  }
 };
