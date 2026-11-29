@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-29T11:20:03.825Z",
+ "updated": "2026-11-29T11:40:03.649Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T11:20:03.825Z"
+   "at": "2026-11-29T11:40:03.649Z"
   },
   "fbl": {
    "standings": [
@@ -1061,7 +1061,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T11:20:03.825Z"
+   "at": "2026-11-29T11:40:03.649Z"
   },
   "cup": {
    "standings": [],
@@ -1092,7 +1092,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-29T11:20:03.825Z"
+   "at": "2026-11-29T11:40:03.649Z"
   }
  },
  "telegram": {
@@ -2181,11 +2181,20 @@ const AUTO = {
     "venue": "МФК СФУ",
     "post": 2214,
     "announced": true,
-    "finished": false
+    "lineupPost": {
+     "id": 2216,
+     "photo": "https://cdn4.telesco.pe/file/PR23cv8j5jGJ49hWoxsR5geuRHceynRwpq8z2skWkojMuwFJ5vkQTYsptQHr7vdj0v9VWW41KI0Ktj8AuD4yDC65_dWzf0fqiqV_m1ZTUVqoO7sPtnkgowUfQNJ0Jd2wLINMmAcwUj6CBPmqrieLbt6YeqFfVljsLs1dU-UQA6xfRSht5GNRIC6ayBG1S53RdHABhLrj6ABAca32XX4xNPDRWq_gVkehWBG5B3D3edmba8pCTTU-FjunjUJ-GteWDxKZhAx8uVzc241nWvVCGCWf7OZjcq0F29UtcjsBcBAYoxKhHIBSrHd4NU6Fc-LVPVyWioMUjKx7BetcZ4UT3Q.jpg"
+    },
+    "finished": false,
+    "lineup": [
+     "Александр Андриевич",
+     "Василий Прокофьев",
+     "Андрей Пикалов"
+    ]
    }
   ],
   "ok": true,
-  "at": "2026-11-29T11:20:03.825Z"
+  "at": "2026-11-29T11:40:03.649Z"
  },
  "vk": {
   "posts": [
@@ -2895,7 +2904,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-29T11:20:03.825Z",
+  "at": "2026-11-29T11:40:03.649Z",
   "via": "widget"
  }
 };
