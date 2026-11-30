@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-30T00:00:03.506Z",
+ "updated": "2026-11-30T00:10:03.986Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -164,14 +164,14 @@ const AUTO = {
      "round": "4 тур"
     },
     {
-     "id": "kf-2026-12-06-Садовод-МК24-ДзержинеЦ",
+     "id": "gs106433892",
      "date": "2026-12-06",
      "time": "18:00",
      "home": "Садовод",
      "away": "МК24-ДзержинеЦ",
      "score": null,
      "venue": "МСК Сопка",
-     "link": "https://www.goalstream.org/season/1097848#/schedule",
+     "link": "https://www.goalstream.org/match/106433892/59261dba",
      "round": "5 тур"
     },
     {
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T00:00:03.506Z"
+   "at": "2026-11-30T00:10:03.986Z"
   },
   "fbl": {
    "standings": [
@@ -1158,7 +1158,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T00:00:03.506Z"
+   "at": "2026-11-30T00:10:03.986Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1189,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T00:00:03.506Z"
+   "at": "2026-11-30T00:10:03.986Z"
   }
  },
  "telegram": {
@@ -2404,7 +2404,7 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-11-30T00:00:03.506Z"
+  "at": "2026-11-30T00:10:03.986Z"
  },
  "vk": {
   "posts": [
@@ -3140,7 +3140,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-30T00:00:03.506Z",
+  "at": "2026-11-30T00:10:03.986Z",
   "via": "widget"
  }
 };
