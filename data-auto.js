@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-30T05:40:03.626Z",
+ "updated": "2026-11-30T06:40:03.451Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T05:40:03.626Z"
+   "at": "2026-11-30T06:40:03.451Z"
   },
   "fbl": {
    "standings": [
@@ -1158,7 +1158,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T05:40:03.626Z"
+   "at": "2026-11-30T06:40:03.451Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1189,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T05:40:03.626Z"
+   "at": "2026-11-30T06:40:03.451Z"
   }
  },
  "telegram": {
@@ -2404,10 +2404,23 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-11-30T05:40:03.626Z"
+  "at": "2026-11-30T06:40:03.451Z"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4109,
+    "date": "2026-11-30T06:33:45.000Z",
+    "text": "🎉С ДНЁМ РОЖДЕНИЯ!🎉 \n \nСегодня свой день рождения отмечает Андрей Супрун!⚽️ \n \nНаш надежный вратарь, прекрасный друг и просто хороший человек! Желаем счастья, здоровья, ярких моментов и конечно же побольше красивых\nсейвов! Побед вместе с командой и хорошего настроения🏆 \n \nПусть рядом будут хорошие люди, друзья и близкие!🫂",
+    "photos": [
+     {
+      "big": "https://sun9-81.userapi.com/s/v1/ig2/L8grJBLKkVp7I8U-lxVQgzij3i5rYFCQYzgen5BdvD9qOKXIT0l8f1RGjomoHBs0WjMWioXbsvcbQMlfdAaMigBs.jpg?quality=95&crop=0,0,1024,1280&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1024x1280&from=bu&cs=640x0",
+      "small": "https://sun9-81.userapi.com/s/v1/ig2/L8grJBLKkVp7I8U-lxVQgzij3i5rYFCQYzgen5BdvD9qOKXIT0l8f1RGjomoHBs0WjMWioXbsvcbQMlfdAaMigBs.jpg?quality=95&crop=0,0,1024,1280&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1024x1280&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4109"
+   },
    {
     "id": 4108,
     "date": "2026-11-29T14:51:14.000Z",
@@ -3140,7 +3153,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-30T05:40:03.626Z",
+  "at": "2026-11-30T06:40:03.451Z",
   "via": "widget"
  }
 };
