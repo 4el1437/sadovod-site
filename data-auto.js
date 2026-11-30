@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-30T10:40:03.796Z",
+ "updated": "2026-11-30T11:20:03.926Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T10:40:03.796Z"
+   "at": "2026-11-30T11:20:03.926Z"
   },
   "fbl": {
    "standings": [
@@ -1158,7 +1158,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T10:40:03.796Z"
+   "at": "2026-11-30T11:20:03.926Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1189,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T10:40:03.796Z"
+   "at": "2026-11-30T11:20:03.926Z"
   }
  },
  "telegram": {
@@ -2391,7 +2391,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2216,
-     "photo": "https://cdn4.telesco.pe/file/PR23cv8j5jGJ49hWoxsR5geuRHceynRwpq8z2skWkojMuwFJ5vkQTYsptQHr7vdj0v9VWW41KI0Ktj8AuD4yDC65_dWzf0fqiqV_m1ZTUVqoO7sPtnkgowUfQNJ0Jd2wLINMmAcwUj6CBPmqrieLbt6YeqFfVljsLs1dU-UQA6xfRSht5GNRIC6ayBG1S53RdHABhLrj6ABAca32XX4xNPDRWq_gVkehWBG5B3D3edmba8pCTTU-FjunjUJ-GteWDxKZhAx8uVzc241nWvVCGCWf7OZjcq0F29UtcjsBcBAYoxKhHIBSrHd4NU6Fc-LVPVyWioMUjKx7BetcZ4UT3Q.jpg"
+     "photo": "https://cdn4.telesco.pe/file/Ho8OJdmeR0qMOS4PPPwE0xU9olrLkeP6egbQQ25lTCfCIBREX7WhBW_u4gfBt5ufvn4rCtrwJZTd-jtCsfWyNvVK1xQoP6LzchRthl_YNKpW99-BhoVHFJemxZ-SdXpDcJHULIAok_RiCB49TGPI28_hHLm-RAT8_UFyMv6p9KN0zlmuVwZTWPtle5K6vp7xk4AITU8EhtuNcqlEFUCb7lt39g1xlMd-M6sqIR5eD5M4xol_NmzDkCU6yK-SaR2YUxqug-oyqAH9Mp3iNViSKMfIGEOiMvfDxtY_UxP3Y5K-3goqNumXatevr4ZLS2W1mNmTCzMZ4tRe3rW5dWen_g.jpg"
     },
     "stream": "https://vk.ru/video-214784904_456239402",
     "endAt": "2026-11-29T13:20:49+00:00",
@@ -2404,7 +2404,7 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-11-30T10:40:03.796Z"
+  "at": "2026-11-30T11:20:03.926Z"
  },
  "vk": {
   "posts": [
@@ -3153,7 +3153,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-30T10:40:03.796Z",
+  "at": "2026-11-30T11:20:03.926Z",
   "via": "widget"
  }
 };
