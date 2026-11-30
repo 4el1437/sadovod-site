@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-11-30T16:50:04.771Z",
+ "updated": "2026-11-30T17:00:04.435Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -89,7 +89,7 @@ const AUTO = {
      "team": "Спартак",
      "p": 4,
      "w": 0,
-     "d": 1,
+     "d": 0,
      "l": 3,
      "gf": 8,
      "ga": 19,
@@ -99,7 +99,7 @@ const AUTO = {
      "team": "Killprice",
      "p": 4,
      "w": 0,
-     "d": 1,
+     "d": 0,
      "l": 3,
      "gf": 11,
      "ga": 23,
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T16:50:04.771Z"
+   "at": "2026-11-30T17:00:04.435Z"
   },
   "fbl": {
    "standings": [
@@ -1158,7 +1158,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T16:50:04.771Z"
+   "at": "2026-11-30T17:00:04.435Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1189,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-11-30T16:50:04.771Z"
+   "at": "2026-11-30T17:00:04.435Z"
   }
  },
  "telegram": {
@@ -2403,8 +2403,9 @@ const AUTO = {
     ]
    }
   ],
-  "ok": true,
-  "at": "2026-11-30T16:50:04.771Z"
+  "ok": false,
+  "at": "2026-11-30T16:50:04.771Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -3153,7 +3154,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-11-30T16:50:04.771Z",
+  "at": "2026-11-30T17:00:04.435Z",
   "via": "widget"
  }
 };
