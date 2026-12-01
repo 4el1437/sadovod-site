@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-01T09:00:04.520Z",
+ "updated": "2026-12-01T09:10:03.648Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-01T09:00:04.520Z"
+   "at": "2026-12-01T09:10:03.648Z"
   },
   "fbl": {
    "standings": [
@@ -1158,7 +1158,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-01T09:00:04.520Z"
+   "at": "2026-12-01T09:10:03.648Z"
   },
   "cup": {
    "standings": [],
@@ -1188,9 +1188,8 @@ const AUTO = {
      "round": "1/8 финала"
     }
    ],
-   "ok": false,
-   "at": "2026-12-01T07:40:03.718Z",
-   "error": "ни goalstream, ни krasfb не ответили"
+   "ok": true,
+   "at": "2026-12-01T09:10:03.648Z"
   }
  },
  "telegram": {
@@ -2405,7 +2404,7 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-12-01T09:00:04.520Z"
+  "at": "2026-12-01T09:10:03.648Z"
  },
  "vk": {
   "posts": [
@@ -3154,7 +3153,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-01T09:00:04.520Z",
+  "at": "2026-12-01T09:10:03.648Z",
   "via": "widget"
  }
 };
