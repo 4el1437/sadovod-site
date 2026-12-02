@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-02T02:00:03.580Z",
+ "updated": "2026-12-02T02:30:04.187Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-02T02:00:03.580Z"
+   "at": "2026-12-02T02:30:04.187Z"
   },
   "fbl": {
    "standings": [
@@ -647,221 +647,32 @@ const AUTO = {
     {
      "id": "vs-2026-11-15-РУТРАНС",
      "date": "2026-11-15",
-     "time": "",
+     "time": "15:00",
      "home": "РУТРАНС",
      "away": "СФУ",
      "score": [
       8,
       9
      ],
-     "venue": "",
+     "venue": "Красноярский автотранспортный техникум",
      "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
      "round": "",
-     "mvp": "Александр Дьяченко",
-     "goals": [
-      {
-       "score": "0:1",
-       "opp": true,
-       "min": 3
-      },
-      {
-       "score": "1:1",
-       "min": 8,
-       "scorer": "Александр Дьяченко",
-       "assist": null
-      },
-      {
-       "score": "1:2",
-       "opp": true,
-       "min": 15
-      },
-      {
-       "score": "1:3",
-       "opp": true,
-       "min": 16
-      },
-      {
-       "score": "1:4",
-       "opp": true,
-       "min": 23
-      },
-      {
-       "score": "2:4",
-       "min": 27,
-       "scorer": "Александр Андриевич",
-       "assist": null
-      },
-      {
-       "score": "3:4",
-       "min": 31,
-       "scorer": "Александр Воропаев",
-       "assist": "Андрей Суздаль"
-      },
-      {
-       "score": "4:4",
-       "min": 32,
-       "scorer": "Андрей Суздаль",
-       "assist": "Александр Дьяченко"
-      },
-      {
-       "score": "4:5",
-       "opp": true,
-       "min": 33
-      },
-      {
-       "score": "5:5",
-       "min": 34,
-       "scorer": "Александр Дьяченко",
-       "assist": "Андрей Пикалов"
-      },
-      {
-       "score": "6:5",
-       "min": 35,
-       "scorer": "Артур Мустафин",
-       "assist": "Матвей Маклаков"
-      },
-      {
-       "score": "6:6",
-       "opp": true,
-       "min": 36
-      },
-      {
-       "score": "7:6",
-       "min": 38,
-       "scorer": "Андрей Суздаль",
-       "assist": "Василий Прокофьев"
-      },
-      {
-       "score": "7:7",
-       "opp": true,
-       "min": 41
-      },
-      {
-       "score": "7:8",
-       "opp": true,
-       "min": 45
-      },
-      {
-       "score": "8:8",
-       "min": 48,
-       "scorer": "Анатолий Антропов",
-       "assist": "Данил Скуратов"
-      },
-      {
-       "score": "9:8",
-       "min": 49,
-       "scorer": "Андрей Суздаль",
-       "assist": "Анатолий Антропов"
-      }
-     ]
+     "mvp": "Александр Дьяченко"
     },
     {
      "id": "vs-2026-11-15-Хавзак",
      "date": "2026-11-15",
-     "time": "",
+     "time": "19:00",
      "home": "СФУ",
      "away": "Хавзак",
      "score": [
       11,
       5
      ],
-     "venue": "",
+     "venue": "Спорткомплекс СФУ",
      "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
      "round": "",
-     "mvp": "Александр Андриевич",
-     "goals": [
-      {
-       "score": "0:1",
-       "opp": true,
-       "min": 1
-      },
-      {
-       "score": "1:1",
-       "min": 6,
-       "scorer": "Андрей Суздаль",
-       "assist": "Александр Дьяченко"
-      },
-      {
-       "score": "1:2",
-       "opp": true,
-       "min": 17
-      },
-      {
-       "score": "2:2",
-       "min": 22,
-       "scorer": "Анатолий Антропов",
-       "assist": "Андрей Суздаль"
-      },
-      {
-       "score": "2:3",
-       "opp": true,
-       "min": 23
-      },
-      {
-       "score": "2:4",
-       "opp": true,
-       "min": 24
-      },
-      {
-       "score": "3:4",
-       "min": 25,
-       "scorer": "Василий Прокофьев",
-       "assist": "Андрей Суздаль"
-      },
-      {
-       "score": "4:4",
-       "min": 29,
-       "scorer": "Александр Андриевич",
-       "assist": "Семен Проровский"
-      },
-      {
-       "score": "5:4",
-       "min": 35,
-       "scorer": "Александр Андриевич",
-       "assist": null
-      },
-      {
-       "score": "6:4",
-       "min": 36,
-       "scorer": "Александр Андриевич",
-       "assist": null
-      },
-      {
-       "score": "7:4",
-       "min": 38,
-       "scorer": "Александр Дьяченко",
-       "assist": "Василий Прокофьев"
-      },
-      {
-       "score": "7:5",
-       "opp": true,
-       "min": 42
-      },
-      {
-       "score": "8:5",
-       "min": 43,
-       "scorer": "Кирилл Герасимов",
-       "assist": "Александр Воропаев"
-      },
-      {
-       "score": "9:5",
-       "min": 45,
-       "scorer": "Александр Андриевич",
-       "assist": null
-      },
-      {
-       "score": "10:5",
-       "min": 48,
-       "scorer": "Артур Мустафин",
-       "assist": "Анатолий Антропов"
-      },
-      {
-       "score": "11:5",
-       "min": 50,
-       "scorer": "Андрей Суздаль",
-       "assist": "Анатолий Антропов"
-      }
-     ]
+     "mvp": "Александр Андриевич"
     },
     {
      "id": "vs-2026-11-22-ГСУ СК",
@@ -1158,7 +969,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-02T02:00:03.580Z"
+   "at": "2026-12-02T02:30:04.187Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1000,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-02T02:00:03.580Z"
+   "at": "2026-12-02T02:30:04.187Z"
   }
  },
  "telegram": {
@@ -2403,8 +2214,9 @@ const AUTO = {
     ]
    }
   ],
-  "ok": true,
-  "at": "2026-12-02T02:00:03.580Z"
+  "ok": false,
+  "at": "2026-12-02T02:00:03.580Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15001 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -3153,7 +2965,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-02T02:00:03.580Z",
+  "at": "2026-12-02T02:30:04.187Z",
   "via": "widget"
  }
 };
