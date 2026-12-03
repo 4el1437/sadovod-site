@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-03T15:10:05.107Z",
+ "updated": "2026-12-03T15:20:05.122Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -36,6 +36,16 @@ const AUTO = {
      "pts": 9
     },
     {
+     "team": "Магистраль-ФК ФАВОРИТ",
+     "p": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 26,
+     "ga": 20,
+     "pts": 9
+    },
+    {
      "team": "МК24-ДзержинеЦ",
      "p": 4,
      "w": 3,
@@ -53,16 +63,6 @@ const AUTO = {
      "l": 3,
      "gf": 20,
      "ga": 17,
-     "pts": 6
-    },
-    {
-     "team": "Магистраль-ФК ФАВОРИТ",
-     "p": 4,
-     "w": 2,
-     "d": 0,
-     "l": 2,
-     "gf": 16,
-     "ga": 15,
      "pts": 6
     },
     {
@@ -87,12 +87,12 @@ const AUTO = {
     },
     {
      "team": "Спартак",
-     "p": 4,
+     "p": 5,
      "w": 0,
      "d": 0,
-     "l": 3,
-     "gf": 8,
-     "ga": 19,
+     "l": 4,
+     "gf": 13,
+     "ga": 29,
      "pts": 2
     },
     {
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T15:10:05.107Z"
+   "at": "2026-12-03T15:20:05.122Z"
   },
   "fbl": {
    "standings": [
@@ -1158,7 +1158,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T15:10:05.107Z"
+   "at": "2026-12-03T15:20:05.122Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1189,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T15:10:05.107Z"
+   "at": "2026-12-03T15:20:05.122Z"
   }
  },
  "telegram": {
@@ -2405,7 +2405,7 @@ const AUTO = {
   ],
   "ok": false,
   "at": "2026-12-03T14:30:04.232Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2227\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2227\ncurl: (28) Connection timed out after 15002 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -3200,7 +3200,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-03T15:10:05.107Z",
+  "at": "2026-12-03T15:20:05.122Z",
   "via": "widget"
  }
 };
