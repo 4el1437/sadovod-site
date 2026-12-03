@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-03T09:10:04.718Z",
+ "updated": "2026-12-03T10:00:03.890Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -188,11 +188,11 @@ const AUTO = {
     {
      "id": "kf-2026-12-20-Садовод-Тотем",
      "date": "2026-12-20",
-     "time": "18:00",
+     "time": "19:20",
      "home": "Садовод",
      "away": "Тотем",
      "score": null,
-     "venue": "МСК Сопка",
+     "venue": "МФК СФУ",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "7 тур"
     },
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T09:10:04.718Z"
+   "at": "2026-12-03T10:00:03.890Z"
   },
   "fbl": {
    "standings": [
@@ -1158,7 +1158,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T09:10:04.718Z"
+   "at": "2026-12-03T10:00:03.890Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1189,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T09:10:04.718Z"
+   "at": "2026-12-03T10:00:03.890Z"
   }
  },
  "telegram": {
@@ -2404,7 +2404,7 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-12-03T09:10:04.718Z"
+  "at": "2026-12-03T10:00:03.890Z"
  },
  "vk": {
   "posts": [
@@ -3199,7 +3199,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-03T09:10:04.718Z",
+  "at": "2026-12-03T10:00:03.890Z",
   "via": "widget"
  }
 };
