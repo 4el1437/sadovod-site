@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-03T08:20:04.153Z",
+ "updated": "2026-12-03T08:40:04.375Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T08:20:04.153Z"
+   "at": "2026-12-03T08:40:04.375Z"
   },
   "fbl": {
    "standings": [
@@ -1158,7 +1158,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T08:20:04.153Z"
+   "at": "2026-12-03T08:40:04.375Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1189,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T08:20:04.153Z"
+   "at": "2026-12-03T08:40:04.375Z"
   }
  },
  "telegram": {
@@ -2255,7 +2255,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2191,
-     "photo": "https://cdn4.telesco.pe/file/eEl1Km9FvontmKQ99HYf2zAg2sKq29_08N60xcPMJcW9C48jB5kbdEKNYjxZssZst8bv8oFsEnTeEE7ACE2qYGpPdgEG_6ToYB61S17PzBBW46YeZEzWOTGv4yMB0aQd-qhRUUt4Q2fRMEolwutk5dHpylZpvLI-aO-fJzDyQl8eptEdf3dq2AvE0QxHJbBFIOLVX8fTzhPmhYvmVLuWtBJQZzMgIRsR5GIPzjQEe0Nsp6ra_PKyyif3KLtRnOxfoTQePkHdOTUJe4RL_nPVAjjigbkHzZNvODOfQpuejczZy-H9XXk37YQD4Zz76IEJSJPk9hZk8zONBqM5NdTnSQ.jpg"
+     "photo": "https://cdn4.telesco.pe/file/NLYJ1lCNWvaF6grcIOMcWIRfnRfqygLqk0hC1Wnzd61w_BK2cnIprTgCqnJ44bYUYDxHHGDCo5PrIo4uOAHilb__cq9Dw9mgXOd2jBjp8aMHXQWiTcXidv39pm7vxhNJvvTOA3qOJQGVXIYjPdAHnMr_lvqdkjxnJUBqBkXt4z746p_TeoLSHJrrsJbmDKzUvOF3eqG_A-ejHEv11c0x3z0vfgiOcIhftSlPzLOO4DwWRxpHkEnewhYMX63rwGTEfutNIokyJobO45aJgfVzb-nMhOutKMIjO0gjK_7RnhIzHLPOnrkbr4weAhm1zY4-fwQlZDyebn_bjUcM9AzF5g.jpg"
     },
     "stream": "https://vk.ru/wall-218166313_2408",
     "endAt": "2026-11-23T15:43:09+00:00",
@@ -2404,10 +2404,43 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-12-03T08:20:04.153Z"
+  "at": "2026-12-03T08:40:04.375Z"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4112,
+    "date": "2026-12-03T08:38:20.000Z",
+    "text": "Скоро мы снова начнем наблюдать за яркими играми нашей команды⚽🏆\n\nА пока, предлагаем окунуться в напряженную атмосферу игры «ФК Садовод - ГУФСИН»🔥\nhttps://vk.ru/album-214784904_311003126👈🏻",
+    "photos": [
+     {
+      "big": "https://sun9-8.userapi.com/impg/48hFav7Yo-ubRlkgy4NqihpbTK5lulNC6I6IVw/mGo5ydtTps0.jpg?size=402x604&quality=95&sign=bb8e3883eff007899d464070b7e83303&type=album",
+      "small": "https://sun9-8.userapi.com/impg/48hFav7Yo-ubRlkgy4NqihpbTK5lulNC6I6IVw/mGo5ydtTps0.jpg?size=402x604&quality=95&sign=bb8e3883eff007899d464070b7e83303&type=album"
+     },
+     {
+      "big": "https://sun9-39.userapi.com/impg/6cnfH7AfaTAFuGWydqd7BlS7BKv7PcsNTYZs-A/Fu5rbgyC0LQ.jpg?size=402x604&quality=95&sign=846db86a94d27f45f241b6204725217b&type=album",
+      "small": "https://sun9-39.userapi.com/impg/6cnfH7AfaTAFuGWydqd7BlS7BKv7PcsNTYZs-A/Fu5rbgyC0LQ.jpg?size=402x604&quality=95&sign=846db86a94d27f45f241b6204725217b&type=album"
+     },
+     {
+      "big": "https://sun9-15.userapi.com/impg/BzNUIqnRBC4a-ilsScL57SonusrVzpjcNNRg8w/IT4CRO1qdCc.jpg?size=402x604&quality=95&sign=9d682c7063edf6f28a995c128fa86849&type=album",
+      "small": "https://sun9-15.userapi.com/impg/BzNUIqnRBC4a-ilsScL57SonusrVzpjcNNRg8w/IT4CRO1qdCc.jpg?size=402x604&quality=95&sign=9d682c7063edf6f28a995c128fa86849&type=album"
+     },
+     {
+      "big": "https://sun9-16.userapi.com/impg/Pl7IafxVPIjNUp8DYXc2sKvB4gADZ9NUkxJwtA/IdxBRgc0HVg.jpg?size=402x604&quality=95&sign=6a530b14f5bf8d27ea7db122c9ec1ed4&type=album",
+      "small": "https://sun9-16.userapi.com/impg/Pl7IafxVPIjNUp8DYXc2sKvB4gADZ9NUkxJwtA/IdxBRgc0HVg.jpg?size=402x604&quality=95&sign=6a530b14f5bf8d27ea7db122c9ec1ed4&type=album"
+     },
+     {
+      "big": "https://sun9-16.userapi.com/impg/gkrvNeDLIhiInGRa-IeW7qHHRF4xV2nKi6RZwQ/i3u2jF01ZrY.jpg?size=402x604&quality=95&sign=ce517f1cab51ac80d967a8fb8ec7b426&type=album",
+      "small": "https://sun9-16.userapi.com/impg/gkrvNeDLIhiInGRa-IeW7qHHRF4xV2nKi6RZwQ/i3u2jF01ZrY.jpg?size=402x604&quality=95&sign=ce517f1cab51ac80d967a8fb8ec7b426&type=album"
+     },
+     {
+      "big": "https://sun9-9.userapi.com/impg/gBrPwxu38uef-1taA4_9KGll5DJBUef1Z6iW_w/lF9yEES-Z24.jpg?size=604x402&quality=95&sign=1b04e3747d8ee06f256509d77052c6d1&type=album",
+      "small": "https://sun9-9.userapi.com/impg/gBrPwxu38uef-1taA4_9KGll5DJBUef1Z6iW_w/lF9yEES-Z24.jpg?size=604x402&quality=95&sign=1b04e3747d8ee06f256509d77052c6d1&type=album"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4112"
+   },
    {
     "id": 4111,
     "date": "2026-12-02T07:14:59.000Z",
@@ -3166,7 +3199,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-03T08:20:04.153Z",
+  "at": "2026-12-03T08:40:04.375Z",
   "via": "widget"
  }
 };
