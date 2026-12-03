@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-03T11:20:04.271Z",
+ "updated": "2026-12-03T11:30:04.599Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T11:20:04.271Z"
+   "at": "2026-12-03T11:30:04.599Z"
   },
   "fbl": {
    "standings": [
@@ -1158,7 +1158,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T11:20:04.271Z"
+   "at": "2026-12-03T11:30:04.599Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1189,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-03T11:20:04.271Z"
+   "at": "2026-12-03T11:30:04.599Z"
   }
  },
  "telegram": {
@@ -2403,9 +2403,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-03T11:00:04.072Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2227\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-03T11:30:04.599Z"
  },
  "vk": {
   "posts": [
@@ -2415,8 +2414,8 @@ const AUTO = {
     "text": "Скоро мы снова начнем наблюдать за яркими играми нашей команды⚽🏆\n\nА пока, предлагаем окунуться в напряженную атмосферу игры «ФК Садовод - ГУФСИН»🔥\nhttps://vk.ru/album-214784904_311003126👈🏻",
     "photos": [
      {
-      "big": "https://sun9-8.userapi.com/impg/48hFav7Yo-ubRlkgy4NqihpbTK5lulNC6I6IVw/mGo5ydtTps0.jpg?size=402x604&quality=95&sign=bb8e3883eff007899d464070b7e83303&type=album",
-      "small": "https://sun9-8.userapi.com/impg/48hFav7Yo-ubRlkgy4NqihpbTK5lulNC6I6IVw/mGo5ydtTps0.jpg?size=402x604&quality=95&sign=bb8e3883eff007899d464070b7e83303&type=album"
+      "big": "https://sun9-85.userapi.com/impg/48hFav7Yo-ubRlkgy4NqihpbTK5lulNC6I6IVw/mGo5ydtTps0.jpg?size=402x604&quality=95&sign=bb8e3883eff007899d464070b7e83303&type=album",
+      "small": "https://sun9-85.userapi.com/impg/48hFav7Yo-ubRlkgy4NqihpbTK5lulNC6I6IVw/mGo5ydtTps0.jpg?size=402x604&quality=95&sign=bb8e3883eff007899d464070b7e83303&type=album"
      },
      {
       "big": "https://sun9-39.userapi.com/impg/6cnfH7AfaTAFuGWydqd7BlS7BKv7PcsNTYZs-A/Fu5rbgyC0LQ.jpg?size=402x604&quality=95&sign=846db86a94d27f45f241b6204725217b&type=album",
@@ -3200,7 +3199,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-03T11:20:04.271Z",
+  "at": "2026-12-03T11:30:04.599Z",
   "via": "widget"
  }
 };
