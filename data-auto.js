@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-04T06:10:04.567Z",
+ "updated": "2026-12-04T06:30:03.531Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-04T06:10:04.567Z"
+   "at": "2026-12-04T06:30:03.531Z"
   },
   "fbl": {
    "standings": [
@@ -1135,6 +1135,17 @@ const AUTO = {
      "round": ""
     },
     {
+     "id": "vs-2026-12-06-Контора",
+     "date": "2026-12-06",
+     "time": "19:30",
+     "home": "СФУ",
+     "away": "Контора",
+     "score": null,
+     "venue": "Спорткомплекс СФУ",
+     "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
+     "round": ""
+    },
+    {
      "id": "vs-2026-12-09-ОРИОН-МОТОРС (ВГ)",
      "date": "2026-12-09",
      "time": "20:15",
@@ -1158,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-04T06:10:04.567Z"
+   "at": "2026-12-04T06:30:03.531Z"
   },
   "cup": {
    "standings": [],
@@ -1189,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-04T06:10:04.567Z"
+   "at": "2026-12-04T06:30:03.531Z"
   }
  },
  "telegram": {
@@ -2404,7 +2415,7 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-12-04T06:10:04.567Z"
+  "at": "2026-12-04T06:30:03.531Z"
  },
  "vk": {
   "posts": [
@@ -3199,7 +3210,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-04T06:10:04.567Z",
+  "at": "2026-12-04T06:30:03.531Z",
   "via": "widget"
  }
 };
