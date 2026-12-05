@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-05T14:45:20.246Z",
+ "updated": "2026-12-05T15:00:03.929Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T14:45:20.246Z"
+   "at": "2026-12-05T15:00:03.929Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T14:45:20.246Z"
+   "at": "2026-12-05T15:00:03.929Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T14:45:20.246Z"
+   "at": "2026-12-05T15:00:03.929Z"
   }
  },
  "telegram": {
@@ -2414,11 +2414,25 @@ const AUTO = {
     ]
    }
   ],
-  "ok": true,
-  "at": "2026-12-05T14:45:20.246Z"
+  "ok": false,
+  "at": "2026-12-05T14:45:20.246Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15001 milliseconds\n"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4113,
+    "date": "2026-12-05T14:56:43.000Z",
+    "text": "❗️ДЕНЬ МАТЧА❗️\n\n💥ФК Садовод - МК24-Дзержинец💥\n\n📆 6 декабря \n⏰ 18:00\n🏟 МСК Сопка \n\nСмотри трансляцию, читай новости здесь или приходи поддержать нас лично!",
+    "photos": [
+     {
+      "big": "https://sun9-70.userapi.com/s/v1/ig2/O3oF8nE39W1g66Qp_v7LUY-mKKDeZHOzcox6GjNEw24KGw1qtcdi9aJN4TNiaHPYoidKfHO2vmyNpxfyKEH0whcu.jpg?quality=95&crop=0,0,1254,1254&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&cs=640x0",
+      "small": "https://sun9-70.userapi.com/s/v1/ig2/O3oF8nE39W1g66Qp_v7LUY-mKKDeZHOzcox6GjNEw24KGw1qtcdi9aJN4TNiaHPYoidKfHO2vmyNpxfyKEH0whcu.jpg?quality=95&crop=0,0,1254,1254&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4113"
+   },
    {
     "id": 4112,
     "date": "2026-12-03T08:38:20.000Z",
@@ -3210,7 +3224,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-05T14:45:20.246Z",
+  "at": "2026-12-05T15:00:03.929Z",
   "via": "widget"
  }
 };
