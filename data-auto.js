@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-05T10:20:04.193Z",
+ "updated": "2026-12-05T10:30:04.323Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T10:20:04.193Z"
+   "at": "2026-12-05T10:30:04.323Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T10:20:04.193Z"
+   "at": "2026-12-05T10:30:04.323Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T10:20:04.193Z"
+   "at": "2026-12-05T10:30:04.323Z"
   }
  },
  "telegram": {
@@ -2402,7 +2402,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2216,
-     "photo": "https://cdn4.telesco.pe/file/va5kbv6V71xzSaVXdhhgtiN7v8rtqKqDAf5mwNuq2wVJj0GBr7nNblD-hupHkusW97sXnztAniA7awm6tdmW4u-9M00-zZhVLYjrNi4C9HTNIi2ybRb0rrsJTqFw2YW6-RGdCntgC6_t_QaAlc-NZNRS2XZrVcJFGK3S-RAUmZ20dgOwvYfbGobVVvBhUKoWsIk2_b7fYkQSxONoXsb76pBTyIeHliMB6NJUu6US-BhTxwVAjWI-45zf9fBc5Q75ldLdnLyLCOVbzUhL9mNrFXfN7SWZEfW0IBbWwJ9YUoVBnld55aChelEzOPVJZN1g5aWJ1QPgiiAoNubozMG09Q.jpg"
+     "photo": "https://cdn4.telesco.pe/file/V5e6B6CCda5PtOfPIvVn1yj9MBUZgzfd9Xk3ru-f_1DUIjk3czZVtJQFGWF3isa2ZH2invHAO6ZYeXl5lRVwCCsjI2jRCx3gC2YItvQnVUfC3KsA0id0nafbMhjFHMG3-KjljHTez2U1-vYY1QaRiE-yyjPfV0CgsnaAM1zj1_24fJ-67w_ueg8u4XykziaiRvoZWQZ-8fH5PR037awEfSicSj0SFrL-khSs2U210--fOZPTwTm0YAoOjgfRxNURgPHshAVngLEoR_zmjE4YbtMw_TvQULPxtVOC9-lj8lIwHA9kEJv28aHirMt8M28lg5Ylv_e9pv8HPXf6yRDmcw.jpg"
     },
     "stream": "https://vk.ru/video-214784904_456239402",
     "endAt": "2026-11-29T13:20:49+00:00",
@@ -2414,9 +2414,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-05T10:10:04.232Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2227\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-05T10:30:04.323Z"
  },
  "vk": {
   "posts": [
@@ -3211,7 +3210,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-05T10:20:04.193Z",
+  "at": "2026-12-05T10:30:04.323Z",
   "via": "widget"
  }
 };
