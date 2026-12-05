@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-05T16:04:05.792Z",
+ "updated": "2026-12-05T16:10:04.002Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T16:04:05.792Z"
+   "at": "2026-12-05T16:10:04.002Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T16:04:05.792Z"
+   "at": "2026-12-05T16:10:04.002Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T16:04:05.792Z"
+   "at": "2026-12-05T16:10:04.002Z"
   }
  },
  "telegram": {
@@ -2414,9 +2414,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-05T15:38:20.991Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-05T16:10:04.002Z"
  },
  "vk": {
   "posts": [
@@ -3224,7 +3223,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-05T16:04:05.792Z",
+  "at": "2026-12-05T16:10:04.002Z",
   "via": "widget"
  }
 };
