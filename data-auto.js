@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-05T13:00:05.285Z",
+ "updated": "2026-12-05T13:15:20.254Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T13:00:05.285Z"
+   "at": "2026-12-05T13:15:20.254Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T13:00:05.285Z"
+   "at": "2026-12-05T13:15:20.254Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-05T13:00:05.285Z"
+   "at": "2026-12-05T13:15:20.254Z"
   }
  },
  "telegram": {
@@ -2416,7 +2416,7 @@ const AUTO = {
   ],
   "ok": false,
   "at": "2026-12-05T12:46:21.822Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15001 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -3211,7 +3211,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-05T13:00:05.285Z",
+  "at": "2026-12-05T13:15:20.254Z",
   "via": "widget"
  }
 };
