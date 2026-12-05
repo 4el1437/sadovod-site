@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-04T23:20:03.442Z",
+ "updated": "2026-12-05T00:00:03.866Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-04T23:20:03.442Z"
+   "at": "2026-12-05T00:00:03.866Z"
   },
   "fbl": {
    "standings": [
@@ -245,6 +245,16 @@ const AUTO = {
      "pts": 16
     },
     {
+     "team": "ПОБЕДА",
+     "p": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 66,
+     "ga": 30,
+     "pts": 12
+    },
+    {
      "team": "ВИТЭН",
      "p": 6,
      "w": 4,
@@ -265,23 +275,13 @@ const AUTO = {
      "pts": 12
     },
     {
-     "team": "ПОБЕДА",
-     "p": 4,
-     "w": 3,
-     "d": 0,
-     "l": 1,
-     "gf": 49,
-     "ga": 19,
-     "pts": 9
-    },
-    {
      "team": "КФСПбГУГА",
-     "p": 6,
+     "p": 7,
      "w": 3,
      "d": 0,
-     "l": 3,
-     "gf": 37,
-     "ga": 47,
+     "l": 4,
+     "gf": 48,
+     "ga": 64,
      "pts": 9
     },
     {
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-04T23:20:03.442Z"
+   "at": "2026-12-05T00:00:03.866Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-04T23:20:03.442Z"
+   "at": "2026-12-05T00:00:03.866Z"
   }
  },
  "telegram": {
@@ -2414,8 +2414,9 @@ const AUTO = {
     ]
    }
   ],
-  "ok": true,
-  "at": "2026-12-04T23:20:03.442Z"
+  "ok": false,
+  "at": "2026-12-04T23:20:03.442Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2227\ncurl: (28) Connection timed out after 15002 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -3210,7 +3211,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-04T23:20:03.442Z",
+  "at": "2026-12-05T00:00:03.866Z",
   "via": "widget"
  }
 };
