@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-06T13:45:51.784Z",
+ "updated": "2026-12-06T13:50:04.182Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -17,23 +17,23 @@ const AUTO = {
     },
     {
      "team": "Садовод",
-     "p": 4,
+     "p": 5,
      "w": 4,
      "d": 0,
      "l": 0,
-     "gf": 19,
-     "ga": 8,
-     "pts": 12
+     "gf": 23,
+     "ga": 12,
+     "pts": 13
     },
     {
-     "team": "ГУФСИН",
+     "team": "МК24-ДзержинеЦ",
      "p": 5,
      "w": 3,
      "d": 0,
-     "l": 2,
-     "gf": 16,
+     "l": 1,
+     "gf": 28,
      "ga": 14,
-     "pts": 9
+     "pts": 11
     },
     {
      "team": "Магистраль-ФК ФАВОРИТ",
@@ -46,13 +46,13 @@ const AUTO = {
      "pts": 9
     },
     {
-     "team": "МК24-ДзержинеЦ",
-     "p": 4,
+     "team": "ГУФСИН",
+     "p": 5,
      "w": 3,
      "d": 0,
-     "l": 1,
-     "gf": 24,
-     "ga": 10,
+     "l": 2,
+     "gf": 16,
+     "ga": 14,
      "pts": 9
     },
     {
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T13:45:51.784Z"
+   "at": "2026-12-06T13:50:04.182Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T13:45:51.784Z"
+   "at": "2026-12-06T13:50:04.182Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T13:45:51.784Z"
+   "at": "2026-12-06T13:50:04.182Z"
   }
  },
  "telegram": {
@@ -2570,9 +2570,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-06T13:30:03.888Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2257\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-06T13:50:04.182Z"
  },
  "vk": {
   "posts": [
@@ -3406,7 +3405,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-06T13:45:51.784Z",
+  "at": "2026-12-06T13:50:04.182Z",
   "via": "widget"
  }
 };
