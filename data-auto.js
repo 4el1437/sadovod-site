@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-06T10:00:03.879Z",
+ "updated": "2026-12-06T10:10:03.914Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T10:00:03.879Z"
+   "at": "2026-12-06T10:10:03.914Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T10:00:03.879Z"
+   "at": "2026-12-06T10:10:03.914Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T10:00:03.879Z"
+   "at": "2026-12-06T10:10:03.914Z"
   }
  },
  "telegram": {
@@ -2402,7 +2402,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2216,
-     "photo": "https://cdn4.telesco.pe/file/V5e6B6CCda5PtOfPIvVn1yj9MBUZgzfd9Xk3ru-f_1DUIjk3czZVtJQFGWF3isa2ZH2invHAO6ZYeXl5lRVwCCsjI2jRCx3gC2YItvQnVUfC3KsA0id0nafbMhjFHMG3-KjljHTez2U1-vYY1QaRiE-yyjPfV0CgsnaAM1zj1_24fJ-67w_ueg8u4XykziaiRvoZWQZ-8fH5PR037awEfSicSj0SFrL-khSs2U210--fOZPTwTm0YAoOjgfRxNURgPHshAVngLEoR_zmjE4YbtMw_TvQULPxtVOC9-lj8lIwHA9kEJv28aHirMt8M28lg5Ylv_e9pv8HPXf6yRDmcw.jpg"
+     "photo": "https://cdn4.telesco.pe/file/RFa2TSwbn6bVeyIAFqBwcw6b9rnJ0F7_jQJ9vIfSJhagZJK8qF5RjaieiiYycI_P956n2ZXEveeGm_Bs-kd6uvOJ8JERZqAfC9_MXr2netMOhN8NbHO-sZzYmmOajZ9UC28gI3c4xFJBRts1w4Szo8TmpuqUbFAoZy3cwU-Geuiioxc4NF_omwraic-qKlceepNgpe927i5FrU0e2oJ2gJocHfc5BX8UHlVqod4P_RhVUlCPKt3makTD6GMEnpZ21vfZ1qIanZOOvXK0FAjYdh35yYqQpw8mpSwCOAZul0HNaSRZgnLq1Kx88pvPJtejndrJwGxZ_v6EeDLwkhB9xQ.jpg"
     },
     "stream": "https://vk.ru/video-214784904_456239402",
     "endAt": "2026-11-29T13:20:49+00:00",
@@ -2427,9 +2427,8 @@ const AUTO = {
     "finished": false
    }
   ],
-  "ok": false,
-  "at": "2026-12-06T09:30:03.890Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2229\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-06T10:10:03.914Z"
  },
  "vk": {
   "posts": [
@@ -3237,7 +3236,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-06T10:00:03.879Z",
+  "at": "2026-12-06T10:10:03.914Z",
   "via": "widget"
  }
 };
