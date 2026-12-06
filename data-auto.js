@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-06T10:30:04.120Z",
+ "updated": "2026-12-06T10:40:04.110Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T10:30:04.120Z"
+   "at": "2026-12-06T10:40:04.110Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T10:30:04.120Z"
+   "at": "2026-12-06T10:40:04.110Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T10:30:04.120Z"
+   "at": "2026-12-06T10:40:04.110Z"
   }
  },
  "telegram": {
@@ -2424,11 +2424,20 @@ const AUTO = {
     "venue": "МФК СФУ",
     "post": 2248,
     "announced": true,
-    "finished": false
+    "lineupPost": {
+     "id": 2249,
+     "photo": "https://cdn4.telesco.pe/file/VHOOE6RMas3XGAxkZnf8d_jaYrmNCT9W7tigeHgSSv6SVy3pn-hNiYBDvbOHF4Oraz7OPgIB5-Yd5nD7ESTSIo4T7kav9uwEZmWo5yrvkAvhWg0KjcB1vBT_M44EX7XrzxuS6Pgi4yl6UPe5kftpL4ZLBisnfWlAAsJ3_HrdMe_grNNHVzQwy9mgmcLLcArgaWrCPgsiwJoYjJsTfy7tTlljHKqISbL3VW8ZrHiqQqtWAv8Wp-NztwIR-LF8ez-pha-1YLy7w-e2m-JJZjBjXv4SwRMigWs7Io8r0TUGwAP_lwqLKTHc9jVG_BWnMHC3T9g8fIU6NhCkaStjHph9Dg.jpg"
+    },
+    "finished": false,
+    "lineup": [
+     "Степан Мельников",
+     "Владислав Мурзин",
+     "Александр Андриевич"
+    ]
    }
   ],
   "ok": true,
-  "at": "2026-12-06T10:30:04.120Z"
+  "at": "2026-12-06T10:40:04.110Z"
  },
  "vk": {
   "posts": [
@@ -3262,7 +3271,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-06T10:30:04.120Z",
+  "at": "2026-12-06T10:40:04.110Z",
   "via": "widget"
  }
 };
