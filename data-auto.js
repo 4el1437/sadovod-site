@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-06T08:10:04.192Z",
+ "updated": "2026-12-06T08:20:04.269Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T08:10:04.192Z"
+   "at": "2026-12-06T08:20:04.269Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T08:10:04.192Z"
+   "at": "2026-12-06T08:20:04.269Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T08:10:04.192Z"
+   "at": "2026-12-06T08:20:04.269Z"
   }
  },
  "telegram": {
@@ -2412,11 +2412,23 @@ const AUTO = {
      "Василий Прокофьев",
      "Андрей Пикалов"
     ]
+   },
+   {
+    "t": "fbl",
+    "opponent": "Контора",
+    "round": "7 тур",
+    "goals": [],
+    "score": null,
+    "date": "2026-12-06",
+    "time": "19:30",
+    "venue": "МФК СФУ",
+    "post": 2248,
+    "announced": true,
+    "finished": false
    }
   ],
-  "ok": false,
-  "at": "2026-12-06T07:50:04.324Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-06T08:20:04.269Z"
  },
  "vk": {
   "posts": [
@@ -3224,7 +3236,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-06T08:10:04.192Z",
+  "at": "2026-12-06T08:20:04.269Z",
   "via": "widget"
  }
 };
