@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-06T11:10:04.499Z",
+ "updated": "2026-12-06T11:20:03.598Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T11:10:04.499Z"
+   "at": "2026-12-06T11:20:03.598Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T11:10:04.499Z"
+   "at": "2026-12-06T11:20:03.598Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T11:10:04.499Z"
+   "at": "2026-12-06T11:20:03.598Z"
   }
  },
  "telegram": {
@@ -2417,8 +2417,19 @@ const AUTO = {
     "t": "fbl",
     "opponent": "Контора",
     "round": "7 тур",
-    "goals": [],
-    "score": null,
+    "goals": [
+     {
+      "score": "1:0",
+      "scorer": "Иван Обороча",
+      "assist": "Рамиль Халимов",
+      "post": 2250,
+      "at": "2026-12-06T11:20:14+00:00"
+     }
+    ],
+    "score": [
+     1,
+     0
+    ],
     "date": "2026-12-06",
     "time": "19:30",
     "venue": "МФК СФУ",
@@ -2436,9 +2447,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-06T10:40:04.110Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15000 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-06T11:20:03.598Z"
  },
  "vk": {
   "posts": [
@@ -3272,7 +3282,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-06T11:10:04.499Z",
+  "at": "2026-12-06T11:20:03.598Z",
   "via": "widget"
  }
 };
