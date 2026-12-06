@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-06T12:28:19.867Z",
+ "updated": "2026-12-06T12:30:04.014Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T12:28:19.867Z"
+   "at": "2026-12-06T12:30:04.014Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T12:28:19.867Z"
+   "at": "2026-12-06T12:30:04.014Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T12:28:19.867Z"
+   "at": "2026-12-06T12:30:04.014Z"
   }
  },
  "telegram": {
@@ -2561,7 +2561,8 @@ const AUTO = {
      "id": 2249,
      "photo": "https://cdn4.telesco.pe/file/VHOOE6RMas3XGAxkZnf8d_jaYrmNCT9W7tigeHgSSv6SVy3pn-hNiYBDvbOHF4Oraz7OPgIB5-Yd5nD7ESTSIo4T7kav9uwEZmWo5yrvkAvhWg0KjcB1vBT_M44EX7XrzxuS6Pgi4yl6UPe5kftpL4ZLBisnfWlAAsJ3_HrdMe_grNNHVzQwy9mgmcLLcArgaWrCPgsiwJoYjJsTfy7tTlljHKqISbL3VW8ZrHiqQqtWAv8Wp-NztwIR-LF8ez-pha-1YLy7w-e2m-JJZjBjXv4SwRMigWs7Io8r0TUGwAP_lwqLKTHc9jVG_BWnMHC3T9g8fIU6NhCkaStjHph9Dg.jpg"
     },
-    "finished": false,
+    "endAt": "2026-12-06T12:24:12+00:00",
+    "finished": true,
     "lineup": [
      "Степан Мельников",
      "Владислав Мурзин",
@@ -2569,9 +2570,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-06T12:19:22.444Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-06T12:30:04.014Z"
  },
  "vk": {
   "posts": [
@@ -3405,7 +3405,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-06T12:28:19.867Z",
+  "at": "2026-12-06T12:30:04.014Z",
   "via": "widget"
  }
 };
