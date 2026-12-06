@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-06T17:40:04.512Z",
+ "updated": "2026-12-06T17:50:03.727Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T17:40:04.512Z"
+   "at": "2026-12-06T17:50:03.727Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T17:40:04.512Z"
+   "at": "2026-12-06T17:50:03.727Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T17:40:04.512Z"
+   "at": "2026-12-06T17:50:03.727Z"
   }
  },
  "telegram": {
@@ -2570,12 +2570,24 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-06T17:10:04.426Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-06T17:50:03.727Z"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4116,
+    "date": "2026-12-06T17:44:48.000Z",
+    "text": "❗️ИТОГ МАТЧА❗️\n\nПервая осечка на чемпионате города. Отдали свою игру, не выдержали давление соперника во 2 тайме. Зарабатываем одно очко, делаем выводы!😤\n\nДальше больше!🌟",
+    "photos": [
+     {
+      "big": "https://sun9-67.userapi.com/s/v1/ig2/SZEO-X4ie7vVdfXdzD7U6r6YWE649J-VWk3R04SmdXQk1NVNPgZlAsYHn7dYGHL-JrowoLBjqKeqz6OIoXjbbADh.jpg?quality=95&crop=0,0,1254,1254&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&cs=640x0",
+      "small": "https://sun9-67.userapi.com/s/v1/ig2/SZEO-X4ie7vVdfXdzD7U6r6YWE649J-VWk3R04SmdXQk1NVNPgZlAsYHn7dYGHL-JrowoLBjqKeqz6OIoXjbbADh.jpg?quality=95&crop=0,0,1254,1254&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4116"
+   },
    {
     "id": 4115,
     "date": "2026-12-06T10:21:24.000Z",
@@ -3406,7 +3418,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-06T17:40:04.512Z",
+  "at": "2026-12-06T17:50:03.727Z",
   "via": "widget"
  }
 };
