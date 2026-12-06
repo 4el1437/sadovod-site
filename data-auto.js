@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-06T11:30:04.105Z",
+ "updated": "2026-12-06T11:40:04.331Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T11:30:04.105Z"
+   "at": "2026-12-06T11:40:04.331Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T11:30:04.105Z"
+   "at": "2026-12-06T11:40:04.331Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T11:30:04.105Z"
+   "at": "2026-12-06T11:40:04.331Z"
   }
  },
  "telegram": {
@@ -2266,7 +2266,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2191,
-     "photo": "https://cdn4.telesco.pe/file/GKmFJ5xz0dlseDDTKG728ISMhiP-3qBT-KSpjMAQVCoTaqXfbebLAXfYD9aws0JZVBzGUjhQYJlVc5AkpqYmAH4qctmtFfH0ck4MJ5Np-x5557j8PFkoFBYAPUd-fskV-Cfafhcet4kt4preA_SpCwqmWAX6CUOMm-xEztb9newAMd1d0rI_X0Qxbe8cDXLz09DjSJk6ifLgYxjan-3O75gy7FeCnYc-1s7mpXaEjwvx5DKo8440Q5jii2ADnaPyHmJy80yNU3Gk5XdSXzaMNBemn0HnA0JeenhpoYInw4QsdZciQjMugq6UnvimlyFVAPX6nDo2EJCCbxgGBQ9jlg.jpg"
+     "photo": "https://cdn4.telesco.pe/file/RIbQ0Z-d9U_cnzHauQ4ui03yA7x183jOHJ1tRYWkutuvovqhiofbXm4bJeU86z_oOrC1x0MZjxsoBnE8ayCpIK2f2oudb_ER_VnayqoBW9cvHCidmDu4eo5Y2-eCnJ1OAUMeSNUwZKZnvz-PtlomabEVPO99x_DiMVo6gQ92DPF3ZEDvT-_Emdf2rJprQ3VvcPHwRyWYQvBdWSt7A-IxTYwD80qCXIvoGuSSKzTG4biphV0Rbj7wTH7Kmn0_Ykkupl2x6qsAhQJBClcZ4z24eclo-XAl8lbfk4Sgezg7yDfT6Le3le09DGutpMogdcoyavuTcrsOhShmFH4f_Y3toA.jpg"
     },
     "stream": "https://vk.ru/wall-218166313_2408",
     "endAt": "2026-11-23T15:43:09+00:00",
@@ -2424,11 +2424,31 @@ const AUTO = {
       "assist": "Рамиль Халимов",
       "post": 2250,
       "at": "2026-12-06T11:20:14+00:00"
+     },
+     {
+      "score": "2:0",
+      "scorer": "Александр Дьяченко",
+      "assist": "Владислав Мурзин",
+      "post": 2251,
+      "at": "2026-12-06T11:25:53+00:00"
+     },
+     {
+      "score": "3:0",
+      "scorer": "Артур Мустафин",
+      "assist": "Александр Дьяченко",
+      "post": 2253,
+      "at": "2026-12-06T11:32:11+00:00"
+     },
+     {
+      "score": "3:1",
+      "opp": true,
+      "post": 2254,
+      "at": "2026-12-06T11:36:12+00:00"
      }
     ],
     "score": [
-     1,
-     0
+     3,
+     1
     ],
     "date": "2026-12-06",
     "time": "19:30",
@@ -2447,9 +2467,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-06T11:20:03.598Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-06T11:40:04.331Z"
  },
  "vk": {
   "posts": [
@@ -3283,7 +3302,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-06T11:30:04.105Z",
+  "at": "2026-12-06T11:40:04.331Z",
   "via": "widget"
  }
 };
