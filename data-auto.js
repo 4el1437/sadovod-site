@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-06T12:10:04.062Z",
+ "updated": "2026-12-06T12:19:22.444Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T12:10:04.062Z"
+   "at": "2026-12-06T12:19:22.444Z"
   },
   "fbl": {
    "standings": [
@@ -1169,7 +1169,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T12:10:04.062Z"
+   "at": "2026-12-06T12:19:22.444Z"
   },
   "cup": {
    "standings": [],
@@ -1200,7 +1200,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-06T12:10:04.062Z"
+   "at": "2026-12-06T12:19:22.444Z"
   }
  },
  "telegram": {
@@ -2463,11 +2463,94 @@ const AUTO = {
       "opp": true,
       "post": 2257,
       "at": "2026-12-06T11:59:38+00:00"
+     },
+     {
+      "score": "4:4",
+      "opp": true,
+      "post": 2258,
+      "at": "2026-12-06T12:05:54+00:00"
+     },
+     {
+      "score": "4:5",
+      "opp": true,
+      "post": 2259,
+      "at": "2026-12-06T12:11:10+00:00"
+     },
+     {
+      "score": "5:5",
+      "scorer": null,
+      "assist": null,
+      "post": 2260,
+      "at": "2026-12-06T12:11:29+00:00"
+     },
+     {
+      "score": "5:6",
+      "opp": true,
+      "post": 2261,
+      "at": "2026-12-06T12:11:54+00:00"
+     },
+     {
+      "score": "6:6",
+      "scorer": null,
+      "assist": null,
+      "post": 2262,
+      "at": "2026-12-06T12:12:17+00:00"
+     },
+     {
+      "score": "6:7",
+      "opp": true,
+      "post": 2263,
+      "at": "2026-12-06T12:12:38+00:00"
+     },
+     {
+      "score": "7:7",
+      "scorer": null,
+      "assist": null,
+      "post": 2264,
+      "at": "2026-12-06T12:13:02+00:00"
+     },
+     {
+      "score": "7:8",
+      "opp": true,
+      "post": 2265,
+      "at": "2026-12-06T12:13:27+00:00"
+     },
+     {
+      "score": "8:8",
+      "scorer": null,
+      "assist": null,
+      "post": 2266,
+      "at": "2026-12-06T12:13:43+00:00"
+     },
+     {
+      "score": "8:9",
+      "opp": true,
+      "post": 2267,
+      "at": "2026-12-06T12:14:07+00:00"
+     },
+     {
+      "score": "9:9",
+      "scorer": null,
+      "assist": null,
+      "post": 2268,
+      "at": "2026-12-06T12:14:27+00:00"
+     },
+     {
+      "score": "9:10",
+      "opp": true,
+      "post": 2269,
+      "at": "2026-12-06T12:14:52+00:00"
+     },
+     {
+      "score": "9:11",
+      "opp": true,
+      "post": 2270,
+      "at": "2026-12-06T12:15:35+00:00"
      }
     ],
     "score": [
-     4,
-     3
+     9,
+     11
     ],
     "date": "2026-12-06",
     "time": "19:30",
@@ -2486,9 +2569,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-06T12:00:03.926Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-06T12:19:22.444Z"
  },
  "vk": {
   "posts": [
@@ -3322,7 +3404,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-06T12:10:04.062Z",
+  "at": "2026-12-06T12:19:22.444Z",
   "via": "widget"
  }
 };
