@@ -71,5 +71,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # GitHub Pages иногда отвечает «Deployment failed, try again later» или
+      # «No artifacts named github-pages» — это сбой на их стороне. Ждём минуту и пробуем ещё раз.
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4

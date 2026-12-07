@@ -776,8 +776,9 @@ async function main() {
 
   // перезаписываем файл только если изменились сами данные (метки времени не считаются),
   // чтобы бот не делал коммит каждые 20 минут впустую
-  // (текст ошибки тоже не считается: «timed out after 15002 ms» каждый раз чуть другой)
-  const stripTimes = (o) => JSON.stringify(o, (k, v) => (k === "updated" || k === "at" || k === "error" ? undefined : v));
+  // Статус источника (ok/error) тоже не считается: телеграм с сервера то открывается, то нет,
+  // и каждое такое мигание давало коммит + деплой сайта каждые 10 минут без новых данных
+  const stripTimes = (o) => JSON.stringify(o, (k, v) => (["updated", "at", "error", "ok"].includes(k) ? undefined : v));
   if (prev.tournaments && stripTimes(prev) === stripTimes(result)) {
     console.log("Данные не изменились — data-auto.js не трогаю");
     return;
