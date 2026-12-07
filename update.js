@@ -394,9 +394,50 @@ function tgMatches(posts, cfg) {
   const rules = cfg.rules.map((r) => ({ ...r, re: new RegExp(r.match, "i") }));
   const local = (dt) => new Date(new Date(dt).getTime() + cfg.tz * 36e5).toISOString(); // время Красноярска
   const res = [];
-  let cur = null;
+  const prevData = loadPrev();
   // пост VK «wall-…_N» с видео → ссылка на само видео (из data-auto.js)
-  const vkVideo = new Map((loadPrev().vk?.posts || []).filter((x) => x.video?.link).map((x) => [String(x.id), x.video.link]));
+  const vkVideo = new Map((prevData.vk?.posts || []).filter((x) => x.video?.link).map((x) => [String(x.id), x.video.link]));
+  const lc = (s) => (s || "").toLowerCase().replace(/ё/g, "е");
+  // В один день бывает два матча (город + ФБЛ), и оба анонса выходят ДО первой игры.
+  // Поэтому пост со счётом относим не к последнему анонсу, а к матчу, который идёт в момент поста:
+  // начатый и не законченный, иначе — с самым ранним началом в окне [начало − 45 мин; начало + 4 ч].
+  const kick = (m) => (m.date && m.time ? Date.parse(`${m.date}T${m.time}:00Z`) - cfg.tz * 36e5 : null);
+  const inWindow = (m, at, before, after) => {
+    const k = kick(m);
+    if (k != null) return at >= k - before && at <= k + after;
+    if (m.date) return m.date === local(new Date(at).toISOString()).slice(0, 10);
+    return at - m.hdrAt < 12 * 36e5; // анонс без даты — ближайшие 12 часов
+  };
+  const byKick = (a, b) => (kick(a) ?? a.hdrAt) - (kick(b) ?? b.hdrAt);
+  let last = null; // последний анонсированный матч — запасной вариант, если по времени ничего не подошло
+  const active = (at) => {
+    const open = res.filter((m) => !m.done && inWindow(m, at, 45 * 6e4, 4 * 36e5));
+    return open.find((m) => m.goals.length) || open.sort(byKick)[0] || (last && !last.done ? last : null);
+  };
+  // «Состав на матч» выкладывают за 0,5–3 часа до начала: ближайший ещё не начавшийся матч;
+  // «СОСТАВ НА МАТЧ ФБЛ» / «… С СИАЛом» — подсказка, к какому из двух
+  const lineupTarget = (at, flat) => {
+    let open = res.filter((m) => !m.done && inWindow(m, at, 8 * 36e5, 60 * 6e4)).sort(byKick);
+    const hint = open.filter((m) => (m.t && rules.some((r) => r.t === m.t && r.re.test(flat))) || lc(flat).includes(lc(m.opponent).slice(0, 4)));
+    if (hint.length) open = hint;
+    return open[0] || (last && !last.done ? last : null);
+  };
+  // «Матч окончен, ничья», а счёт неравный — значит, по ходу выложили серию пенальти
+  // (посты каждые ~20 секунд в конце). Основное время — счёт перед этой серией.
+  const finish = (m, p, text) => {
+    m.done = true;
+    m.endAt = p.dt;
+    if (!m.score || m.score[0] === m.score[1] || !/ничь|пенал|послематч/i.test(text)) return;
+    const gs = m.goals.filter((g) => !g.fin);
+    let s = gs.length - 1;
+    while (s > 0 && Date.parse(gs[s].at) - Date.parse(gs[s - 1].at) < 90e3) s--;
+    const base = s > 0 ? gs[s - 1].score.split(":").map(Number) : [0, 0];
+    if (s >= gs.length - 1 || base[0] !== base[1]) return;
+    const shoot = new Set(gs.slice(s));
+    m.pens = [m.score[0] - base[0], m.score[1] - base[1]];
+    m.goals = m.goals.filter((g) => !shoot.has(g));
+    m.score = base;
+  };
   const streamOf = (p, flat) => {
     const st = flat.match(STREAM_RE)?.[0] || (p.links || []).find((u) => STREAM_RE.test(u));
     if (st) return st;
@@ -405,8 +446,9 @@ function tgMatches(posts, cfg) {
   };
   for (const p of posts) {
     const flat = p.text.replace(/\s+/g, " ");
-    // картинка «Состав на матч» → к текущему матчу (до проверки шапки: такой пост может её повторять)
-    if (cur && !cur.done && /состав на/i.test(flat) && p.photos?.length) cur.lineupPost = { id: p.id, photo: p.photos[0] };
+    const at = Date.parse(p.dt);
+    // картинка «Состав на матч» → к ближайшему матчу (до проверки шапки: такой пост может её повторять)
+    if (/состав на/i.test(flat) && p.photos?.length) { const lm = lineupTarget(at, flat); if (lm) lm.lineupPost = { id: p.id, photo: p.photos[0] }; }
     // шапка матча
     const rule = /садовод/i.test(flat) && rules.find((r) => r.re.test(flat));
     // соперник: «Садовод - Соперник» или наоборот «ФК Соперник - ФК Садовод»
@@ -417,13 +459,18 @@ function tgMatches(posts, cfg) {
     if ((rule || bare) && opp) {
       const opponent = opp[1].replace(/[«»"]/g, "").replace(/[^\p{L}\p{N})]+$/u, "").trim(); // хвостовые эмодзи («Кобра☄️») — прочь
       const round = flat.match(/(1\/\d+ финала|\d+ тур|финал|полуфинал)/i)?.[1] || "";
-      if (!cur || cur.done || cur.opponent.toLowerCase() !== opponent.toLowerCase()) {
-        cur = { t: rule ? rule.t : null, opponent, round, goals: [], score: null, date: "", time: "", venue: "", done: false, post: p.id, announced: false };
+      const info = announceInfo(p.text);
+      // повторный анонс того же матча (другим постом, без турнира и т.п.) — дополняет уже известный
+      const day = local(p.dt).slice(0, 10);
+      const near = (d) => !d || Math.abs(Date.parse(d) - Date.parse(day)) <= 3 * 864e5;
+      let cur = res.find((m) => !m.done && lc(m.opponent) === lc(opponent) && near(m.date) && (!info.date || !m.date || m.date === info.date));
+      if (!cur) {
+        cur = { t: rule ? rule.t : null, opponent, round, goals: [], score: null, date: "", time: "", venue: "", done: false, post: p.id, announced: false, hdrAt: at };
         res.push(cur);
       }
+      last = cur;
       if (rule && !cur.t) cur.t = rule.t;
       // анонс: дата, время, место (повторные анонсы дополняют пустые поля)
-      const info = announceInfo(p.text);
       if (info.date) { cur.date ||= info.date; cur.announced = true; }
       if (info.time) cur.time ||= info.time;
       if (info.venue) cur.venue ||= info.venue;
@@ -433,7 +480,8 @@ function tgMatches(posts, cfg) {
       if (hs && !cur.stream) cur.stream = hs;
       continue;
     }
-    if (!cur || cur.done) continue;
+    const cur = active(at);
+    if (!cur) continue;
     // ссылка на трансляцию (VK видео/лайв, YouTube, Twitch) — первая найденная
     const st = streamOf(p, flat);
     if (st && !cur.stream) cur.stream = st;
@@ -450,27 +498,40 @@ function tgMatches(posts, cfg) {
       if (/матч (закончен|окончен)/i.test(g[3])) {
         if (ours === prev[0]) for (let k = prev[1] + 1; k <= theirs; k++) cur.goals.push({ score: `${ours}:${k}`, opp: true, post: p.id, at: p.dt, fin: true }); // время поста — конец матча, не время гола
         cur.score = [ours, theirs];
-        cur.done = true;
-        cur.endAt = p.dt;
+        finish(cur, p, flat);
         continue;
       }
       // минута гола, если её написали в посте: «5:1 13' Андрей Суздаль (Ярослав Ромашин)» или «… 13 мин»
       const mr = /(?:^|\s)(\d{1,2})\s*(?:'|’|′|мин\.?)(?=\s|$)/i;
       const min = g[3].match(mr) ? +g[3].match(mr)[1] : undefined;
+      const rest = g[3].replace(mr, " ").trim();
+      const nm = rest.match(/^([^(]*?)\s*(?:\(\s*([^)]*?)\s*\))?\s*$/);
+      const norm = (s) => (s || "").replace(/\s+/g, " ").trim();
+      const scorer = norm(nm?.[1]) || null, assist = norm(nm?.[2]) || null;
+      // тот же счёт ещё раз, но с другим автором — исправление прошлого поста («4:1 Прокофьев» → «4:1 Суздаль»)
+      const same = scorer && ours === prev[0] && theirs === prev[1] && cur.goals.findLast((x) => x.score === `${ours}:${theirs}` && !x.opp);
+      if (same) {
+        Object.assign(same, { scorer, assist, post: p.id }, min != null ? { min } : {});
+        continue;
+      }
       if (ours > prev[0]) {
-        const rest = g[3].replace(mr, " ").trim();
-        const m = rest.match(/^([^(]*?)\s*(?:\(\s*([^)]*?)\s*\))?\s*$/);
-        const norm = (s) => (s || "").replace(/\s+/g, " ").trim();
-        cur.goals.push({ score: `${ours}:${theirs}`, scorer: norm(m?.[1]) || null, assist: norm(m?.[2]) || null, post: p.id, at: p.dt, min });
+        cur.goals.push({ score: `${ours}:${theirs}`, scorer, assist, post: p.id, at: p.dt, min });
       } else if (theirs > prev[1]) {
         cur.goals.push({ score: `${ours}:${theirs}`, opp: true, post: p.id, at: p.dt, min });
       }
       cur.score = [ours, theirs];
       continue;
     }
-    if (/матч (закончен|окончен)/i.test(flat)) { cur.done = true; cur.endAt = p.dt; }
+    if (/матч (закончен|окончен)/i.test(flat)) finish(cur, p, flat);
   }
-  return res.filter((m) => m.t && (m.goals.length || m.done || m.announced)).map(({ done, ...m }) => ({ ...m, finished: done }));
+  // анонс без названия турнира («ФК Садовод - МК24-Дзержинец, 📆 6 декабря») — турнир ищем
+  // в расписаниях турниров: у кого в эти дни (±3 дня) матч с этим соперником
+  for (const m of res) if (!m.t && m.date) {
+    for (const [tid, td] of Object.entries(prevData.tournaments || {})) {
+      if ((td.matches || []).some((x) => (lc(x.home) === lc(m.opponent) || lc(x.away) === lc(m.opponent)) && Math.abs(Date.parse(x.date) - Date.parse(m.date)) <= 3 * 864e5)) { m.t = tid; break; }
+    }
+  }
+  return res.filter((m) => m.t && (m.goals.length || m.done || m.announced)).map(({ done, hdrAt, ...m }) => ({ ...m, finished: done }));
 }
 
 // =====================================================================
@@ -604,10 +665,18 @@ async function ocrLineup(url, players) {
   });
   const bw = await img.getBufferAsync(Jimp.MIME_PNG);
   const worker = await createWorker("rus", 1, { cachePath: path.join(DIR, ".ocr-cache") });
-  const t1 = (await worker.recognize(buf)).data.text;
-  const t2 = (await worker.recognize(bw)).data.text;
+  // Шаблон с двумя столбцами и крупными номерами: в режиме по умолчанию («один блок текста»)
+  // tesseract путает строки и находит 3–4 фамилии. Читаем в нескольких режимах и объединяем:
+  // 3 — автоматическая разметка, 11 — разрозненный текст (ещё и на уменьшенной картинке —
+  // курсив крупным кеглем он читает хуже).
+  const texts = [];
+  const read = async (psm, b) => { try { await worker.setParameters({ tessedit_pageseg_mode: psm }); texts.push((await worker.recognize(b)).data.text); } catch {} };
+  await read("3", buf);
+  await read("3", bw);
+  await read("11", bw);
+  await read("11", await img.clone().scale(0.5).getBufferAsync(Jimp.MIME_PNG));
   await worker.terminate();
-  return [...new Set([...namesInText(t1, players), ...namesInText(t2, players)])];
+  return [...new Set(texts.flatMap((t) => namesInText(t, players)))];
 }
 
 // =====================================================================

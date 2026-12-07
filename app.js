@@ -71,8 +71,9 @@ const buildT = () => TOURNAMENTS.map((t) => {
       if (tm.endAt) hit.endAt = tm.endAt;
       // время начала — по телеграму команды («Стартуем в 19:15!» точнее расписания лиги), если не задано вручную в data.js
       if (tm.time && !MANUAL_MATCHES.some((x) => x.t === t.id && x.date === hit.date && x.time === hit.time)) hit.time = tm.time; if (!hit.venue && tm.venue) hit.venue = tm.venue; if (tm.lineup?.length) hit.lineup = tm.lineup; if (tm.goals?.length) hit.goals = tm.goals; // авторы голов — по телеграму команды (в протоколах организаторов бывают ошибки в фамилиях)
-      if (!hit.score && tm.score && tm.finished) { hit.score = hit.home === t.team ? tm.score : [tm.score[1], tm.score[0]]; hit.tgScore = true; } if (!hit.round) hit.round = tidyRound(tm.round); }
-    else matches.set("tg" + tm.post, { date: tm.date, time: tm.time || "", home: t.team, away: opp, score: tm.finished ? tm.score : null, tgScore: tm.finished, venue: tm.venue || "", announced: !tm.finished, round: tidyRound(tm.round), goals: tm.goals, endAt: tm.endAt, lineup: tm.lineup, stream: tm.stream, liveScore: !tm.finished && tm.score ? tm.score : null });
+      if (!hit.score && tm.score && tm.finished) { hit.score = hit.home === t.team ? tm.score : [tm.score[1], tm.score[0]]; hit.tgScore = true; } if (!hit.round) hit.round = tidyRound(tm.round);
+      if (tm.pens && !hit.pens) hit.pens = flip(tm.pens, hit.home); }
+    else matches.set("tg" + tm.post, { date: tm.date, time: tm.time || "", home: t.team, away: opp, score: tm.finished ? tm.score : null, tgScore: tm.finished, venue: tm.venue || "", announced: !tm.finished, round: tidyRound(tm.round), goals: tm.goals, endAt: tm.endAt, lineup: tm.lineup, stream: tm.stream, liveScore: !tm.finished && tm.score ? tm.score : null, pens: tm.pens });
   }
   // счёт есть только в телеграме (организатор ещё не обновил таблицу) — сами дописываем матч в таблицу:
   // победа 3, ничья 1, поражение 0, мячи — нам и сопернику. Как только придёт официальная таблица с этим матчем, правка исчезнет.
@@ -143,6 +144,8 @@ function result(m) {
   return ours > theirs ? "W" : ours < theirs ? "L" : "D";
 }
 const RES_TXT = { W: "Победа", D: "Ничья", L: "Поражение" };
+// серия пенальти после ничьей: «4 : 4 (пен. 5:7)»
+const pensTag = (m) => (m.score && m.pens ? `<small class="match__pens">пен. ${m.pens[0]}:${m.pens[1]}</small>` : "");
 const RES_LETTER = { W: "В", D: "Н", L: "П" };
 
 // идёт ли матч сейчас: от 30 минут до начала до 3 часов после, пока нет итогового счёта
@@ -158,7 +161,7 @@ const countdownTag = (m) => `<span class="countdown" data-at="${kickoff(m).toISO
 function matchCard(m) {
   const r = result(m);
   const live = isLive(m), sc = m.score || m.liveScore;
-  const center = sc ? `<div class="match__score">${sc[0]} : ${sc[1]}</div>` : `<div class="match__vs">${m.time ? localTime(m) : "vs"}</div>`;
+  const center = sc ? `<div class="match__score">${sc[0]} : ${sc[1]}${pensTag(m)}</div>` : `<div class="match__vs">${m.time ? localTime(m) : "vs"}</div>`;
   const tag = r ? `<span class="badge ${r}">${RES_TXT[r]}</span>` : live ? `<span class="live-badge">● онлайн</span>` : m.time ? countdownTag(m) : "";
   const t = TBY[m.t];
   return `<div class="card match match--link" data-match="${esc(m.key)}" tabindex="0" role="button" aria-label="Матч: ${esc(m.home)} — ${esc(m.away)}">
@@ -684,7 +687,7 @@ function matchBody(m) {
     <div class="match__meta"><span>${whenText(m)}</span><span class="tag tag-${m.t}">${esc(t.short)}${m.round ? " · " + esc(m.round) : ""}</span></div>
     <div class="match__row mm__row">
       <div class="match__team ${isUs(m, m.home) ? "us" : ""}">${esc(m.home)}</div>
-      ${sc ? `<div class="match__score">${sc[0]} : ${sc[1]}</div>` : `<div class="match__vs">${m.time ? localTime(m) : "vs"}</div>`}
+      ${sc ? `<div class="match__score">${sc[0]} : ${sc[1]}${pensTag(m)}</div>` : `<div class="match__vs">${m.time ? localTime(m) : "vs"}</div>`}
       <div class="match__team ${isUs(m, m.away) ? "us" : ""}">${esc(m.away)}</div>
     </div>
     <div class="mm__status">${status}</div>

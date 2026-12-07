@@ -75,6 +75,7 @@ h2 { font-size: 22px; margin: 32px 0 14px; }
 .match__team.us { color: var(--green); }
 .match__score { font-size: 28px; font-weight: 800; padding: 4px 14px; border-radius: 10px; background: var(--green-light); white-space: nowrap; }
 .match__vs { font-size: 15px; font-weight: 700; color: var(--muted); }
+.match__pens { display: block; font-size: 12px; font-weight: 600; color: var(--muted); text-align: center; line-height: 1.2; }
 .match__foot { margin-top: 12px; font-size: 13px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .badge { display: inline-block; padding: 2px 10px; border-radius: 99px; font-size: 12px; font-weight: 700; color: #fff; }
 .badge.W { background: var(--win); } .badge.D { background: var(--draw); } .badge.L { background: var(--loss); }
