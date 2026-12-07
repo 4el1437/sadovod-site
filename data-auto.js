@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-07T11:40:04.426Z",
+ "updated": "2026-12-07T11:50:04.181Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -11,6 +11,8 @@ const AUTO = {
      "w": 5,
      "d": 0,
      "l": 0,
+     "wp": 0,
+     "lp": 0,
      "gf": 26,
      "ga": 7,
      "pts": 15
@@ -21,6 +23,8 @@ const AUTO = {
      "w": 4,
      "d": 0,
      "l": 0,
+     "wp": 0,
+     "lp": 1,
      "gf": 23,
      "ga": 12,
      "pts": 13
@@ -31,6 +35,8 @@ const AUTO = {
      "w": 3,
      "d": 0,
      "l": 1,
+     "wp": 1,
+     "lp": 0,
      "gf": 28,
      "ga": 14,
      "pts": 11
@@ -41,6 +47,8 @@ const AUTO = {
      "w": 3,
      "d": 0,
      "l": 2,
+     "wp": 0,
+     "lp": 0,
      "gf": 26,
      "ga": 20,
      "pts": 9
@@ -51,6 +59,8 @@ const AUTO = {
      "w": 3,
      "d": 0,
      "l": 2,
+     "wp": 0,
+     "lp": 0,
      "gf": 16,
      "ga": 14,
      "pts": 9
@@ -61,6 +71,8 @@ const AUTO = {
      "w": 2,
      "d": 0,
      "l": 3,
+     "wp": 0,
+     "lp": 0,
      "gf": 20,
      "ga": 17,
      "pts": 6
@@ -71,6 +83,8 @@ const AUTO = {
      "w": 2,
      "d": 0,
      "l": 3,
+     "wp": 0,
+     "lp": 0,
      "gf": 13,
      "ga": 16,
      "pts": 6
@@ -81,6 +95,8 @@ const AUTO = {
      "w": 1,
      "d": 0,
      "l": 4,
+     "wp": 0,
+     "lp": 0,
      "gf": 13,
      "ga": 35,
      "pts": 3
@@ -91,6 +107,8 @@ const AUTO = {
      "w": 0,
      "d": 0,
      "l": 4,
+     "wp": 1,
+     "lp": 0,
      "gf": 13,
      "ga": 29,
      "pts": 2
@@ -101,6 +119,8 @@ const AUTO = {
      "w": 0,
      "d": 0,
      "l": 4,
+     "wp": 0,
+     "lp": 1,
      "gf": 15,
      "ga": 29,
      "pts": 1
@@ -169,10 +189,17 @@ const AUTO = {
      "time": "19:20",
      "home": "Садовод",
      "away": "МК24-ДзержинеЦ",
-     "score": null,
+     "score": [
+      4,
+      4
+     ],
      "venue": "МФК СФУ",
      "link": "https://www.goalstream.org/match/106433892/59261dba",
-     "round": "5 тур"
+     "round": "5 тур",
+     "pens": [
+      5,
+      6
+     ]
     },
     {
      "id": "kf-2026-12-13-Легенда-Садовод",
@@ -220,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T11:40:04.426Z"
+   "at": "2026-12-07T11:50:04.181Z"
   },
   "fbl": {
    "standings": [
@@ -1172,7 +1199,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T11:40:04.426Z"
+   "at": "2026-12-07T11:50:04.181Z"
   },
   "cup": {
    "standings": [],
@@ -1203,7 +1230,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T11:40:04.426Z"
+   "at": "2026-12-07T11:50:04.181Z"
   }
  },
  "telegram": {
@@ -2846,8 +2873,9 @@ const AUTO = {
     "finished": true
    }
   ],
-  "ok": true,
-  "at": "2026-12-07T11:40:04.426Z"
+  "ok": false,
+  "at": "2026-12-07T11:50:04.181Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -3694,7 +3722,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-07T11:40:04.426Z",
+  "at": "2026-12-07T11:50:04.181Z",
   "via": "widget"
  }
 };
