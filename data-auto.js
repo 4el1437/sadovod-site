@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-07T10:30:04.745Z",
+ "updated": "2026-12-07T10:40:04.016Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T10:30:04.745Z"
+   "at": "2026-12-07T10:40:04.016Z"
   },
   "fbl": {
    "standings": [
@@ -1172,7 +1172,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T10:30:04.745Z"
+   "at": "2026-12-07T10:40:04.016Z"
   },
   "cup": {
    "standings": [],
@@ -1203,7 +1203,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T10:30:04.745Z"
+   "at": "2026-12-07T10:40:04.016Z"
   }
  },
  "telegram": {
@@ -2562,7 +2562,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2249,
-     "photo": "https://cdn4.telesco.pe/file/VHOOE6RMas3XGAxkZnf8d_jaYrmNCT9W7tigeHgSSv6SVy3pn-hNiYBDvbOHF4Oraz7OPgIB5-Yd5nD7ESTSIo4T7kav9uwEZmWo5yrvkAvhWg0KjcB1vBT_M44EX7XrzxuS6Pgi4yl6UPe5kftpL4ZLBisnfWlAAsJ3_HrdMe_grNNHVzQwy9mgmcLLcArgaWrCPgsiwJoYjJsTfy7tTlljHKqISbL3VW8ZrHiqQqtWAv8Wp-NztwIR-LF8ez-pha-1YLy7w-e2m-JJZjBjXv4SwRMigWs7Io8r0TUGwAP_lwqLKTHc9jVG_BWnMHC3T9g8fIU6NhCkaStjHph9Dg.jpg"
+     "photo": "https://cdn4.telesco.pe/file/dUXFx1W8kXuEVqA0DhHn1ORpJtNBcu6LSppj_FTGKFqZUrzZJ5SHNYlsTkl-A5qA7GvZJ00vvkk92_6baMdDwZqlVO3jviPtpjlfCJ804JEClEJA4v8pVlsRHM2aiF9S6UGuznW1CQhHVAAVTMkbdZMFJ092Fk0IykYPS-fY-VVF-570tts5T85y4tS_--agKsWRPd5bj3a__m5b-wbPoVqOp4yzGsC20xtoPfLzNjHfSSxGRXv-TUFqOh2dQoC50T-lQLzxbcaUbU0bv41HukMPMRgaT_07IlojvHHp2x3EN04xDlF7OvG47BsRgSeAvkhd5-pi6kic9T0wg2c0iA.jpg"
     },
     "endAt": "2026-12-06T12:24:12+00:00",
     "finished": true,
@@ -2573,9 +2573,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-07T10:10:04.325Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-07T10:40:04.016Z"
  },
  "vk": {
   "posts": [
@@ -3422,7 +3421,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-07T10:30:04.745Z",
+  "at": "2026-12-07T10:40:04.016Z",
   "via": "widget"
  }
 };
