@@ -103,6 +103,9 @@ const MANUAL_MATCHES = [
 // (например "fbl:2026-11-15:Хавзак"). Полностью заменяет состав этого матча.
 const MANUAL_LINEUPS = {
   // "city:2026-11-15": ["Семён Проровский", "Артур Мустафин", "Владислав Мурзин"],
+  // 6.12 — картинки состава не было в канале, взято с анонса «Состав на матч» (7 тур ФБЛ)
+  "fbl:2026-12-06": ["Семён Проровский", "Артём Лагерев", "Андрей Пикалов", "Андрей Супрун", "Владислав Мурзин", "Артур Мустафин",
+    "Александр Андриевич", "Василий Прокофьев", "Андрей Суздаль", "Даниил Кардашов"],
   "fbl:2026-11-15:Рутранс": ["Александр Дьяченко", "Александр Андриевич", "Артур Мустафин", "Анатолий Антропов", "Василий Прокофьев", "Евгений Новиков",
     "Андрей Пикалов", "Кирилл Герасимов", "Андрей Суздаль", "Александр Воропаев", "Семён Проровский"],
   "fbl:2026-11-15:Хавзак": ["Александр Дьяченко", "Александр Андриевич", "Василий Прокофьев", "Артур Мустафин", "Анатолий Антропов", "Андрей Суздаль",
@@ -118,42 +121,42 @@ const MANUAL_STANDINGS = {
 //  Имя пишется «Имя Фамилия» — так же, как в постах канала (по нему считается статистика).
 // ---------------------------------------------------------------------
 const PLAYERS = [
-  { num: 1   , name: "Семён Проровский",       pos: "ВРТ", photo: "img/players/prorovskiy.jpg?v=2" },
-  { num: 99  , name: "Вадим Засим",            pos: "ЗАЩ", photo: "img/players/zasim.jpg" },
+  { num: 1   , name: "Семён Проровский",       pos: "ВРТ", photo: "img/players/prorovskiy.jpg?v=3" },
+  { num: 99  , name: "Вадим Засим",            pos: "ЗАЩ", photo: "img/players/zasim.jpg?v=3" },
   { num: 81  , name: "Сергей Михаль",          pos: "ВРТ", photo: "img/players/mihal.jpg" },
-  { num: 22  , name: "Ярослав Ромашин",        pos: "ЗАЩ", photo: "img/players/romashin.jpg" },
-  { num: 13  , name: "Анатолий Антропов",      pos: "ЗАЩ", photo: "img/players/antropov.jpg", injured: true },
-  { num: 3   , name: "Андрей Супрун",          pos: "ВРТ", photo: "img/players/suprun.jpg" },
+  { num: 22  , name: "Ярослав Ромашин",        pos: "ЗАЩ", photo: "img/players/romashin.jpg?v=3" },
+  { num: 13  , name: "Анатолий Антропов",      pos: "ЗАЩ", photo: "img/players/antropov.jpg?v=3", injured: true },
+  { num: 3   , name: "Андрей Супрун",          pos: "ВРТ", photo: "img/players/suprun.jpg?v=3" },
   { num: 42  , name: "Матвей Маклаков",        pos: "ЗАЩ", photo: "img/players/maklakov.jpg", injured: true },
   { num: 25  , name: "Лев Мормель",            pos: "НАП", photo: "img/players/mormel.jpg" },
-  { num: 97  , name: "Иван Обороча",           pos: "ПЗ",  photo: "img/players/oborocha.jpg?v=2" },
-  { num: 9   , name: "Максим Янгулов",         pos: "НАП", photo: "img/players/yangulov.jpg?v=2" },
-  { num: 4   , name: "Степан Мельников",       pos: "ЗАЩ", photo: "img/players/melnikov.jpg" },
+  { num: 97  , name: "Иван Обороча",           pos: "ПЗ",  photo: "img/players/oborocha.jpg?v=3" },
+  { num: 9   , name: "Максим Янгулов",         pos: "НАП", photo: "img/players/yangulov.jpg?v=3" },
+  { num: 4   , name: "Степан Мельников",       pos: "ЗАЩ", photo: "img/players/melnikov.jpg?v=3" },
   { num: 14  , name: "Евгений Новиков",        pos: "ПЗ",  photo: "img/players/novikov.jpg" },
   { num: 8   , name: "Михаил Фалькенберг",     pos: "ПЗ",  photo: "img/players/falkinberg.jpg?v=2" },
   { num: 55  , name: "Артём Лагерев",          pos: "ВРТ", photo: "img/players/lagerev.jpg" },
   { num: 10  , name: "Александр Дьяченко",     pos: "НАП", photo: "img/players/dyachenko.jpg" },
   { num: 19  , name: "Никита Трифанов",        pos: "НАП", photo: "img/players/trifanov.jpg", injured: true },
   { num: 95  , name: "Александр Воропаев",     pos: "ПЗ",  photo: "img/players/voropaev.jpg" },
-  { num: 17  , name: "Александр Андриевич",    pos: "НАП", captain: true, photo: "img/players/andrievich.jpg" },
-  { num: 7   , name: "Владислав Мурзин",       pos: "ПЗ",  photo: "img/players/murzin.jpg" },
+  { num: 17  , name: "Александр Андриевич",    pos: "НАП", captain: true, photo: "img/players/andrievich.jpg?v=3" },
+  { num: 7   , name: "Владислав Мурзин",       pos: "ПЗ",  photo: "img/players/murzin.jpg?v=3" },
   { num: 52  , name: "Василий Прокофьев",      pos: "ПЗ",  photo: "img/players/prokofev.jpg" },
   { num: 12  , name: "Артур Мустафин",         pos: "ЗАЩ", photo: "img/players/mustafin.jpg" },
-  { num: 11  , name: "Кирилл Герасимов",       pos: "ЗАЩ", photo: "img/players/gerasimov.jpg" },
-  { num: 18  , name: "Данил Скуратов",         pos: "НАП", photo: "" },
+  { num: 11  , name: "Кирилл Герасимов",       pos: "ЗАЩ", photo: "img/players/gerasimov.jpg?v=3" },
+  { num: 18  , name: "Данил Скуратов",         pos: "НАП", photo: "img/players/skuratov.jpg?v=3" },
   { num: 47  , name: "Александр Бредов",       pos: "ПЗ",  photo: "img/players/bredov.jpg", injured: true },
-  { num: 23  , name: "Рамиль Халимов",         pos: "ЗАЩ", photo: "" },
-  { num: 5   , name: "Андрей Пикалов",         pos: "ЗАЩ", photo: "img/players/pikalov.jpg" },
+  { num: 23  , name: "Рамиль Халимов",         pos: "ЗАЩ", photo: "img/players/halimov.jpg?v=3" },
+  { num: 5   , name: "Андрей Пикалов",         pos: "ЗАЩ", photo: "img/players/pikalov.jpg?v=3" },
   { num: 82  , name: "Андрей Суздаль",         pos: "НАП", photo: "img/players/suzdal.jpg" },
-  { num: 69  , name: "Александр Шурыгин",      pos: "ПЗ",  photo: "img/players/shurigin.jpg" },
+  { num: 69  , name: "Александр Шурыгин",      pos: "ПЗ",  photo: "img/players/shurigin.jpg?v=3" },
   { num: 93  , name: "Даниил Кардашов",        pos: "ЗАЩ", photo: "" },
   { num: null, name: "Григорий Ирхин",         pos: "ПЗ",  photo: "img/players/irkhin.jpg" },
 ];
 
 // Тренеры и руководство
 const STAFF = [
-  { name: "Вадим Засим",      role: "Тренер",   photo: "img/players/zasim.jpg" },
-  { name: "Семён Проровский", role: "Директор", photo: "img/players/prorovskiy.jpg?v=2" },
+  { name: "Вадим Засим",      role: "Тренер",   photo: "img/players/zasim.jpg?v=3" },
+  { name: "Семён Проровский", role: "Директор", photo: "img/players/prorovskiy.jpg?v=3" },
 ];
 
 // ---------------------------------------------------------------------
