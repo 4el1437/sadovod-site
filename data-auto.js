@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-07T11:50:04.181Z",
+ "updated": "2026-12-07T21:40:03.671Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T11:50:04.181Z"
+   "at": "2026-12-07T21:40:03.671Z"
   },
   "fbl": {
    "standings": [
@@ -263,13 +263,13 @@ const AUTO = {
     },
     {
      "team": "КАТТ",
-     "p": 7,
-     "w": 6,
+     "p": 6,
+     "w": 5,
      "d": 1,
      "l": 0,
      "gf": 70,
      "ga": 26,
-     "pts": 19
+     "pts": 16
     },
     {
      "team": "ВИТЭН",
@@ -343,12 +343,12 @@ const AUTO = {
     },
     {
      "team": "Курама",
-     "p": 6,
+     "p": 5,
      "w": 1,
      "d": 0,
-     "l": 5,
+     "l": 4,
      "gf": 29,
-     "ga": 67,
+     "ga": 62,
      "pts": 3
     },
     {
@@ -1164,16 +1164,111 @@ const AUTO = {
     {
      "id": "vs-2026-12-06-Контора",
      "date": "2026-12-06",
-     "time": "19:30",
+     "time": "",
      "home": "СФУ",
      "away": "Контора",
      "score": [
       12,
       4
      ],
-     "venue": "- 12:4 Спорткомплекс СФУ",
+     "venue": "",
      "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
-     "round": ""
+     "round": "",
+     "goals": [
+      {
+       "score": "1:0",
+       "min": 2,
+       "scorer": "Андрей Пикалов",
+       "assist": "Александр Андриевич"
+      },
+      {
+       "score": "2:0",
+       "min": 3,
+       "scorer": "Владислав Мурзин",
+       "assist": "Артур Мустафин"
+      },
+      {
+       "score": "3:0",
+       "min": 10,
+       "scorer": "Владислав Мурзин",
+       "assist": null
+      },
+      {
+       "score": "4:0",
+       "min": 21,
+       "scorer": "Артём Лагерев",
+       "assist": "Василий Прокофьев"
+      },
+      {
+       "score": "5:0",
+       "min": 23,
+       "scorer": "Артур Мустафин",
+       "assist": "Владислав Мурзин"
+      },
+      {
+       "score": "6:0",
+       "min": 24,
+       "scorer": "Александр Андриевич",
+       "assist": "Владислав Мурзин"
+      },
+      {
+       "score": "7:0",
+       "min": 25,
+       "scorer": "Андрей Пикалов",
+       "assist": "Владислав Мурзин"
+      },
+      {
+       "score": "7:1",
+       "opp": true,
+       "min": 25
+      },
+      {
+       "score": "7:2",
+       "opp": true,
+       "min": 29
+      },
+      {
+       "score": "8:2",
+       "min": 33,
+       "scorer": "Андрей Супрун",
+       "assist": null
+      },
+      {
+       "score": "9:2",
+       "min": 35,
+       "scorer": "Александр Андриевич",
+       "assist": "Владислав Мурзин"
+      },
+      {
+       "score": "10:2",
+       "min": 37,
+       "scorer": "Владислав Мурзин",
+       "assist": "Артур Мустафин"
+      },
+      {
+       "score": "10:3",
+       "opp": true,
+       "min": 41
+      },
+      {
+       "score": "10:4",
+       "opp": true,
+       "min": 42
+      },
+      {
+       "score": "11:4",
+       "min": 43,
+       "scorer": "Артур Мустафин",
+       "assist": "Андрей Пикалов"
+      },
+      {
+       "score": "12:4",
+       "min": 46,
+       "scorer": "Андрей Суздаль",
+       "assist": "Василий Прокофьев"
+      }
+     ],
+     "mvp": "Владислав Мурзин"
     },
     {
      "id": "vs-2026-12-09-ОРИОН-МОТОРС (ВГ)",
@@ -1199,7 +1294,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T11:50:04.181Z"
+   "at": "2026-12-07T21:40:03.671Z"
   },
   "cup": {
    "standings": [],
@@ -1230,7 +1325,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T11:50:04.181Z"
+   "at": "2026-12-07T21:40:03.671Z"
   }
  },
  "telegram": {
@@ -2873,9 +2968,8 @@ const AUTO = {
     "finished": true
    }
   ],
-  "ok": false,
-  "at": "2026-12-07T11:50:04.181Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-07T21:40:03.671Z"
  },
  "vk": {
   "posts": [
@@ -3722,7 +3816,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-07T11:50:04.181Z",
+  "at": "2026-12-07T21:40:03.671Z",
   "via": "widget"
  }
 };
