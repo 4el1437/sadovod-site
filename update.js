@@ -711,8 +711,17 @@ async function main() {
   if (ctx.TELEGRAM) {
     process.stdout.write(`▶ Telegram @${ctx.TELEGRAM.channel} … `);
     try {
-      const posts = await tgPosts(ctx.TELEGRAM);
-      result.telegram = { matches: tgMatches(posts, ctx.TELEGRAM), ok: true, at: result.updated };
+      // t.me с сервера иногда не открывается (таймаут) — тогда разбираем уже скачанные посты
+      // из tg-cache.json: правки разбора (и lineups.json) применяются, даже пока телеграм недоступен
+      let posts, offline = null;
+      try { posts = await tgPosts(ctx.TELEGRAM); }
+      catch (e) {
+        offline = e.message;
+        posts = Object.values(JSON.parse(fs.readFileSync(TG_CACHE, "utf8"))).sort((a, b) => a.id - b.id);
+        if (!posts.length) throw e;
+        process.stdout.write(`телеграм недоступен (${e.message.split("\n").pop()}), разбираю сохранённые посты … `);
+      }
+      result.telegram = { matches: tgMatches(posts, ctx.TELEGRAM), ok: !offline, at: result.updated, ...(offline ? { error: offline } : {}) };
       // составы на матч: распознаём картинки (один раз на пост, результат в lineups.json)
       let lc = {};
       try { lc = JSON.parse(fs.readFileSync(LINEUP_CACHE, "utf8")); } catch {}
@@ -767,7 +776,8 @@ async function main() {
 
   // перезаписываем файл только если изменились сами данные (метки времени не считаются),
   // чтобы бот не делал коммит каждые 20 минут впустую
-  const stripTimes = (o) => JSON.stringify(o, (k, v) => (k === "updated" || k === "at" ? undefined : v));
+  // (текст ошибки тоже не считается: «timed out after 15002 ms» каждый раз чуть другой)
+  const stripTimes = (o) => JSON.stringify(o, (k, v) => (k === "updated" || k === "at" || k === "error" ? undefined : v));
   if (prev.tournaments && stripTimes(prev) === stripTimes(result)) {
     console.log("Данные не изменились — data-auto.js не трогаю");
     return;
