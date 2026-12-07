@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-07T10:00:03.445Z",
+ "updated": "2026-12-07T10:10:04.325Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -177,11 +177,11 @@ const AUTO = {
     {
      "id": "kf-2026-12-13-Легенда-Садовод",
      "date": "2026-12-13",
-     "time": "16:00",
+     "time": "19:15",
      "home": "Легенда",
      "away": "Садовод",
      "score": null,
-     "venue": "СК №7 СФУ",
+     "venue": "МФК СФУ",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "6 тур"
     },
@@ -220,7 +220,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T10:00:03.445Z"
+   "at": "2026-12-07T10:10:04.325Z"
   },
   "fbl": {
    "standings": [
@@ -1172,7 +1172,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T10:00:03.445Z"
+   "at": "2026-12-07T10:10:04.325Z"
   },
   "cup": {
    "standings": [],
@@ -1203,7 +1203,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-07T10:00:03.445Z"
+   "at": "2026-12-07T10:10:04.325Z"
   }
  },
  "telegram": {
@@ -2573,9 +2573,8 @@ const AUTO = {
     ]
    }
   ],
-  "ok": false,
-  "at": "2026-12-07T09:50:03.733Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-07T10:10:04.325Z"
  },
  "vk": {
   "posts": [
@@ -3422,7 +3421,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-07T10:00:03.445Z",
+  "at": "2026-12-07T10:10:04.325Z",
   "via": "widget"
  }
 };
