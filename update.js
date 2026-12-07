@@ -159,10 +159,11 @@ async function krasfb(t) {
         const res = strip(row.split("result-cell-sm")[1]?.replace(/^[^>]*>/, "") || "");
         const upcoming = /result-upcoming|fa-clock/.test(row); // у предстоящих в этой ячейке время «18:00», не счёт
         const sc = !upcoming && res.match(/(\d+)\s*:\s*(\d+)(?!\d)/), tm = upcoming && res.match(/(\d{1,2}:\d{2})/);
+        const pen = !upcoming && res.match(/пен\.?\s*(\d+)\s*:\s*(\d+)/i); // «4:4 (пен.5:6)»
         const round = strip(row.match(/tour-badge-sm">([^<]*)</)?.[1] || "").replace(/Тур/, "тур").replace(/Финал/, "финал");
         out.matches.push({ id: `kf-${date}-${home}-${away}`, date, time: tm ? tm[1] : "", home, away,
-          score: sc ? [+sc[1], +sc[2]] : null, venue: strip(row.match(/stadium-cell-sm">([\s\S]*?)<\/td>/)?.[1] || ""),
-          link: t.source, round });
+          score: sc ? [+sc[1], +sc[2]] : null, ...(pen ? { pens: [+pen[1], +pen[2]] } : {}),
+          venue: strip(row.match(/stadium-cell-sm">([\s\S]*?)<\/td>/)?.[1] || ""), link: t.source, round });
       }
     }
   }
@@ -174,7 +175,9 @@ async function krasfb(t) {
       const zp = c.find((x) => /^\d+\s*-\s*\d+$/.test(x));
       if (c.length < 10 || !zp || !c[1]) continue;
       const [gf, ga] = zp.split("-").map(Number);
-      out.standings.push({ team: c[1], p: num(c[2]), w: num(c[3]), d: num(c[4]), l: num(c[5]), gf, ga, pts: num(c[c.length - 1]) });
+      // ВП / ПП — победы и поражения по пенальти (стоят перед З-П)
+      const zi = c.indexOf(zp), pens = zi >= 8 ? { wp: num(c[zi - 2]), lp: num(c[zi - 1]) } : {};
+      out.standings.push({ team: c[1], p: num(c[2]), w: num(c[3]), d: num(c[4]), l: num(c[5]), ...pens, gf, ga, pts: num(c[c.length - 1]) });
     }
   } catch (e) { console.log(`   таблица krasfb не загрузилась (${e.message})`); }
   out.matches = out.matches.filter((m) => m.home === t.team || m.away === t.team);
@@ -191,7 +194,7 @@ async function cityLeague(t) {
   const matches = [...(gs?.matches || [])], seen = new Set(matches.map(mkey));
   for (const m of kf?.matches || []) {
     const hit = matches.find((x) => mkey(x) === mkey(m));
-    if (hit) { if (!hit.time) hit.time = m.time; if (!hit.venue) hit.venue = m.venue; if (!hit.round) hit.round = m.round; if (!hit.score) hit.score = m.score; }
+    if (hit) { if (!hit.time) hit.time = m.time; if (!hit.venue) hit.venue = m.venue; if (!hit.round) hit.round = m.round; if (!hit.score) hit.score = m.score; if (m.pens && !hit.pens) hit.pens = m.pens; }
     else if (!seen.has(mkey(m))) { seen.add(mkey(m)); matches.push(m); }
   }
   return { standings: kf?.standings.length ? kf.standings : gs?.standings || [], matches };
@@ -695,7 +698,16 @@ async function main() {
       // и несыгранный kf-матч, пропавший из расписания (перенесли) — тоже убираем
       const freshIds = new Set(fresh.matches.map((m) => m.id));
       if (t.goalstream) for (const [id, m] of byId) if (id.startsWith("kf-") && !m.score && !freshIds.has(id) && fresh.matches.some((x) => x.id.startsWith("kf-"))) byId.delete(id);
-      if (t.goalstream) for (const [id, m] of byId) if (id.startsWith("kf-") && [...byId.values()].some((x) => x !== m && mkey(x) === mkey(m))) byId.delete(id);
+      // (goalstream с сервера часто не отвечает, и его запись остаётся старой, без счёта — счёт и пенальти
+      //  из krasfb переносим в неё, иначе сыгранный матч терялся вместе с удалённым дублем)
+      if (t.goalstream) for (const [id, m] of byId) {
+        if (!id.startsWith("kf-")) continue;
+        const twin = [...byId.values()].find((x) => x !== m && mkey(x) === mkey(m));
+        if (!twin) continue;
+        if (!twin.score && m.score) twin.score = m.score;
+        if (!twin.pens && m.pens) twin.pens = m.pens;
+        byId.delete(id);
+      }
       result.tournaments[t.id] = {
         standings: fresh.standings.length ? fresh.standings : old.standings,
         matches: [...byId.values()].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)),

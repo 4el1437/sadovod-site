@@ -91,7 +91,11 @@ const buildT = () => TOURNAMENTS.map((t) => {
       score: null, venue: "", announced: true, stream: s.stream, appKey: other ? null : String(s.matchId).slice(0, 8) });
   }
   let standings = MANUAL_STANDINGS[t.id] || a.standings;
-  const extra = MANUAL_STANDINGS[t.id] || t.cup ? [] : [...matches.values()].filter((m) => m.tgScore && m.score);
+  // если официальная таблица уже насчитала у нас столько игр, сколько сыгранных матчей мы знаем, — она
+  // этот матч учла (просто счёт в расписании не пришёл): второй раз не прибавляем, иначе выходило «6 игр» при 5
+  const usRow = standings.find((r) => r.team.toLowerCase() === t.team.toLowerCase());
+  const known = [...matches.values()].filter((m) => m.score).length;
+  const extra = MANUAL_STANDINGS[t.id] || t.cup || (usRow && usRow.p >= known) ? [] : [...matches.values()].filter((m) => m.tgScore && m.score);
   if (extra.length) {
     standings = standings.map((r) => ({ ...r }));
     const row = (name) => standings.find((r) => r.team.toLowerCase() === name.toLowerCase()) || (standings.push({ team: name, p: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0, pts: 0 }), standings.at(-1));
@@ -145,6 +149,8 @@ function result(m) {
 }
 const RES_TXT = { W: "Победа", D: "Ничья", L: "Поражение" };
 // серия пенальти после ничьей: «4 : 4 (пен. 5:7)»
+// ничья + серия пенальти: «Ничья · пен. проиграли»
+const resText = (m) => { const r = result(m); if (r !== "D" || !m.pens) return RES_TXT[r]; const [h, a] = m.pens, ours = m.home === m.us ? h - a : a - h; return ours > 0 ? "Ничья · пен. выиграли" : "Ничья · пен. проиграли"; };
 const pensTag = (m) => (m.score && m.pens ? `<small class="match__pens">пен. ${m.pens[0]}:${m.pens[1]}</small>` : "");
 const RES_LETTER = { W: "В", D: "Н", L: "П" };
 
@@ -162,7 +168,7 @@ function matchCard(m) {
   const r = result(m);
   const live = isLive(m), sc = m.score || m.liveScore;
   const center = sc ? `<div class="match__score">${sc[0]} : ${sc[1]}${pensTag(m)}</div>` : `<div class="match__vs">${m.time ? localTime(m) : "vs"}</div>`;
-  const tag = r ? `<span class="badge ${r}">${RES_TXT[r]}</span>` : live ? `<span class="live-badge">● онлайн</span>` : m.time ? countdownTag(m) : "";
+  const tag = r ? `<span class="badge ${r}">${resText(m)}</span>` : live ? `<span class="live-badge">● онлайн</span>` : m.time ? countdownTag(m) : "";
   const t = TBY[m.t];
   return `<div class="card match match--link" data-match="${esc(m.key)}" tabindex="0" role="button" aria-label="Матч: ${esc(m.home)} — ${esc(m.away)}">
     <div class="match__meta"><span>${whenText(m)}</span><span class="tag tag-${m.t}">${esc(t.short)}${m.round ? " · " + esc(m.round) : ""}</span></div>
@@ -215,10 +221,11 @@ function standingsTable(t) {
   const rows = t.standings;
   if (!rows.length) return `<div class="card muted">Таблица пока не загружена. <a href="${t.source}" target="_blank">Смотреть на сайте турнира →</a></div>`;
   const hasGoals = rows.some((r) => r.gf != null);
+  const hasPens = rows.some((r) => r.wp != null || r.lp != null); // ВП/ПП — победы/поражения по пенальти (город)
   return `<div class="table-wrap"><table>
-    <thead><tr><th>#</th><th class="l">Команда</th><th>И</th><th>В</th><th>Н</th><th>П</th>${hasGoals ? "<th>Мячи</th>" : ""}<th>О</th></tr></thead>
+    <thead><tr><th>#</th><th class="l">Команда</th><th>И</th><th>В</th>${hasPens ? '<th title="Победы по пенальти">ВП</th><th title="Поражения по пенальти">ПП</th>' : ""}<th>Н</th><th>П</th>${hasGoals ? "<th>Мячи</th>" : ""}<th>О</th></tr></thead>
     <tbody>${rows.map((r, i) => `<tr class="${r.team === t.team ? "us" : ""}">
-      <td>${i + 1}</td><td class="l">${esc(r.team)}</td><td>${r.p ?? "–"}</td><td>${r.w ?? "–"}</td><td>${r.d ?? "–"}</td><td>${r.l ?? "–"}</td>
+      <td>${i + 1}</td><td class="l">${esc(r.team)}</td><td>${r.p ?? "–"}</td><td>${r.w ?? "–"}</td>${hasPens ? `<td>${r.wp ?? 0}</td><td>${r.lp ?? 0}</td>` : ""}<td>${r.d ?? "–"}</td><td>${r.l ?? "–"}</td>
       ${hasGoals ? `<td>${r.gf ?? "–"}:${r.ga ?? "–"}</td>` : ""}<td class="pts">${r.pts ?? "–"}</td></tr>`).join("")}
     </tbody></table></div>
     <p class="muted" style="font-size:13px">Источник: <a href="${t.source}" target="_blank">${esc(new URL(t.source).hostname)}</a>${t.ok ? "" : " · ⚠ последнее обновление не удалось"}</p>`;
@@ -257,7 +264,9 @@ function tournamentSummary(t) {
     <div class="tsum__nums">
       <div><b>${place ?? "–"}</b><span>место</span></div>
       <div><b>${me?.pts ?? "–"}</b><span>очков</span></div>
-      <div><b>${me ? `${me.w}-${me.d}-${me.l}` : "–"}</b><span>В-Н-П</span></div>
+      ${me && (me.wp || me.lp)
+        ? `<div><b>${me.w}-${me.wp || 0}-${me.lp || 0}-${me.l}</b><span>В-ВП-ПП-П</span></div>`
+        : `<div><b>${me ? `${me.w}-${me.d}-${me.l}` : "–"}</b><span>В-Н-П</span></div>`}
     </div>
     ${form ? `<div class="muted" style="font-size:13px">Форма: ${form}</div>` : ""}
   </div>`;
@@ -680,7 +689,7 @@ function matchBody(m) {
       : `${g.scorer ? who(g.scorer) : "—"}${g.assist ? ` <span class="muted">(пас: ${who(g.assist)})</span>` : ""}`;
     return `<li class="mm__goal${g.opp ? " mm__goal--opp" : ""}"><span class="mm__gs">${hs(g.score)}</span><span class="mm__gw">${g.opp ? "" : "⚽ "}${body}</span><span class="mm__gt muted">${time}</span></li>`;
   }).join("");
-  const status = r ? `<span class="badge ${r}">${RES_TXT[r]}</span>`
+  const status = r ? `<span class="badge ${r}">${resText(m)}</span>`
     : live ? `<span class="live-badge">● онлайн</span> <span class="muted">обновляется раз в минуту${liveAt ? " · " + hhmm(liveAt) : ""}</span>`
     : m.time ? countdownTag(m) : "";
   return `
