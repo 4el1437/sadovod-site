@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-08T03:50:04.249Z",
+ "updated": "2026-12-08T08:10:04.497Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-08T03:50:04.249Z"
+   "at": "2026-12-08T08:10:04.497Z"
   },
   "fbl": {
    "standings": [
@@ -1316,7 +1316,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-08T03:50:04.249Z"
+   "at": "2026-12-08T08:10:04.497Z"
   },
   "cup": {
    "standings": [],
@@ -1347,7 +1347,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-08T03:50:04.249Z"
+   "at": "2026-12-08T08:10:04.497Z"
   }
  },
  "telegram": {
@@ -2991,10 +2991,43 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-12-08T03:50:04.249Z"
+  "at": "2026-12-08T08:10:04.497Z"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4117,
+    "date": "2026-12-08T08:03:14.000Z",
+    "text": "🔥ФК Садовод - МК24-Дзержинец\n\nФото с игры 5 тура 1 лиги города Красноярск уже ждут ваших лайков!📸⚽\n\nhttps://vk.ru/album-214784904_311044677 👈🏻",
+    "photos": [
+     {
+      "big": "https://sun9-61.userapi.com/impg/IsxjTWUlZgGNHsinCTP_XyE5QfYVlZv2bxo03w/9Ru8oWq1X98.jpg?size=402x604&quality=95&sign=2df17a31c9628aeb775f580a87ad8bd3&type=album",
+      "small": "https://sun9-61.userapi.com/impg/IsxjTWUlZgGNHsinCTP_XyE5QfYVlZv2bxo03w/9Ru8oWq1X98.jpg?size=402x604&quality=95&sign=2df17a31c9628aeb775f580a87ad8bd3&type=album"
+     },
+     {
+      "big": "https://sun9-52.userapi.com/impg/yUKF1_aVenKAgjd7PQUPWq8JYFiBiN25zFWvLg/Qri6RRSwEMU.jpg?size=604x402&quality=95&sign=3bc34da0df6c313684f496016ec6d116&type=album",
+      "small": "https://sun9-52.userapi.com/impg/yUKF1_aVenKAgjd7PQUPWq8JYFiBiN25zFWvLg/Qri6RRSwEMU.jpg?size=604x402&quality=95&sign=3bc34da0df6c313684f496016ec6d116&type=album"
+     },
+     {
+      "big": "https://sun9-46.userapi.com/impg/UeoEp3zh8xxSmth59f5vuMLq7XfMCUXnWuMq1A/Xz8wKeh2JgY.jpg?size=402x604&quality=95&sign=a539dcfded6b0909e8f7d8b0677e0d18&type=album",
+      "small": "https://sun9-46.userapi.com/impg/UeoEp3zh8xxSmth59f5vuMLq7XfMCUXnWuMq1A/Xz8wKeh2JgY.jpg?size=402x604&quality=95&sign=a539dcfded6b0909e8f7d8b0677e0d18&type=album"
+     },
+     {
+      "big": "https://sun9-81.userapi.com/impg/Hodr9mcri4dWegLdxY2GHPUn8R1tC9EAOhICwQ/MeRB0rZMaAc.jpg?size=604x402&quality=95&sign=9cbee05ea9e7251bd1b92a5f32d453ed&type=album",
+      "small": "https://sun9-81.userapi.com/impg/Hodr9mcri4dWegLdxY2GHPUn8R1tC9EAOhICwQ/MeRB0rZMaAc.jpg?size=604x402&quality=95&sign=9cbee05ea9e7251bd1b92a5f32d453ed&type=album"
+     },
+     {
+      "big": "https://sun9-50.userapi.com/impg/SKNZN3l5lzWTUTUq4TXqaDVxyLw75MQdB_1ulw/sV4-U-UG6jA.jpg?size=604x402&quality=95&sign=fbd40fa6ecf52186f6107187190c7d2d&type=album",
+      "small": "https://sun9-50.userapi.com/impg/SKNZN3l5lzWTUTUq4TXqaDVxyLw75MQdB_1ulw/sV4-U-UG6jA.jpg?size=604x402&quality=95&sign=fbd40fa6ecf52186f6107187190c7d2d&type=album"
+     },
+     {
+      "big": "https://sun9-48.userapi.com/impg/n7axPX9XPVKnAG-4E8l3uND8JJVQFwXeFSTaNg/7Ts0g9fXo-Y.jpg?size=402x604&quality=95&sign=fcc64b473166bf053823f4703a79cc8b&type=album",
+      "small": "https://sun9-48.userapi.com/impg/n7axPX9XPVKnAG-4E8l3uND8JJVQFwXeFSTaNg/7Ts0g9fXo-Y.jpg?size=402x604&quality=95&sign=fcc64b473166bf053823f4703a79cc8b&type=album"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4117"
+   },
    {
     "id": 4116,
     "date": "2026-12-06T17:44:48.000Z",
@@ -3838,7 +3871,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-08T03:50:04.249Z",
+  "at": "2026-12-08T08:10:04.497Z",
   "via": "widget"
  }
 };
