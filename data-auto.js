@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-08T08:10:04.497Z",
+ "updated": "2026-12-08T10:10:03.548Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-08T08:10:04.497Z"
+   "at": "2026-12-08T10:10:03.548Z"
   },
   "fbl": {
    "standings": [
@@ -1316,7 +1316,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-08T08:10:04.497Z"
+   "at": "2026-12-08T10:10:03.548Z"
   },
   "cup": {
    "standings": [],
@@ -1347,7 +1347,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-08T08:10:04.497Z"
+   "at": "2026-12-08T10:10:03.548Z"
   }
  },
  "telegram": {
@@ -2840,7 +2840,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2249,
-     "photo": "https://cdn4.telesco.pe/file/dUXFx1W8kXuEVqA0DhHn1ORpJtNBcu6LSppj_FTGKFqZUrzZJ5SHNYlsTkl-A5qA7GvZJ00vvkk92_6baMdDwZqlVO3jviPtpjlfCJ804JEClEJA4v8pVlsRHM2aiF9S6UGuznW1CQhHVAAVTMkbdZMFJ092Fk0IykYPS-fY-VVF-570tts5T85y4tS_--agKsWRPd5bj3a__m5b-wbPoVqOp4yzGsC20xtoPfLzNjHfSSxGRXv-TUFqOh2dQoC50T-lQLzxbcaUbU0bv41HukMPMRgaT_07IlojvHHp2x3EN04xDlF7OvG47BsRgSeAvkhd5-pi6kic9T0wg2c0iA.jpg"
+     "photo": "https://cdn4.telesco.pe/file/P4evAbiVcVdVtTCf6z0PLRVznoY6NItCZ8powifzHastDH6hVusdFRdRyF-6CmvUM3uV5oplnjijZqkcouBYQxmof-DF-mYYeTgQ29IGs4ptfYs-EP_TGILpI6LBKB306OatKxY2muaw-b_gWg030zCaVidGVWtr8-veDUAGXZEY7LFRgsZOaTgvs9p7wM6HFbPgz7eeQF0O7rw00O_p1nO3ONOaV5C4BnYxZm9ZRpVMK9QMccx4gUTBE4chHkZZxjwC3QLKjd7hOhopbqvV9eHtcHOZv2sfOgkCTmiFEtlsgkyMWu5Xevn0GDj2Nv_J6ZK2-e6ocPKOaZ8vpoyCOA.jpg"
     },
     "endAt": "2026-12-06T12:24:12+00:00",
     "pens": [
@@ -2991,7 +2991,7 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "at": "2026-12-08T08:10:04.497Z"
+  "at": "2026-12-08T10:10:03.548Z"
  },
  "vk": {
   "posts": [
@@ -3871,7 +3871,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-08T08:10:04.497Z",
+  "at": "2026-12-08T10:10:03.548Z",
   "via": "widget"
  }
 };
