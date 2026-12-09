@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-09T15:40:04.253Z",
+ "updated": "2026-12-09T23:50:04.058Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-09T15:40:04.253Z"
+   "at": "2026-12-09T23:50:04.058Z"
   },
   "fbl": {
    "standings": [
@@ -263,12 +263,12 @@ const AUTO = {
     },
     {
      "team": "КАТТ",
-     "p": 6,
+     "p": 7,
      "w": 5,
      "d": 1,
-     "l": 0,
+     "l": 1,
      "gf": 65,
-     "ga": 26,
+     "ga": 31,
      "pts": 16
     },
     {
@@ -292,22 +292,22 @@ const AUTO = {
      "pts": 15
     },
     {
+     "team": "ОРИОН-МОТОРС (ВГ)",
+     "p": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "gf": 54,
+     "ga": 31,
+     "pts": 15
+    },
+    {
      "team": "ПОБЕДА",
      "p": 5,
      "w": 4,
      "d": 0,
      "l": 1,
      "gf": 66,
-     "ga": 30,
-     "pts": 12
-    },
-    {
-     "team": "ОРИОН-МОТОРС (ВГ)",
-     "p": 5,
-     "w": 4,
-     "d": 0,
-     "l": 1,
-     "gf": 40,
      "ga": 30,
      "pts": 12
     },
@@ -343,13 +343,13 @@ const AUTO = {
     },
     {
      "team": "Курама",
-     "p": 5,
-     "w": 1,
+     "p": 6,
+     "w": 2,
      "d": 0,
      "l": 4,
-     "gf": 29,
+     "gf": 34,
      "ga": 62,
-     "pts": 3
+     "pts": 6
     },
     {
      "team": "Контора",
@@ -373,12 +373,12 @@ const AUTO = {
     },
     {
      "team": "ГСУ СК",
-     "p": 6,
+     "p": 7,
      "w": 0,
      "d": 0,
-     "l": 6,
-     "gf": 19,
-     "ga": 54,
+     "l": 7,
+     "gf": 20,
+     "ga": 68,
      "pts": 0
     }
    ],
@@ -1316,7 +1316,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-09T15:40:04.253Z"
+   "at": "2026-12-09T23:50:04.058Z"
   },
   "cup": {
    "standings": [],
@@ -1347,7 +1347,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-09T15:40:04.253Z"
+   "at": "2026-12-09T23:50:04.058Z"
   }
  },
  "telegram": {
@@ -2991,8 +2991,8 @@ const AUTO = {
    }
   ],
   "ok": false,
-  "at": "2026-12-09T15:40:04.253Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "at": "2026-12-09T23:50:04.058Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2277\ncurl: (28) Connection timed out after 15000 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -3872,7 +3872,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-09T15:40:04.253Z",
+  "at": "2026-12-09T23:50:04.058Z",
   "via": "widget"
  }
 };
