@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-10T09:50:03.864Z",
+ "updated": "2026-12-10T15:20:03.573Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -16,6 +16,18 @@ const AUTO = {
      "gf": 31,
      "ga": 9,
      "pts": 18
+    },
+    {
+     "team": "МК24-ДзержинеЦ",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "wp": 1,
+     "lp": 0,
+     "gf": 35,
+     "ga": 16,
+     "pts": 14
     },
     {
      "team": "Садовод",
@@ -40,18 +52,6 @@ const AUTO = {
      "gf": 29,
      "ga": 22,
      "pts": 12
-    },
-    {
-     "team": "МК24-ДзержинеЦ",
-     "p": 5,
-     "w": 3,
-     "d": 0,
-     "l": 1,
-     "wp": 1,
-     "lp": 0,
-     "gf": 28,
-     "ga": 14,
-     "pts": 11
     },
     {
      "team": "ГУФСИН",
@@ -115,14 +115,14 @@ const AUTO = {
     },
     {
      "team": "Killprice",
-     "p": 5,
+     "p": 6,
      "w": 0,
      "d": 0,
-     "l": 4,
+     "l": 5,
      "wp": 0,
      "lp": 1,
-     "gf": 15,
-     "ga": 29,
+     "gf": 17,
+     "ga": 36,
      "pts": 1
     }
    ],
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-10T09:50:03.864Z"
+   "at": "2026-12-10T15:20:03.573Z"
   },
   "fbl": {
    "standings": [
@@ -1316,7 +1316,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-10T09:50:03.864Z"
+   "at": "2026-12-10T15:20:03.573Z"
   },
   "cup": {
    "standings": [],
@@ -1347,7 +1347,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-10T09:50:03.864Z"
+   "at": "2026-12-10T15:20:03.573Z"
   }
  },
  "telegram": {
@@ -2990,8 +2990,9 @@ const AUTO = {
     "finished": true
    }
   ],
-  "ok": true,
-  "at": "2026-12-10T09:50:03.864Z"
+  "ok": false,
+  "at": "2026-12-10T15:20:03.573Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15001 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -3871,7 +3872,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-10T09:50:03.864Z",
+  "at": "2026-12-10T15:20:03.573Z",
   "via": "widget"
  }
 };
