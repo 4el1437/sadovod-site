@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-09T23:50:04.058Z",
+ "updated": "2026-12-10T09:10:04.000Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -213,13 +213,13 @@ const AUTO = {
      "round": "6 тур"
     },
     {
-     "id": "kf-2026-12-20-Садовод-Тотем",
-     "date": "2026-12-20",
-     "time": "18:00",
+     "id": "kf-2026-12-16-Садовод-Тотем",
+     "date": "2026-12-16",
+     "time": "20:20",
      "home": "Садовод",
      "away": "Тотем",
      "score": null,
-     "venue": "МСК Сопка",
+     "venue": "СК Тотем",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "7 тур"
     },
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-09T23:50:04.058Z"
+   "at": "2026-12-10T09:10:04.000Z"
   },
   "fbl": {
    "standings": [
@@ -1316,7 +1316,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-09T23:50:04.058Z"
+   "at": "2026-12-10T09:10:04.000Z"
   },
   "cup": {
    "standings": [],
@@ -1347,7 +1347,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-09T23:50:04.058Z"
+   "at": "2026-12-10T09:10:04.000Z"
   }
  },
  "telegram": {
@@ -2991,8 +2991,8 @@ const AUTO = {
    }
   ],
   "ok": false,
-  "at": "2026-12-09T23:50:04.058Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2277\ncurl: (28) Connection timed out after 15000 milliseconds\n"
+  "at": "2026-12-10T09:10:04.000Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2277\ncurl: (28) Connection timed out after 15001 milliseconds\n"
  },
  "vk": {
   "posts": [
@@ -3872,7 +3872,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-09T23:50:04.058Z",
+  "at": "2026-12-10T09:10:04.000Z",
   "via": "widget"
  }
 };
