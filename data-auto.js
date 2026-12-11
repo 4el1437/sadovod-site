@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-11T09:50:04.541Z",
+ "updated": "2026-12-11T12:30:04.399Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-11T09:50:04.541Z"
+   "at": "2026-12-11T12:30:04.399Z"
   },
   "fbl": {
    "standings": [
@@ -1316,7 +1316,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-11T09:50:04.541Z"
+   "at": "2026-12-11T12:30:04.399Z"
   },
   "cup": {
    "standings": [],
@@ -1347,7 +1347,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-11T09:50:04.541Z"
+   "at": "2026-12-11T12:30:04.399Z"
   }
  },
  "telegram": {
@@ -2988,13 +2988,40 @@ const AUTO = {
     "announced": true,
     "endAt": "2026-12-06T13:37:26+00:00",
     "finished": true
+   },
+   {
+    "t": "fbl",
+    "opponent": "ВИТЭН",
+    "round": "8 тур",
+    "goals": [],
+    "score": null,
+    "date": "2026-12-12",
+    "time": "20:00",
+    "venue": "СК Волна",
+    "post": 2297,
+    "announced": true,
+    "finished": false
    }
   ],
-  "ok": true,
-  "at": "2026-12-11T09:50:04.541Z"
+  "ok": false,
+  "at": "2026-12-11T12:30:04.399Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2278\ncurl: (28) Connection timed out after 15002 milliseconds\n"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4119,
+    "date": "2026-12-11T12:21:31.000Z",
+    "text": "❗️ДЕНЬ МАТЧА❗️\n\n💥ФК Садовод - ВИТЭН💥\n\n8 тур 2 дивизиона ФБЛ\n📆 12 декабря \n⏰ 20:00\n🏟 СК Волна \n💬 Телеграм - текстовая трансляция\n\nПриглашаем всех поддержать нас! Идём за победой!⚽️❤️",
+    "photos": [
+     {
+      "big": "https://sun9-64.userapi.com/s/v1/ig2/rgfW8Oioj0OypqXfhedvoiZRV0VEGJMzWs7oyjBJhwxwGnXcF-ZI4ivAa03YRRRhAYLYcHP91JF-Y-nBJUZNX-hY.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=640x0",
+      "small": "https://sun9-64.userapi.com/s/v1/ig2/rgfW8Oioj0OypqXfhedvoiZRV0VEGJMzWs7oyjBJhwxwGnXcF-ZI4ivAa03YRRRhAYLYcHP91JF-Y-nBJUZNX-hY.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4119"
+   },
    {
     "id": 4117,
     "date": "2026-12-08T08:03:14.000Z",
@@ -3871,7 +3898,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-11T09:50:04.541Z",
+  "at": "2026-12-11T12:30:04.399Z",
   "via": "widget"
  }
 };
