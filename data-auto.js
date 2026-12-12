@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-12T12:10:03.930Z",
+ "updated": "2026-12-12T17:00:04.044Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-12T12:10:03.930Z"
+   "at": "2026-12-12T17:00:04.044Z"
   },
   "fbl": {
    "standings": [
@@ -1316,7 +1316,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-12T12:10:03.930Z"
+   "at": "2026-12-12T17:00:04.044Z"
   },
   "cup": {
    "standings": [],
@@ -1347,7 +1347,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-12T12:10:03.930Z"
+   "at": "2026-12-12T17:00:04.044Z"
   }
  },
  "telegram": {
@@ -2840,7 +2840,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2249,
-     "photo": "https://cdn4.telesco.pe/file/L-OdrOzhvD9gVnRSLTLdnCebRFJPiIZA9W7mgG3DA5ci2yv4YBzG6TtN7f3HsaUZ_0jDHSEI-l8jYON1dJtdoUiptBNBitgoIbBt-qa5By0FHHA7fw4EtD5_s8ES0bdTyHEJMU22BM_gbPq8GaZtrkMc2vt90Nqj_H8QUuk9kGYkBsA7p-DkSjbg8XZ4SUX53LOu5iH4iV1GWZAQqggGrEsILl3lM6h36cRWfhkhUK1iEV_w7d1gXCzF8tDb9D-soJojBWRX56GmqMXb7qcZDY7CjY4cOmH_VRwS-4o3SNXvRTzXha7MBJ5j9aFXsFsHldzoWhHWXyeAMwufIp7zzQ.jpg"
+     "photo": "https://cdn4.telesco.pe/file/Uaiha_2Wz_SBF-BgjWoOY-KUC77EZ_UR5dDkhlAFsZfKdcRmieQuE3NEwvNDGqbWW6qD3Rd_Z-BD6J3StGzKs-ZbdCNYGa6lu-L9XZ8D2Irj7L8sk4kB_QGxHjjKkb1qtRfv2hFgsVijVKDLDK-7FSaEibPHutFchYsUaPu6wL3T5q_AJtlfhojui-twwv9JyNGbpdwGOPwghzfNvyNAZ03nSpBLqhT-5-wD_ey4Sp_oM4OKx9L9UozE1ETifYYTrQWHTesy62D2f0oZhmip65A5OyAiiFpmmt7u7M0JgpRKHqoRngWsegdonUQeQFm45QZq1h1CrPTObX_T1Oi9Aw.jpg"
     },
     "endAt": "2026-12-06T12:24:12+00:00",
     "pens": [
@@ -2993,19 +2993,129 @@ const AUTO = {
     "t": "fbl",
     "opponent": "ВИТЭН",
     "round": "8 тур",
-    "goals": [],
-    "score": null,
+    "goals": [
+     {
+      "score": "1:1",
+      "scorer": "Владислав Мурзин",
+      "assist": "Александр Андриевич",
+      "post": 2299,
+      "at": "2026-12-12T13:12:10+00:00"
+     },
+     {
+      "score": "2:1",
+      "scorer": "Даниил Кардашов",
+      "assist": "Александр Андриевич",
+      "post": 2300,
+      "at": "2026-12-12T13:12:34+00:00"
+     },
+     {
+      "score": "3:1",
+      "scorer": "Андрей Суздаль",
+      "assist": "Владислав Мурзин",
+      "post": 2302,
+      "at": "2026-12-12T13:13:21+00:00"
+     },
+     {
+      "score": "3:2",
+      "opp": true,
+      "post": 2303,
+      "at": "2026-12-12T13:13:46+00:00"
+     },
+     {
+      "score": "4:2",
+      "scorer": "Кардашов Даниил",
+      "assist": "Ярослав Ромашин",
+      "post": 2304,
+      "at": "2026-12-12T13:25:50+00:00"
+     },
+     {
+      "score": "5:2",
+      "scorer": "Александр Андриевич",
+      "assist": null,
+      "post": 2305,
+      "at": "2026-12-12T13:25:50+00:00"
+     },
+     {
+      "score": "6:2",
+      "scorer": "Артур Мустафин",
+      "assist": "Ярослав Ромашин",
+      "post": 2306,
+      "at": "2026-12-12T13:35:45+00:00"
+     },
+     {
+      "score": "6:3",
+      "opp": true,
+      "post": 2307,
+      "at": "2026-12-12T13:35:47+00:00"
+     },
+     {
+      "score": "7:3",
+      "scorer": "Владислав Мурзин",
+      "assist": "Андрей Суздаль",
+      "post": 2308,
+      "at": "2026-12-12T13:36:28+00:00"
+     },
+     {
+      "score": "8:3",
+      "scorer": "Ярослав Ромашин",
+      "assist": "Даниил Кардашов",
+      "post": 2309,
+      "at": "2026-12-12T13:42:11+00:00"
+     },
+     {
+      "score": "9:3",
+      "scorer": "Владислав Мурзин",
+      "assist": "Андрей Суздаль",
+      "post": 2310,
+      "at": "2026-12-12T13:42:25+00:00"
+     },
+     {
+      "score": "10:3",
+      "scorer": "Василий Прокофьев",
+      "assist": "Андрей Суздаль",
+      "post": 2311,
+      "at": "2026-12-12T13:43:43+00:00"
+     },
+     {
+      "score": "11:3",
+      "scorer": "Владислав Мурзин",
+      "assist": "Евгений Новиков",
+      "post": 2312,
+      "at": "2026-12-12T13:44:37+00:00"
+     },
+     {
+      "score": "11:6",
+      "opp": true,
+      "post": 2313,
+      "at": "2026-12-12T13:47:37+00:00"
+     },
+     {
+      "score": "12:7",
+      "scorer": "Евгений Новиков",
+      "assist": "Владислав Мурзин",
+      "post": 2314,
+      "at": "2026-12-12T13:49:40+00:00"
+     }
+    ],
+    "score": [
+     12,
+     7
+    ],
     "date": "2026-12-12",
     "time": "20:00",
     "venue": "СК Волна",
     "post": 2297,
     "announced": true,
-    "finished": false
+    "lineupPost": {
+     "id": 2298,
+     "photo": "https://cdn4.telesco.pe/file/Xv918OrR65pWWFLA5vLoYMCSL429pMbXMu8BO-iYZn3oMRTPH060i0c5uDtZ3pdRdY8P_IlX7gWF6lnPXMOd9XNpSbGQRfHATF0UUXYoN16H9RFuro7T6DaJRWFCAaHf1vmA6rCA8ACfnzO02Y6gXAbfzhR60FL69SlN0XK7qXVEDK911dGFImxKiEL1waIZAs6zNKqAgmQkDUvY6g4lz6sjNaZ3Kd4Nqu9ns4RHIJxpyqjbIr5ATNhHOpbfyQyXuARnm8IYaNJpImL0_LHCoIjQW4f1yx3OkwS_6ls7-eNgQgH2GTI0IOAuazkpf7tQ-ftezhcnfJINCn01CnhFqA.jpg"
+    },
+    "endAt": "2026-12-12T13:55:45+00:00",
+    "finished": true
    }
   ],
-  "ok": false,
-  "at": "2026-12-12T12:10:03.930Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "ok": true,
+  "at": "2026-12-12T17:00:04.044Z"
  },
  "vk": {
   "posts": [
@@ -3911,7 +4021,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-12T12:10:03.930Z",
+  "at": "2026-12-12T17:00:04.044Z",
   "via": "widget"
  }
 };
