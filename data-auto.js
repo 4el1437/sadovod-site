@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-11T12:30:04.399Z",
+ "updated": "2026-12-12T12:10:03.930Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-11T12:30:04.399Z"
+   "at": "2026-12-12T12:10:03.930Z"
   },
   "fbl": {
    "standings": [
@@ -1316,7 +1316,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-11T12:30:04.399Z"
+   "at": "2026-12-12T12:10:03.930Z"
   },
   "cup": {
    "standings": [],
@@ -1347,7 +1347,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-11T12:30:04.399Z"
+   "at": "2026-12-12T12:10:03.930Z"
   }
  },
  "telegram": {
@@ -3004,11 +3004,24 @@ const AUTO = {
    }
   ],
   "ok": false,
-  "at": "2026-12-11T12:30:04.399Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod?before=2278\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "at": "2026-12-12T12:10:03.930Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4120,
+    "date": "2026-12-12T12:10:02.000Z",
+    "text": "❗️СОСТАВ НА МАТЧ ❗",
+    "photos": [
+     {
+      "big": "https://sun9-69.userapi.com/s/v1/ig2/lbAk9_-Q3FiRHFHYvOYy5x--mEznaKcJfwqdPUMY3n-FP6Pt_ulRoqFmcFhd75stgJ9TJX9UtNWtPq1L7eVbohMOMLVAPg.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0",
+      "small": "https://sun9-69.userapi.com/s/v1/ig2/lbAk9_-Q3FiRHFHYvOYy5x--mEznaKcJfwqdPUMY3n-FP6Pt_ulRoqFmcFhd75stgJ9TJX9UtNWtPq1L7eVbohMOMLVAPg.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4120"
+   },
    {
     "id": 4119,
     "date": "2026-12-11T12:21:31.000Z",
@@ -3898,7 +3911,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-11T12:30:04.399Z",
+  "at": "2026-12-12T12:10:03.930Z",
   "via": "widget"
  }
 };
