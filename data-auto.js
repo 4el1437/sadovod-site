@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-13T13:30:04.306Z",
+ "updated": "2026-12-13T13:34:06.672Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-13T13:30:04.306Z"
+   "at": "2026-12-13T13:34:06.672Z"
   },
   "fbl": {
    "standings": [
@@ -1429,7 +1429,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-13T13:30:04.306Z"
+   "at": "2026-12-13T13:34:06.672Z"
   },
   "cup": {
    "standings": [],
@@ -1460,7 +1460,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-13T13:30:04.306Z"
+   "at": "2026-12-13T13:34:06.672Z"
   }
  },
  "telegram": {
@@ -3191,8 +3191,8 @@ const AUTO = {
      },
      {
       "score": "11:3",
-      "scorer": "Владислав Мурзин",
-      "assist": "Евгений Новиков",
+      "scorer": "Евгений Новиков",
+      "assist": "Владислав Мурзин",
       "post": 2312,
       "at": "2026-12-12T13:44:37+00:00"
      },
@@ -3221,7 +3221,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2298,
-     "photo": "https://cdn4.telesco.pe/file/Xv918OrR65pWWFLA5vLoYMCSL429pMbXMu8BO-iYZn3oMRTPH060i0c5uDtZ3pdRdY8P_IlX7gWF6lnPXMOd9XNpSbGQRfHATF0UUXYoN16H9RFuro7T6DaJRWFCAaHf1vmA6rCA8ACfnzO02Y6gXAbfzhR60FL69SlN0XK7qXVEDK911dGFImxKiEL1waIZAs6zNKqAgmQkDUvY6g4lz6sjNaZ3Kd4Nqu9ns4RHIJxpyqjbIr5ATNhHOpbfyQyXuARnm8IYaNJpImL0_LHCoIjQW4f1yx3OkwS_6ls7-eNgQgH2GTI0IOAuazkpf7tQ-ftezhcnfJINCn01CnhFqA.jpg"
+     "photo": "https://cdn4.telesco.pe/file/iKoeHEFVu0RyDGGk0I2yGVXSiA8qWv1pi5quVp0u8vEqLbP25KRX-7IBt61grCvYsjWlwyRHCLTXsFxXJ3FJ2RUr05KjhyZxumEaoq4L13CDqDXGusVi6bnbCuJQsuq-j3qPIW3lHyt9ETCwIjLX4o_oA72B1ys3n9vPEszu03btYViP8iUU7QDnR2HlTW3f181w5jFGK87vljlft4nXa6b7-3NHXUwzaKTgaZpuUvY22isfPHWEURyuaspQwh50nJVBC-G50s20z38tmbJPFjJg6A9WXf4a2CVy9MIGCr6iaVdYzEdPNK5Onm5VVt4AfzOISA1lwbAj7HXiNkVhLA.jpg"
     },
     "endAt": "2026-12-12T13:55:45+00:00",
     "finished": true,
@@ -3236,11 +3236,79 @@ const AUTO = {
      "Андрей Суздаль",
      "Даниил Кардашов"
     ]
+   },
+   {
+    "t": "city",
+    "opponent": "Легенда",
+    "round": "",
+    "goals": [
+     {
+      "score": "0:1",
+      "opp": true,
+      "post": 2319,
+      "at": "2026-12-13T12:43:28+00:00"
+     },
+     {
+      "score": "1:1",
+      "scorer": "Степан Мельников",
+      "assist": "Александр Дьяченко",
+      "post": 2320,
+      "at": "2026-12-13T12:46:24+00:00"
+     },
+     {
+      "score": "2:1",
+      "scorer": "Андрей Суздаль",
+      "assist": null,
+      "post": 2321,
+      "at": "2026-12-13T12:53:54+00:00"
+     },
+     {
+      "score": "3:1",
+      "scorer": "Александр Андриевич",
+      "assist": null,
+      "post": 2322,
+      "at": "2026-12-13T13:03:53+00:00"
+     },
+     {
+      "score": "4:1",
+      "scorer": "Владислав Мурзин",
+      "assist": "Александр Андриевич",
+      "post": 2323,
+      "at": "2026-12-13T13:04:23+00:00"
+     },
+     {
+      "score": "5:1",
+      "scorer": "Александр Дьяченко",
+      "assist": "Вадим Засим",
+      "post": 2324,
+      "at": "2026-12-13T13:06:30+00:00"
+     },
+     {
+      "score": "6:1",
+      "scorer": "Максим Янгулов",
+      "assist": "Александр Шурыгин",
+      "post": 2325,
+      "at": "2026-12-13T13:09:06+00:00"
+     }
+    ],
+    "score": [
+     6,
+     1
+    ],
+    "date": "2026-12-13",
+    "time": "19:15",
+    "venue": "МФК СФУ",
+    "post": 2317,
+    "announced": true,
+    "stream": "https://vk.ru/wall-218166313_2487",
+    "endAt": "2026-12-13T13:17:22+00:00",
+    "finished": true
    }
   ],
-  "ok": false,
-  "via": "cache",
-  "at": "2026-12-13T13:30:04.306Z"
+  "ok": true,
+  "via": "github",
+  "at": "2026-12-13T13:34:06.672Z",
+  "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
@@ -4172,7 +4240,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-13T13:30:04.306Z",
+  "at": "2026-12-13T13:34:06.672Z",
   "via": "widget"
  }
 };
