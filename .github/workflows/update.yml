@@ -61,7 +61,7 @@ jobs:
           cp -r img _site/
           # номер версии в ссылках, чтобы браузеры (особенно на телефонах) не держали старые файлы
           V=$(date +%s)
-          for f in app.js data.js data-auto.js style.css; do
+          for f in app.js data.js data-auto.js admin.js admin-ui.js style.css; do
             sed -i "s|\"$f\"|\"$f?v=$V\"|g" _site/*.html
           done
           grep -h "v=$V" _site/index.html

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Админка — ФК «Садовод»</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .adm h1 { margin: 24px 0 4px; }
+    .adm .card { padding: 16px; margin: 16px 0; }
+    .adm input, .adm select { font: inherit; padding: 7px 9px; border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--text); }
+    .adm input[type=number] { width: 64px; }
+    .adm button { font: inherit; padding: 7px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; }
+    .adm button.primary { background: var(--green); border-color: var(--green); color: #fff; font-weight: 600; }
+    .adm button.danger { color: var(--loss); }
+    .adm button:disabled { opacity: .5; cursor: default; }
+    .adm .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .adm .bar .grow { flex: 1; }
+    .adm table { width: 100%; border-collapse: collapse; }
+    .adm td, .adm th { padding: 8px 6px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; white-space: normal; }
+    .adm td:first-child { min-width: 120px; }
+    .adm td.r { text-align: right; white-space: nowrap; }
+    .adm .mark { font-size: 12px; padding: 1px 6px; border-radius: 6px; background: var(--green-light); color: var(--green); margin-left: 6px; white-space: nowrap; }
+    .adm .mark.new { background: #fff4cc; color: #8a6a00; }
+    .adm .status { margin-top: 8px; min-height: 1.5em; }
+    .adm .status.err { color: var(--loss); }
+    .adm .status.ok { color: var(--win); }
+    .adm-ov { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 50; overflow: auto; padding: 24px 12px; }
+    .adm-ed { max-width: 900px; margin: 0 auto; background: var(--card); color: var(--text); border-radius: var(--radius); padding: 20px; }
+    .adm-ed h2 { margin: 0 0 12px; }
+    .adm-ed h3 { margin: 20px 0 8px; }
+    .adm-ed .grid2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+    .adm-ed label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: var(--muted); }
+    .adm-ed label > * { color: var(--text); }
+    .adm-ed .goal { display: grid; grid-template-columns: 40px 118px 1fr 1fr 64px auto; grid-template-areas: "sc kind scorer assist min btns"; gap: 6px; align-items: center; margin-bottom: 6px; }
+    .adm-ed .goal > * { min-width: 0; }
+    .adm-ed .goal input, .adm-ed .goal select { width: 100%; }
+    .adm-ed .g-sc { grid-area: sc; } .adm-ed .g-kind { grid-area: kind; } .adm-ed .g-scorer { grid-area: scorer; } .adm-ed .g-assist { grid-area: assist; } .adm-ed .g-min { grid-area: min; } .adm-ed .g-btns { grid-area: btns; }
+    .adm-ed .score input { width: 64px; }
+    .adm-ed .goal .sc { font-weight: 700; text-align: center; }
+    .adm-ed .goal .btns { display: flex; gap: 4px; }
+    .adm-ed .goal .btns button { padding: 4px 8px; }
+    .adm-ed .squad { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 4px 12px; }
+    .adm-ed .squad label { flex-direction: row; align-items: center; gap: 8px; color: var(--text); font-size: 15px; }
+    .adm-ed .foot { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .adm-ed .foot .grow { flex: 1; }
+    .adm-ed .warn { color: var(--draw); font-size: 14px; }
+    @media (max-width: 640px) {
+      .adm-ed { padding: 14px; }
+      .adm-ed .goal { grid-template-columns: 36px 1fr 1fr 60px; grid-template-areas: "sc kind kind min" "scorer scorer assist assist" ". btns btns btns"; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+      .adm-ed .g-btns { justify-content: flex-end; }
+    }
+  </style>
+</head>
+<body data-page="admin">
+  <main class="container adm" id="app"></main>
+  <script src="data.js"></script>
+  <script src="data-auto.js"></script>
+  <script src="admin.js"></script>
+  <script src="app.js"></script>
+  <script src="admin-ui.js"></script>
+</body>
+</html>

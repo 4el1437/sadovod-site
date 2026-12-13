@@ -13,8 +13,8 @@ rm -f $NEW/update.js $NEW/live.js
 CHECKED=$(cat /var/lib/sadovod/checked 2>/dev/null || true)
 [ -n "$CHECKED" ] && echo "AUTO.checked = \"$CHECKED\";" >> $NEW/data-auto.js
 # версия в ссылках меняется только при изменении самих файлов — иначе браузеры зря качают заново
-V=$(cat app.js data.js data-auto.js style.css /var/lib/sadovod/checked 2>/dev/null | md5sum | cut -c1-10)
-for f in app.js data.js data-auto.js style.css; do
+V=$(cat app.js data.js data-auto.js admin.js admin-ui.js style.css /var/lib/sadovod/checked 2>/dev/null | md5sum | cut -c1-10)
+for f in app.js data.js data-auto.js admin.js admin-ui.js style.css; do
   sed -i "s|\"$f\"|\"$f?v=$V\"|g" $NEW/*.html
 done
 ln -sfn $NEW $WWW/current.tmp && mv -T $WWW/current.tmp $WWW/current

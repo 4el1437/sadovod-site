@@ -45,6 +45,8 @@ function estMinutes(m, half = HALF) {
   });
   return m;
 }
+// ключ матча для админки: «турнир:дата:соперник» строчными (у правленого — каким он был до правки)
+const adminKey = (t, m) => m.adminKey || `${t.id}:${m.date}:${(m.home === t.team ? m.away : m.home) || ""}`.toLowerCase();
 // пересобирается заново, когда во время матча приходят онлайн-данные (live.json)
 const buildT = () => TOURNAMENTS.map((t) => {
   const a = AUTO_DATA.tournaments[t.id] || { standings: [], matches: [] };
@@ -90,6 +92,22 @@ const buildT = () => TOURNAMENTS.map((t) => {
     else matches.set("app-" + s.matchId, { date: s.date, time: s.time || "", home: us(s.home) ? t.team : s.home, away: us(s.away) ? t.team : s.away,
       score: null, venue: "", announced: true, stream: s.stream, appKey: other ? null : String(s.matchId).slice(0, 8) });
   }
+  // правки из админки (admin.js) — последними, важнее всего остального. Матч узнаём по ключу
+  // «турнир:дата:соперник» (как он выглядел ДО правки), поэтому дату и соперника тоже можно менять.
+  const AD = typeof ADMIN !== "undefined" ? ADMIN : {};
+  const hidden = new Set((AD.hidden || []).map(lc));
+  for (const am of (AD.matches || []).filter((x) => x.t === t.id)) {
+    const hit = [...matches.values()].find((m) => adminKey(t, m) === lc(am.key));
+    const { key, t: _t, goals, lineup, ...fields } = am;
+    const official = hit?.score && !hit.tgScore; // счёт уже есть от организатора — таблица турнира его учла
+    const m = hit || (matches.set("admin-" + key, { home: t.team, away: "", time: "", venue: "", score: null, adminNew: true }), matches.get("admin-" + key));
+    Object.assign(m, fields, { adminKey: lc(key) });
+    // счёт вписан руками: в таблицу турнира — как счёт из телеграма (пока организатор не обновит свою)
+    if ("score" in am) { m.liveScore = null; m.tgScore = !!am.score && !official; m.announced = !am.score; }
+    if (goals) m.goals = goals.map((g) => ({ ...g }));
+    if (lineup) m.adminLineup = lineup;
+  }
+  for (const [id, m] of matches) if (hidden.has(adminKey(t, m))) matches.delete(id);
   let standings = MANUAL_STANDINGS[t.id] || a.standings;
   // если официальная таблица уже насчитала у нас столько игр, сколько сыгранных матчей мы знаем, — она
   // этот матч учла (просто счёт в расписании не пришёл): второй раз не прибавляем, иначе выходило «6 игр» при 5
@@ -188,7 +206,7 @@ function playedIn(m) {
   const opp = (m.home === m.us ? m.away : m.home) || "";
   const ml = typeof MANUAL_LINEUPS !== "undefined" ? MANUAL_LINEUPS : {};
   const mk = Object.keys(ml).find((k) => k.toLowerCase() === `${m.t}:${m.date}:${opp}`.toLowerCase());
-  const manual = ml[mk] || ml[`${m.t}:${m.date}`] || null;
+  const manual = m.adminLineup || ml[mk] || ml[`${m.t}:${m.date}`] || null;
   const set = new Set(manual || m.lineup || []);
   if (!manual) for (const g of m.goals || []) {
     if (g.opp) continue;
@@ -810,7 +828,8 @@ async function pollAppStreams() {
 // клик по посту с фото → просмотрщик (на любой странице)
 document.addEventListener("click", (e) => { const a = e.target.closest("[data-gallery]"); if (a) { e.preventDefault(); openGallery(ALL_CONTENT[+a.dataset.gallery].photos); } });
 layout();
-const PAGE_FN = ({ home: pageHome, team: pageTeam, stats: pageStats, media: pageMedia, shop: pageShop })[document.body.dataset.page];
+// admin — страница admin.html: её рисует admin-ui.js (подключён после app.js)
+const PAGE_FN = ({ home: pageHome, team: pageTeam, stats: pageStats, media: pageMedia, shop: pageShop })[document.body.dataset.page] || (() => {});
 PAGE_FN();
 // ссылка вида team#player=Имя Фамилия открывает карточку сразу, /#match=fbl:2026-11-15 — матч
 if (location.hash.startsWith("#player=")) openPlayer(decodeURIComponent(location.hash.slice(8)));
