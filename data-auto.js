@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-12T17:30:04.572Z",
+ "updated": "2026-12-13T01:50:03.880Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,19 +247,19 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-12T17:30:04.572Z"
+   "at": "2026-12-13T01:50:03.880Z"
   },
   "fbl": {
    "standings": [
     {
      "team": "СФУ",
-     "p": 7,
-     "w": 6,
+     "p": 8,
+     "w": 7,
      "d": 1,
      "l": 0,
-     "gf": 93,
-     "ga": 41,
-     "pts": 19
+     "gf": 105,
+     "ga": 48,
+     "pts": 22
     },
     {
      "team": "КАТТ",
@@ -283,12 +283,12 @@ const AUTO = {
     },
     {
      "team": "ВИТЭН",
-     "p": 7,
+     "p": 8,
      "w": 5,
      "d": 0,
-     "l": 2,
-     "gf": 65,
-     "ga": 34,
+     "l": 3,
+     "gf": 72,
+     "ga": 46,
      "pts": 15
     },
     {
@@ -1282,6 +1282,130 @@ const AUTO = {
      "round": ""
     },
     {
+     "id": "vs-2026-12-12-ВИТЭН",
+     "date": "2026-12-12",
+     "time": "",
+     "home": "ВИТЭН",
+     "away": "СФУ",
+     "score": [
+      7,
+      12
+     ],
+     "venue": "",
+     "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
+     "round": "",
+     "goals": [
+      {
+       "score": "0:1",
+       "opp": true,
+       "min": 5
+      },
+      {
+       "score": "1:1",
+       "min": 7,
+       "scorer": "Владислав Мурзин",
+       "assist": "Александр Андриевич"
+      },
+      {
+       "score": "2:1",
+       "min": 11,
+       "scorer": "Даниил Кардашов",
+       "assist": "Александр Андриевич"
+      },
+      {
+       "score": "2:2",
+       "opp": true,
+       "min": 15
+      },
+      {
+       "score": "3:2",
+       "min": 15,
+       "scorer": "Андрей Суздаль",
+       "assist": "Владислав Мурзин"
+      },
+      {
+       "score": "4:2",
+       "min": 23,
+       "scorer": "Даниил Кардашов",
+       "assist": null
+      },
+      {
+       "score": "5:2",
+       "min": 25,
+       "scorer": "Андриевич Александр - штрафной",
+       "assist": null
+      },
+      {
+       "score": "6:2",
+       "min": 30,
+       "scorer": "Артур Мустафин",
+       "assist": "Андрей Суздаль"
+      },
+      {
+       "score": "6:3",
+       "opp": true,
+       "min": 32
+      },
+      {
+       "score": "7:3",
+       "min": 33,
+       "scorer": "Владислав Мурзин",
+       "assist": null
+      },
+      {
+       "score": "8:3",
+       "min": 40,
+       "scorer": "Ярослав Ромашин",
+       "assist": "Даниил Кардашов"
+      },
+      {
+       "score": "9:3",
+       "min": 40,
+       "scorer": "Владислав Мурзин",
+       "assist": "Андрей Суздаль"
+      },
+      {
+       "score": "10:3",
+       "min": 41,
+       "scorer": "Василий Прокофьев",
+       "assist": "Андрей Суздаль"
+      },
+      {
+       "score": "10:4",
+       "opp": true,
+       "min": 42
+      },
+      {
+       "score": "11:4",
+       "min": 42,
+       "scorer": "Матвей Маклаков",
+       "assist": "Владислав Мурзин"
+      },
+      {
+       "score": "11:5",
+       "opp": true,
+       "min": 43
+      },
+      {
+       "score": "11:6",
+       "opp": true,
+       "min": 44
+      },
+      {
+       "score": "12:6",
+       "min": 47,
+       "scorer": "Матвей Маклаков",
+       "assist": "Владислав Мурзин"
+      },
+      {
+       "score": "12:7",
+       "opp": true,
+       "min": 50
+      }
+     ],
+     "mvp": "Владислав Мурзин"
+    },
+    {
      "id": "vs-2026-12-12-ГСУ СК",
      "date": "2026-12-12",
      "time": "10:30",
@@ -1289,17 +1413,6 @@ const AUTO = {
      "away": "СФУ",
      "score": null,
      "venue": "Спорткомплекс СОПКА",
-     "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
-     "round": ""
-    },
-    {
-     "id": "vs-2026-12-12-ВИТЭН",
-     "date": "2026-12-12",
-     "time": "20:00",
-     "home": "ВИТЭН",
-     "away": "СФУ",
-     "score": null,
-     "venue": "Спорткомплекс ВОЛНА",
      "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
      "round": ""
     },
@@ -1316,7 +1429,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-12T17:30:04.572Z"
+   "at": "2026-12-13T01:50:03.880Z"
   },
   "cup": {
    "standings": [],
@@ -1347,7 +1460,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-12T17:30:04.572Z"
+   "at": "2026-12-13T01:50:03.880Z"
   }
  },
  "telegram": {
@@ -3126,7 +3239,7 @@ const AUTO = {
    }
   ],
   "ok": false,
-  "at": "2026-12-12T17:30:04.572Z",
+  "at": "2026-12-13T01:50:03.880Z",
   "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
  },
  "vk": {
@@ -4033,7 +4146,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-12T17:30:04.572Z",
+  "at": "2026-12-13T01:50:03.880Z",
   "via": "widget"
  }
 };
