@@ -1,5 +1,5 @@
 // =====================================================================
-//  Онлайн матча. Запускается из .github/workflows/live.yml раз в минуту во время игры.
+//  Онлайн матча. Запускается на сервере (server/run-live.sh) и в .github/workflows/live.yml.
 //  Читает свежие посты телеграм-канала и пишет live.json (матчи за вчера/сегодня/завтра:
 //  счёт, голы с авторами, ссылка на трансляцию). Сайт подтягивает его каждую минуту.
 //
@@ -8,7 +8,7 @@
 // =====================================================================
 const fs = require("fs");
 const path = require("path");
-const { ctx, tgPosts, tgMatches, loadPrev } = require("./update.js");
+const { ctx, tgPostsAny, tgMatches, loadPrev } = require("./update.js");
 
 const TZ = (ctx.TELEGRAM?.tz ?? 7) * 36e5;
 const BEFORE = 40 * 6e4;   // окно открывается за 40 минут до начала
@@ -18,8 +18,12 @@ const AFTER_END = 10 * 6e4; // после «Матч окончен» ещё 10 
 const kday = (ms) => new Date(ms + TZ).toISOString().slice(0, 10); // дата по Красноярску
 const startOf = (m) => m.date && m.time ? Date.parse(`${m.date}T${m.time}:00Z`) - TZ : null;
 
+// via: откуда посты — telegram (сам канал), github (ветка «live», если t.me не открылся), cache (сохранённые)
+let via = null;
 async function liveMatches() {
-  const posts = await tgPosts(ctx.TELEGRAM);
+  let posts = [];
+  try { ({ posts, via } = await tgPostsAny(ctx.TELEGRAM, { quick: true })); }
+  catch (e) { if (!process.argv.includes("--window")) throw e; } // окно матча определится и по одному расписанию
   const now = Date.now();
   const days = [kday(now - 864e5), kday(now), kday(now + 864e5)];
   const ms = tgMatches(posts, ctx.TELEGRAM).filter((m) => days.includes(m.date));
@@ -54,9 +58,9 @@ async function main() {
     if (until) console.log(`until=${until}`);
     return;
   }
-  const out = { at: new Date().toISOString(), matches: tg };
+  const out = { at: new Date().toISOString(), via, matches: tg };
   fs.writeFileSync(path.join(__dirname, "live.json"), JSON.stringify(out));
   const n = tg.map((m) => `${m.t} ${m.opponent} ${m.score ? m.score.join(":") : "—"}${m.finished ? " (конец)" : ""}`).join("; ");
-  console.log(`live.json: ${n || "матчей рядом нет"}`);
+  console.log(`live.json (${via}): ${n || "матчей рядом нет"}`);
 }
 main().catch((e) => { console.error("live.js:", e.message); process.exit(1); });

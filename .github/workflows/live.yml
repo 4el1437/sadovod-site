@@ -1,16 +1,18 @@
 name: Онлайн матча
 
-# Каждые 10 минут проверяет, идёт ли сейчас матч (окно: за 40 мин до начала … 3 ч после).
-# Если идёт — раз в минуту читает телеграм и кладёт live.json в ветку «live».
-# Сайт во время матча забирает этот файл каждую минуту (без пересборки сайта).
-# Основной онлайн теперь на сервере Timeweb (server/run-live.sh, cron каждую минуту).
-# Этот workflow — запасной, запускается только вручную.
+# С сервера Timeweb t.me часто не открывается (таймаут), а с серверов GitHub — открывается.
+# Поэтому здесь читаем телеграм и кладём live.json и tg-cache.json в ветку «live»:
+#  - раз в 10 минут — один раз (сервер берёт оттуда посты для таблиц и статистики);
+#  - во время матча (за 40 мин до начала … конец) — раз в минуту.
+# Сервер (server/run-live.sh, run-update.sh) сам идёт в телеграм, а если тот не открылся —
+# забирает посты из этой ветки и выкладывает fcsadovod.ru/live.json.
 on:
+  schedule:
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: live
@@ -27,32 +29,32 @@ jobs:
         with:
           node-version: 22
 
-      - name: Идёт ли матч
-        id: win
-        run: node live.js --window | tee -a "$GITHUB_OUTPUT"
-
-      - name: Онлайн раз в минуту
-        if: steps.win.outputs.until != '' || github.event_name == 'push'
+      - name: Телеграм → ветка «live»
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          UNTIL: ${{ steps.win.outputs.until }}
-          ONCE: ${{ github.event_name == 'push' && steps.win.outputs.until == '' }}
         run: |
-          if [ "$ONCE" = "true" ]; then UNTIL=$(( $(date +%s) + 1 )); fi
           REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          matches='let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{console.log(JSON.stringify(JSON.parse(s).matches))}catch{console.log("")}})'
+          # что уже лежит в ветке — чтобы не пушить то же самое
+          git fetch -q origin +live:refs/remotes/origin/live || true
+          last="$(git show origin/live:tg-cache.json 2>/dev/null | md5sum) $(git show origin/live:live.json 2>/dev/null | node -e "$matches")"
           publish() {
-            rm -rf /tmp/lv && mkdir /tmp/lv && cp live.json /tmp/lv/
-            ( cd /tmp/lv && git init -q -b live && git add live.json \
+            rm -rf /tmp/lv && mkdir /tmp/lv && cp live.json tg-cache.json /tmp/lv/
+            ( cd /tmp/lv && git init -q -b live && git add live.json tg-cache.json \
               && git -c user.name=sadovod-bot -c user.email=actions@users.noreply.github.com commit -qm "live $(date -u +%H:%M)" \
               && git push -qf "$REMOTE" live )
           }
-          last=""
-          while [ "$(date +%s)" -lt "$UNTIL" ]; do
-            if node live.js; then
-              cur=$(node -e "const j=require('./live.json');console.log(JSON.stringify(j.matches))")
-              if [ "$cur" != "$last" ]; then publish && last="$cur" && echo "→ опубликовано"; fi
-            fi
+          step() {
+            node live.js || return 0
+            [ "$(node -p "require('./live.json').via")" = telegram ] || { echo "телеграм не ответил — не публикуем"; return 0; }
+            cur="$(md5sum < tg-cache.json) $(node -e "$matches" < live.json)"
+            if [ "$cur" != "$last" ]; then publish && last="$cur" && echo "→ опубликовано"; fi
+          }
+          step
+          until=$(node live.js --window | sed -n 's/^until=//p')
+          [ -z "$until" ] && { echo "матча сейчас нет"; exit 0; }
+          echo "идёт матч — онлайн до $(date -d @$until -u +%H:%M) UTC"
+          while [ "$(date +%s)" -lt "$until" ]; do
             sleep 60
+            step
           done
-          # матч закончился — сразу обновляем основной сайт (таблицы, статистика)
-          if [ "$ONCE" != "true" ]; then gh workflow run update.yml || true; fi

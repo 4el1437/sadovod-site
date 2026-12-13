@@ -344,7 +344,43 @@ async function vsport(t) {
 const TG_CACHE = path.join(DIR, "tg-cache.json");
 const unhtml = (s) => s.replace(/<br\s*\/?>/g, "\n").replace(/<[^>]+>/g, "").replace(/&quot;/g, '"').replace(/&#33;/g, "!").replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 
-async function tgPosts(cfg) {
+// Посты канала откуда получится: телеграм → ветка «live» на GitHub → сохранённые посты.
+// С сервера Timeweb t.me часто не открывается (таймаут), а GitHub открывается:
+// .github/workflows/live.yml читает телеграм с серверов GitHub и кладёт tg-cache.json в ветку «live».
+// Если t.me не ответил, 5 минут его не трогаем (маркер во временной папке), чтобы онлайн
+// не ждал таймаутов каждые 15 секунд. quick — одна попытка с коротким таймаутом (для live.js).
+const TG_DOWN = path.join(require("os").tmpdir(), "sadovod-tg-down");
+async function tgPostsAny(cfg, { quick = false } = {}) {
+  let error = null;
+  let downAt = 0;
+  try { downAt = fs.statSync(TG_DOWN).mtimeMs; } catch {}
+  if (Date.now() - downAt > 5 * 6e4) {
+    try {
+      const posts = await tgPosts(cfg, quick ? 1 : 5);
+      try { fs.unlinkSync(TG_DOWN); } catch {}
+      return { posts, via: "telegram" };
+    } catch (e) {
+      error = e.message.split("\n").pop();
+      fs.writeFileSync(TG_DOWN, error);
+    }
+  } else error = "телеграм недоступен (повтор через 5 минут)";
+  let cache = {};
+  try { cache = JSON.parse(fs.readFileSync(TG_CACHE, "utf8")); } catch {}
+  const sorted = () => Object.values(cache).sort((a, b) => a.id - b.id);
+  try {
+    const { execFileSync } = require("child_process");
+    const git = (...a) => execFileSync("git", a, { cwd: DIR, timeout: 30000, maxBuffer: 256e6, stdio: ["ignore", "pipe", "ignore"] }).toString();
+    git("fetch", "-q", "origin", "+live:refs/remotes/origin/live");
+    const remote = JSON.parse(git("show", "origin/live:tg-cache.json"));
+    for (const [id, p] of Object.entries(remote)) if (+id >= cfg.fromPost) cache[id] = p;
+    fs.writeFileSync(TG_CACHE, JSON.stringify(cache));
+    return { posts: sorted(), via: "github", error };
+  } catch {}
+  if (!Object.keys(cache).length) throw new Error(error);
+  return { posts: sorted(), via: "cache", error };
+}
+
+async function tgPosts(cfg, tries = 5) {
   let cache = {};
   try { cache = JSON.parse(fs.readFileSync(TG_CACHE, "utf8")); } catch {}
   if (!Object.values(cache).some((p) => p.photos)) cache = {}; // старый формат кэша без фото — перечитать всё
@@ -352,7 +388,7 @@ async function tgPosts(cfg) {
   const stopAt = Math.max(cfg.fromPost - 1, known.length ? Math.max(...known) - 40 : 0); // перечитываем последние ~40 постов (правки)
   let before = null;
   for (let page = 0; page < 60; page++) {
-    const html = await get(`https://t.me/s/${cfg.channel}${before ? "?before=" + before : ""}`, 5, 15000);
+    const html = await get(`https://t.me/s/${cfg.channel}${before ? "?before=" + before : ""}`, tries, tries > 1 ? 15000 : 10000);
     const ids = [];
     for (const p of html.split('data-post="').slice(1)) {
       const id = +p.split('"')[0].split("/")[1];
@@ -723,17 +759,12 @@ async function main() {
   if (ctx.TELEGRAM) {
     process.stdout.write(`▶ Telegram @${ctx.TELEGRAM.channel} … `);
     try {
-      // t.me с сервера иногда не открывается (таймаут) — тогда разбираем уже скачанные посты
-      // из tg-cache.json: правки разбора (и lineups.json) применяются, даже пока телеграм недоступен
-      let posts, offline = null;
-      try { posts = await tgPosts(ctx.TELEGRAM); }
-      catch (e) {
-        offline = e.message;
-        posts = Object.values(JSON.parse(fs.readFileSync(TG_CACHE, "utf8"))).sort((a, b) => a.id - b.id);
-        if (!posts.length) throw e;
-        process.stdout.write(`телеграм недоступен (${e.message.split("\n").pop()}), разбираю сохранённые посты … `);
-      }
-      result.telegram = { matches: tgMatches(posts, ctx.TELEGRAM), ok: !offline, at: result.updated, ...(offline ? { error: offline } : {}) };
+      // t.me с сервера часто не открывается (таймаут) — тогда посты из ветки «live» (их собирает GitHub),
+      // а если и она недоступна — уже скачанные из tg-cache.json (см. tgPostsAny)
+      const { posts, via, error } = await tgPostsAny(ctx.TELEGRAM);
+      if (via === "github") process.stdout.write(`телеграм недоступен (${error}), посты из ветки live … `);
+      if (via === "cache") process.stdout.write(`телеграм и ветка live недоступны (${error}), разбираю сохранённые посты … `);
+      result.telegram = { matches: tgMatches(posts, ctx.TELEGRAM), ok: via !== "cache", via, at: result.updated, ...(error ? { error } : {}) };
       // составы на матч: распознаём картинки (один раз на пост, результат в lineups.json)
       let lc = {};
       try { lc = JSON.parse(fs.readFileSync(LINEUP_CACHE, "utf8")); } catch {}
@@ -803,4 +834,4 @@ async function main() {
 }
 // live.js берёт отсюда разбор телеграма, не запуская полное обновление
 if (require.main === module) main();
-module.exports = { ctx, tgPosts, tgMatches, loadPrev };
+module.exports = { ctx, tgPosts, tgPostsAny, tgMatches, loadPrev };
