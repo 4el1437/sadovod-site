@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-13T06:20:04.062Z",
+ "updated": "2026-12-13T06:30:04.135Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-13T06:20:04.062Z"
+   "at": "2026-12-13T06:30:04.135Z"
   },
   "fbl": {
    "standings": [
@@ -1429,7 +1429,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-13T06:20:04.062Z"
+   "at": "2026-12-13T06:30:04.135Z"
   },
   "cup": {
    "standings": [],
@@ -1460,7 +1460,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-13T06:20:04.062Z"
+   "at": "2026-12-13T06:30:04.135Z"
   }
  },
  "telegram": {
@@ -3239,11 +3239,24 @@ const AUTO = {
    }
   ],
   "ok": false,
-  "at": "2026-12-13T06:20:04.062Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+  "at": "2026-12-13T06:30:04.135Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15000 milliseconds\n"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4122,
+    "date": "2026-12-13T06:26:05.000Z",
+    "text": "❗️ДЕНЬ МАТЧА❗️\n\n💥ФК Садовод - Легенда💥\n\n📆 13 декабря \n⏰ 19:15\n🏟 МФК СФУ \n\nСмотри трансляцию, читай новости здесь или приходи поддержать нас лично!",
+    "photos": [
+     {
+      "big": "https://sun9-62.userapi.com/s/v1/ig2/LJwp17uQjU-KSdlEFnit-X4kr-Oj8uXlXLvFP__tepfbeWAzMZTL1kEe-Ht0rmJb-Yg3li3MaT5LJ7QmAkegqOHo46u5fQ.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=640x0",
+      "small": "https://sun9-62.userapi.com/s/v1/ig2/LJwp17uQjU-KSdlEFnit-X4kr-Oj8uXlXLvFP__tepfbeWAzMZTL1kEe-Ht0rmJb-Yg3li3MaT5LJ7QmAkegqOHo46u5fQ.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4122"
+   },
    {
     "id": 4121,
     "date": "2026-12-13T06:16:16.000Z",
@@ -4159,7 +4172,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-13T06:20:04.062Z",
+  "at": "2026-12-13T06:30:04.135Z",
   "via": "widget"
  }
 };
