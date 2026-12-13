@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-13T02:30:03.914Z",
+ "updated": "2026-12-13T06:20:04.062Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -247,7 +247,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-13T02:30:03.914Z"
+   "at": "2026-12-13T06:20:04.062Z"
   },
   "fbl": {
    "standings": [
@@ -1429,7 +1429,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-13T02:30:03.914Z"
+   "at": "2026-12-13T06:20:04.062Z"
   },
   "cup": {
    "standings": [],
@@ -1460,7 +1460,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-13T02:30:03.914Z"
+   "at": "2026-12-13T06:20:04.062Z"
   }
  },
  "telegram": {
@@ -3239,11 +3239,24 @@ const AUTO = {
    }
   ],
   "ok": false,
-  "at": "2026-12-13T02:30:03.914Z",
-  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+  "at": "2026-12-13T06:20:04.062Z",
+  "error": "Command failed: curl -sSfLg -m 15 -A Mozilla/5.0 (SadovodSiteUpdater) -H Accept-Language: ru,en https://t.me/s/fcsadovod\ncurl: (28) Connection timed out after 15002 milliseconds\n"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4121,
+    "date": "2026-12-13T06:16:16.000Z",
+    "text": "❗️ИТОГ МАТЧА ❗️\n\nСложная выездная победа на фбл, против хорошей команды! Очень приятно, что игра прошла на уважении! ЛФК «ВИТЭН» Красноярск 🤝\n\nДальше больше!🌟",
+    "photos": [
+     {
+      "big": "https://sun9-38.userapi.com/s/v1/ig2/wHTAuEBd-xJwmOBEMxxP4UVa4ozrZYRIeLVjZQuwJIxqYQJgBR8fNg9yUzeZ8NBKWEHHko2iMk-hnREs11ILUoE06adHgg.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0",
+      "small": "https://sun9-38.userapi.com/s/v1/ig2/wHTAuEBd-xJwmOBEMxxP4UVa4ozrZYRIeLVjZQuwJIxqYQJgBR8fNg9yUzeZ8NBKWEHHko2iMk-hnREs11ILUoE06adHgg.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4121"
+   },
    {
     "id": 4120,
     "date": "2026-12-12T12:10:02.000Z",
@@ -4146,7 +4159,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-13T02:30:03.914Z",
+  "at": "2026-12-13T06:20:04.062Z",
   "via": "widget"
  }
 };
