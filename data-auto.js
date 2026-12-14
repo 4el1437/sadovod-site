@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-14T16:10:03.983Z",
+ "updated": "2026-12-14T16:20:04.584Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -250,7 +250,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-14T16:10:03.983Z"
+   "at": "2026-12-14T16:20:04.584Z"
   },
   "fbl": {
    "standings": [
@@ -1432,7 +1432,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-14T16:10:03.983Z"
+   "at": "2026-12-14T16:20:04.584Z"
   },
   "cup": {
    "standings": [],
@@ -1463,7 +1463,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-14T16:10:03.983Z"
+   "at": "2026-12-14T16:20:04.584Z"
   }
  },
  "telegram": {
@@ -3310,7 +3310,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-14T16:10:03.983Z",
+  "at": "2026-12-14T16:20:04.584Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -3322,7 +3322,7 @@ const AUTO = {
     "photos": [],
     "video": {
      "title": "Видео от ФК «Садовод» | Красноярск",
-     "image": "https://iv.okcdn.ru/videoPreview?ct=-30&id=21667818703558&idx=0&od=1&type=32&tkn=bqXt9N5AWcOdnP6xHWp-UwkcMB0&fn=vid_x",
+     "image": "https://sun9-85.userapi.com/impg/NcgkTWDfUXYuxX5V16H6gF65dk7ogIrMI1L3jw/qUGYOBVjfms.jpg?size=800x450&quality=95&keep_aspect_ratio=1&background=000000&sign=5d320ecd1ceefbf3a9a97cf41c1fb85a&type=video_thumb",
      "clip": false,
      "link": "https://vk.ru/video-214784904_456239407"
     },
@@ -4269,7 +4269,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-14T16:10:03.983Z",
+  "at": "2026-12-14T16:20:04.584Z",
   "via": "widget"
  }
 };
