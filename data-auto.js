@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-14T04:40:04.419Z",
+ "updated": "2026-12-14T16:10:03.983Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -250,7 +250,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-14T04:40:04.419Z"
+   "at": "2026-12-14T16:10:03.983Z"
   },
   "fbl": {
    "standings": [
@@ -1432,7 +1432,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-14T04:40:04.419Z"
+   "at": "2026-12-14T16:10:03.983Z"
   },
   "cup": {
    "standings": [],
@@ -1463,7 +1463,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-14T04:40:04.419Z"
+   "at": "2026-12-14T16:10:03.983Z"
   }
  },
  "telegram": {
@@ -3310,11 +3310,24 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-14T04:40:04.419Z",
+  "at": "2026-12-14T16:10:03.983Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4124,
+    "date": "2026-12-14T16:10:04.000Z",
+    "text": "«Садовод» — «МК24-Дзержинец»: голы матча и итоговый результат 🏆🌟",
+    "photos": [],
+    "video": {
+     "title": "Видео от ФК «Садовод» | Красноярск",
+     "image": "https://iv.okcdn.ru/videoPreview?ct=-30&id=21667818703558&idx=0&od=1&type=32&tkn=bqXt9N5AWcOdnP6xHWp-UwkcMB0&fn=vid_x",
+     "clip": false,
+     "link": "https://vk.ru/video-214784904_456239407"
+    },
+    "link": "https://vk.ru/wall-214784904_4124"
+   },
    {
     "id": 4123,
     "date": "2026-12-13T16:52:39.000Z",
@@ -4256,7 +4269,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-14T04:40:04.419Z",
+  "at": "2026-12-14T16:10:03.983Z",
   "via": "widget"
  }
 };
