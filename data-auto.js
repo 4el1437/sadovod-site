@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-15T15:40:04.935Z",
+ "updated": "2026-12-15T15:50:04.513Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -250,7 +250,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-15T15:40:04.935Z"
+   "at": "2026-12-15T15:50:04.513Z"
   },
   "fbl": {
    "standings": [
@@ -1306,7 +1306,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-15T15:40:04.935Z"
+   "at": "2026-12-15T15:50:04.513Z"
   },
   "cup": {
    "standings": [],
@@ -1337,7 +1337,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-15T15:40:04.935Z"
+   "at": "2026-12-15T15:50:04.513Z"
   }
  },
  "telegram": {
@@ -3013,7 +3013,7 @@ const AUTO = {
      },
      {
       "score": "4:2",
-      "scorer": "Кардашов Даниил",
+      "scorer": "Даниил Кардашов",
       "assist": "Ярослав Ромашин",
       "post": 2304,
       "at": "2026-12-12T13:25:50+00:00"
@@ -3098,7 +3098,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2298,
-     "photo": "https://cdn4.telesco.pe/file/coZcpMK79CwEB7elHuNhVtzZZGaFT5LwmOfUz9atGPVZ1uBifdwaGOhTPbd5oZkXAMRqstmUFA3W06AZY0QsJbCGZopibFwnHPS-vLo8njwMTwmhn4uZwssWB38zR5gXewfxbJgY0rmc95plp3ksJnZyDPfY3-tLkridjc7rOED4y1EPqP1KwcxDcEtha4bhPwUqRt4FDWu59EW9fhNAXX3iHZJ6KaSwSil1t9vURBGcYznUYKIGlZZpl4e92elUuY7nj6UM0aF4S0gMnUNZjqGcHadNvd6cdsa2ZCVWU7U-dXIwUaG7mea-9Vt8cCyZsP1kURMoP3bTNsMcKkBA1Q.jpg"
+     "photo": "https://cdn4.telesco.pe/file/r1I_I9lrAJ27l_oC83yAHn52JE52jpesnJFHGVcbroWnOHXIrOiKXciImXXBHNwsEnq5KI3iUfyXQKU-FZoLSqP7pfifvKegsYyUqAXd1JZUCs8CLtYYuR6f8SYzh3nYBzEwL7d_s_rM3FDfhAsXs_IcPNlW_kOqEevWJQwXniDl98Yza7ZOY1sEXzJ-cslXQPiGVC7VAihfSmf1R80EzKFh8BuflO1jpwumnFMxjzXHATY0dwUuF-mCR9hwTcUgGYvvWwGD6U1DCtbvbPQICuD1ACtPQM5zFv9lM9Ga3BV2mQQVft2KXw9m7yBejOf91MLGS7vk-SycrDlSGmNWDA.jpg"
     },
     "endAt": "2026-12-12T13:55:45+00:00",
     "finished": true,
@@ -3180,11 +3180,24 @@ const AUTO = {
     "stream": "https://vk.ru/wall-218166313_2487",
     "endAt": "2026-12-13T13:17:22+00:00",
     "finished": true
+   },
+   {
+    "t": "city",
+    "opponent": "Тотем",
+    "round": "",
+    "goals": [],
+    "score": null,
+    "date": "2026-12-16",
+    "time": "20:20",
+    "venue": "СК Тотем",
+    "post": 2330,
+    "announced": true,
+    "finished": false
    }
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-15T15:40:04.935Z",
+  "at": "2026-12-15T15:50:04.513Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4156,7 +4169,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-15T15:40:04.935Z",
+  "at": "2026-12-15T15:50:04.513Z",
   "via": "widget"
  }
 };
