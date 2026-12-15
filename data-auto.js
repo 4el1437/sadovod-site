@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-15T14:10:03.815Z",
+ "updated": "2026-12-15T15:30:04.393Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -250,7 +250,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-15T14:10:03.815Z"
+   "at": "2026-12-15T15:30:04.393Z"
   },
   "fbl": {
    "standings": [
@@ -1306,7 +1306,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-15T14:10:03.815Z"
+   "at": "2026-12-15T15:30:04.393Z"
   },
   "cup": {
    "standings": [],
@@ -1337,7 +1337,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-15T14:10:03.815Z"
+   "at": "2026-12-15T15:30:04.393Z"
   }
  },
  "telegram": {
@@ -3184,11 +3184,24 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-15T14:10:03.815Z",
+  "at": "2026-12-15T15:30:04.393Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4126,
+    "date": "2026-12-15T15:22:51.000Z",
+    "text": "❗️ДЕНЬ МАТЧА❗️\n\n💥ФК Садовод - Тотем💥\n\n📆 16 декабря \n⏰ 20:20\n🏟 СК Тотем \n\nСмотри трансляцию, читай новости здесь или приходи поддержать нас лично!",
+    "photos": [
+     {
+      "big": "https://sun9-37.userapi.com/s/v1/ig2/CfxjDmp18nzBXv88nwJ4DuXFW-KPJaMOUjfm_r27YcSNkHa0agjbi7lKVyIWH0JNSVa70hdncnUL16PckvgyAd_qiwhvgQ.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0",
+      "small": "https://sun9-37.userapi.com/s/v1/ig2/CfxjDmp18nzBXv88nwJ4DuXFW-KPJaMOUjfm_r27YcSNkHa0agjbi7lKVyIWH0JNSVa70hdncnUL16PckvgyAd_qiwhvgQ.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4126"
+   },
    {
     "id": 4124,
     "date": "2026-12-14T16:10:04.000Z",
@@ -4143,7 +4156,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-15T14:10:03.815Z",
+  "at": "2026-12-15T15:30:04.393Z",
   "via": "widget"
  }
 };
