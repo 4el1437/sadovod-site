@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-16T12:20:03.994Z",
+ "updated": "2026-12-16T13:30:04.685Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -250,7 +250,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-16T12:20:03.994Z"
+   "at": "2026-12-16T13:30:04.685Z"
   },
   "fbl": {
    "standings": [
@@ -1306,7 +1306,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-16T12:20:03.994Z"
+   "at": "2026-12-16T13:30:04.685Z"
   },
   "cup": {
    "standings": [],
@@ -1337,7 +1337,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-16T12:20:03.994Z"
+   "at": "2026-12-16T13:30:04.685Z"
   }
  },
  "telegram": {
@@ -3197,11 +3197,23 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-16T12:20:03.994Z",
-  "error": "телеграм недоступен (повтор через 5 минут)"
+  "at": "2026-12-16T13:30:04.685Z"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4129,
+    "date": "2026-12-16T13:22:06.000Z",
+    "text": "Садовод - Тотем",
+    "photos": [],
+    "video": {
+     "title": "Садовод - Тотем",
+     "image": "https://sun9-45.userapi.com/impg/3ESjSg0G8opCnBDQAC3UxR7sKzi-hwVI31HQaw/mbZvSDroLvE.jpg?size=800x450&quality=95&keep_aspect_ratio=1&background=000000&sign=5d6372da197c3a8df55d73b51798b510&type=video_thumb",
+     "clip": false,
+     "link": "https://vk.ru/video-218166313_456239689"
+    },
+    "link": "https://vk.ru/wall-214784904_4129"
+   },
    {
     "id": 4128,
     "date": "2026-12-16T12:18:18.000Z",
@@ -4182,7 +4194,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-16T12:20:03.994Z",
+  "at": "2026-12-16T13:30:04.685Z",
   "via": "widget"
  }
 };
