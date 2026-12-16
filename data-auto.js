@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-16T14:20:04.414Z",
+ "updated": "2026-12-16T18:30:04.420Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -253,7 +253,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-16T14:20:04.414Z"
+   "at": "2026-12-16T18:30:04.420Z"
   },
   "fbl": {
    "standings": [
@@ -1309,7 +1309,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-16T14:20:04.414Z"
+   "at": "2026-12-16T18:30:04.420Z"
   },
   "cup": {
    "standings": [],
@@ -1340,7 +1340,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-16T14:20:04.414Z"
+   "at": "2026-12-16T18:30:04.420Z"
   }
  },
  "telegram": {
@@ -3101,7 +3101,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2298,
-     "photo": "https://cdn4.telesco.pe/file/urQxGp_DATM_IRFUTmPGPlFbtf8LLXsi9qou2TuQ8bVdouaT-5Hhp_SrCDH60u-05CDheE6uzfD23x23IETeGZYKRo6Jg6RiFAEAQu1bMYdIlmqDcwVNTm0PZepsaPh25Kgcf19bs2y88Hnix82tgjfnq4I8l3QvN0-9RrFYfHSep0yUfWqzY-dTqiJuPseO3J7ncuahxzt6MBNs51gXc3LWJOttWfaSksuz-ddmFUeCIlQ15wa7HUeZcQHEEe9X1qDc--aOCG4_IgiJcQjUuXgpjAZXyOtaV4lwSCnK_NnegBbQoDoxAopPK-Wj6igQ66JWPyryIyj2Bn9dmAgfsQ.jpg"
+     "photo": "https://cdn4.telesco.pe/file/ZTAtN5LrdMCKf1v9CIj4v5Jc3bkqTzB1r6ZNwRcRntoHpiAEWAGtvXcaf6Q0Gts30KiC189UcnCPiPoYQtlLayQzfviurBc0dh9qOckUgiMLrwXbCXy__PQiDk-VMiQkq1JMKIyfOgxzBf2RZjBirC478UYk9zhgV_2Nq14UyZOfxeaSmy7OuWXD5tz6vRjmmVKpy_zT71m6anJpnXl3eFg_GEx_TfXek7A904ZSxO5-aDkB9VqaX-bfVpTRs-IDlz_Vpq3XgJ-Kkev-HWnXQ0pj-iz3cCfMY77Sbj0k47SEp2-7uXBFKPNBQGQI0_wwdzKRnuqAUecWmQG_X1wAcQ.jpg"
     },
     "endAt": "2026-12-12T13:55:45+00:00",
     "finished": true,
@@ -3188,19 +3188,111 @@ const AUTO = {
     "t": "city",
     "opponent": "Тотем",
     "round": "",
-    "goals": [],
-    "score": null,
+    "goals": [
+     {
+      "score": "0:1",
+      "opp": true,
+      "post": 2334,
+      "at": "2026-12-16T13:32:19+00:00"
+     },
+     {
+      "score": "1:1",
+      "scorer": "Александр Андриевич",
+      "assist": "Александр Дьяченко",
+      "post": 2335,
+      "at": "2026-12-16T13:37:02+00:00"
+     },
+     {
+      "score": "1:2",
+      "opp": true,
+      "post": 2336,
+      "at": "2026-12-16T13:41:13+00:00"
+     },
+     {
+      "score": "1:3",
+      "opp": true,
+      "post": 2337,
+      "at": "2026-12-16T13:42:16+00:00"
+     },
+     {
+      "score": "2:3",
+      "scorer": "Андрей Суздаль",
+      "assist": "Александр Шурыгин",
+      "post": 2338,
+      "at": "2026-12-16T13:55:53+00:00"
+     },
+     {
+      "score": "2:4",
+      "opp": true,
+      "post": 2339,
+      "at": "2026-12-16T14:01:48+00:00"
+     },
+     {
+      "score": "2:5",
+      "opp": true,
+      "post": 2340,
+      "at": "2026-12-16T14:06:03+00:00"
+     },
+     {
+      "score": "3:5",
+      "scorer": "Андрей Суздаль",
+      "assist": "Владислав Мурзин",
+      "post": 2341,
+      "at": "2026-12-16T14:06:52+00:00"
+     },
+     {
+      "score": "3:6",
+      "opp": true,
+      "post": 2342,
+      "at": "2026-12-16T14:07:45+00:00"
+     },
+     {
+      "score": "3:7",
+      "opp": true,
+      "post": 2343,
+      "at": "2026-12-16T14:10:30+00:00"
+     },
+     {
+      "score": "3:8",
+      "opp": true,
+      "post": 2344,
+      "at": "2026-12-16T14:13:25+00:00"
+     },
+     {
+      "score": "4:8",
+      "scorer": "Андрей Суздаль",
+      "assist": "Владислав Мурзин",
+      "post": 2345,
+      "at": "2026-12-16T14:16:56+00:00"
+     },
+     {
+      "score": "4:9",
+      "opp": true,
+      "post": 2346,
+      "at": "2026-12-16T14:18:12+00:00"
+     }
+    ],
+    "score": [
+     4,
+     9
+    ],
     "date": "2026-12-16",
     "time": "20:20",
     "venue": "СК Тотем",
     "post": 2330,
     "announced": true,
-    "finished": false
+    "lineupPost": {
+     "id": 2331,
+     "photo": "https://cdn4.telesco.pe/file/qIgv4hUsLUPoX019fWD2jQb7cvysu61jvpTpmMJ6BebpnvYZDZFLRsqvIVc3goKtz2Aah1DkyAuGuqKw4l7frKJ9xUV3NnJoXsd2STr1zUWQvn6ZjKEgYYlF59RuXIQWXNNoZrf-aAIOrnwAzzmg8RtCnD-YNJsF_MS0HGyqKxCQW92Bm4pUxsDKQyMxBV-fx1j5keex2SAkDQH4--RN990vmOjZhb8wXem2DCQXKLzPNN4rTLvXF8slQOuQhNv_gP49Qg_32ny30q-1S-UfloADb6GFpwE8o4xcCuFHWE0zsLRPakrcs3UGXBY56plANR_Pn6OkpOgnXTilEpEZjQ.jpg"
+    },
+    "stream": "https://vk.ru/wall-218166313_2510",
+    "endAt": "2026-12-16T14:19:47+00:00",
+    "finished": true
    }
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-16T14:20:04.414Z",
+  "at": "2026-12-16T18:30:04.420Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4198,7 +4290,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-16T14:20:04.414Z",
+  "at": "2026-12-16T18:30:04.420Z",
   "via": "widget"
  }
 };
