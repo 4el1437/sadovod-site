@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-17T13:50:05.047Z",
+ "updated": "2026-12-17T18:50:04.623Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -253,7 +253,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-17T13:50:05.047Z"
+   "at": "2026-12-17T18:50:04.623Z"
   },
   "fbl": {
    "standings": [
@@ -1309,7 +1309,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-17T13:50:05.047Z"
+   "at": "2026-12-17T18:50:04.623Z"
   },
   "cup": {
    "standings": [],
@@ -1340,7 +1340,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-17T13:50:05.047Z"
+   "at": "2026-12-17T18:50:04.623Z"
   }
  },
  "telegram": {
@@ -3101,7 +3101,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2298,
-     "photo": "https://cdn4.telesco.pe/file/I24HxDBDLUltyKD25mV8HTjaxDSRqnVw4Q20_izW6Rh288YiEGKVEdhQOw7aZ5mpzWVzby-NEN9UcboqZxhw7w6O5SaGhaDVs8xQau93QmG3sLdo6QfaOn5ygE5upgPaJ8VtHQIIA9g-t8v3rR9BfaH9OaikKJgAVpyRd-pZ-xVI8zyFyNP2PlzPU7xE14DbHO0nZh3B372oBcbBr8S4yZpJUZC3JLslq9OgwfCX7pIMhEdlCQIgWvlRVtYVr-XrDk-OQhB_t_G8tFGRSGH52K4_AaYvIL7n8WSG-rng_b85vhozSWsTrPIrOIKR0GtgQOOv-wn6trYTop4Hxf9XbA.jpg"
+     "photo": "https://cdn4.telesco.pe/file/lldqb3qq1lK3FVtwjuLsKkhWidFcZGpREapgAuSm9YnV1YkdfLOTsDk0YYzLEyzc9C6M3Pr_-71Xf37gI3kYJJY0hTnd3XoWp6BJxnqZaIN4BznO1FTSDN21BThjgaBxCy4bZiFmIVD2z6zfxDWdiiZV8Qu7WWveyNcGC62E3cqzWF5EIYH0omXNi4dwlQqlpz16OkwSWVcf5-A1w9v2SQXIrYgi9OZJxNsGod93DQLpURwX-3a9WHCOGVP1couqj4JfbT5lzozjZy_uBKd69QzyW1N-CyUaM1Bl3DaBO0U2-TfoUdsIAGt92rVoTkmNAg8Bxb8UanORlloodmTlmQ.jpg"
     },
     "endAt": "2026-12-12T13:55:45+00:00",
     "finished": true,
@@ -3306,7 +3306,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-17T13:50:05.047Z",
+  "at": "2026-12-17T18:50:04.623Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4330,7 +4330,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-17T13:50:05.047Z",
+  "at": "2026-12-17T18:50:04.623Z",
   "via": "widget"
  }
 };
