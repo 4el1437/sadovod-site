@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-17T00:40:04.383Z",
+ "updated": "2026-12-17T02:00:03.920Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -253,7 +253,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-17T00:40:04.383Z"
+   "at": "2026-12-17T02:00:03.920Z"
   },
   "fbl": {
    "standings": [
@@ -1309,7 +1309,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-17T00:40:04.383Z"
+   "at": "2026-12-17T02:00:03.920Z"
   },
   "cup": {
    "standings": [],
@@ -1340,7 +1340,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-17T00:40:04.383Z"
+   "at": "2026-12-17T02:00:03.920Z"
   }
  },
  "telegram": {
@@ -3306,11 +3306,24 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-17T00:40:04.383Z",
+  "at": "2026-12-17T02:00:03.920Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4131,
+    "date": "2026-12-17T02:00:00.000Z",
+    "text": "❗ИТОГ МАТЧА❗\n\nПервое поражение в сезоне. Без этого никуда. Большое количество индивидуальных ошибок и более чёткая игра от соперника сегодня 🥲\n\nДальше больше!🌟",
+    "photos": [
+     {
+      "big": "https://sun9-52.userapi.com/impg/G5bvYlML-gdj7XV9mClyZiuw8Eqw0HdO0RKqRA/fRhrUWxGkaM.jpg?size=483x604&quality=95&sign=a14454379378e2c32d725c443f6eda5b&type=album",
+      "small": "https://sun9-52.userapi.com/impg/G5bvYlML-gdj7XV9mClyZiuw8Eqw0HdO0RKqRA/fRhrUWxGkaM.jpg?size=483x604&quality=95&sign=a14454379378e2c32d725c443f6eda5b&type=album"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4131"
+   },
    {
     "id": 4129,
     "date": "2026-12-16T13:22:06.000Z",
@@ -4304,7 +4317,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-17T00:40:04.383Z",
+  "at": "2026-12-17T02:00:03.920Z",
   "via": "widget"
  }
 };
