@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-18T03:00:04.859Z",
+ "updated": "2026-12-18T03:10:04.373Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -272,10 +272,43 @@ const AUTO = {
      "venue": "",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "11 тур"
+    },
+    {
+     "id": "kf-2027-02-07-СИАЛ-Садовод",
+     "date": "2027-02-07",
+     "time": "",
+     "home": "СИАЛ",
+     "away": "Садовод",
+     "score": null,
+     "venue": "",
+     "link": "https://www.goalstream.org/season/1097848#/schedule",
+     "round": "12 тур"
+    },
+    {
+     "id": "kf-2027-02-14-Садовод-ГУФСИН",
+     "date": "2027-02-14",
+     "time": "",
+     "home": "Садовод",
+     "away": "ГУФСИН",
+     "score": null,
+     "venue": "",
+     "link": "https://www.goalstream.org/season/1097848#/schedule",
+     "round": "13 тур"
+    },
+    {
+     "id": "kf-2027-02-28-Садовод-Легенда",
+     "date": "2027-02-28",
+     "time": "",
+     "home": "Садовод",
+     "away": "Легенда",
+     "score": null,
+     "venue": "",
+     "link": "https://www.goalstream.org/season/1097848#/schedule",
+     "round": "15 тур"
     }
    ],
    "ok": true,
-   "at": "2026-12-18T03:00:04.859Z"
+   "at": "2026-12-18T03:10:04.373Z"
   },
   "fbl": {
    "standings": [
@@ -1331,7 +1364,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-18T03:00:04.859Z"
+   "at": "2026-12-18T03:10:04.373Z"
   },
   "cup": {
    "standings": [],
@@ -1362,7 +1395,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-18T03:00:04.859Z"
+   "at": "2026-12-18T03:10:04.373Z"
   }
  },
  "telegram": {
@@ -3328,7 +3361,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-18T03:00:04.859Z",
+  "at": "2026-12-18T03:10:04.373Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4352,7 +4385,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-18T03:00:04.859Z",
+  "at": "2026-12-18T03:10:04.373Z",
   "via": "widget"
  }
 };
