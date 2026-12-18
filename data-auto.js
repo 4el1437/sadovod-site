@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-18T03:30:04.117Z",
+ "updated": "2026-12-18T03:50:04.643Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -298,39 +298,39 @@ const AUTO = {
     {
      "id": "kf-2027-02-28-Садовод-Легенда",
      "date": "2027-02-28",
-     "time": "",
+     "time": "18:00",
      "home": "Садовод",
      "away": "Легенда",
      "score": null,
-     "venue": "",
+     "venue": "МСК Сопка",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "15 тур"
     },
     {
-     "id": "kf-2027-03-14-Killprice-Садовод",
-     "date": "2027-03-14",
-     "time": "",
+     "id": "kf-2027-03-09-Killprice-Садовод",
+     "date": "2027-03-09",
+     "time": "20:45",
      "home": "Killprice",
      "away": "Садовод",
      "score": null,
-     "venue": "",
+     "venue": "МФК СФУ",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "17 тур"
     },
     {
      "id": "kf-2027-03-21-Садовод-СтройИнновация",
      "date": "2027-03-21",
-     "time": "",
+     "time": "18:00",
      "home": "Садовод",
      "away": "СтройИнновация",
      "score": null,
-     "venue": "",
+     "venue": "МСК Сопка",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "18 тур"
     }
    ],
    "ok": true,
-   "at": "2026-12-18T03:30:04.117Z"
+   "at": "2026-12-18T03:50:04.643Z"
   },
   "fbl": {
    "standings": [
@@ -1386,7 +1386,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-18T03:30:04.117Z"
+   "at": "2026-12-18T03:50:04.643Z"
   },
   "cup": {
    "standings": [],
@@ -1417,7 +1417,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-18T03:30:04.117Z"
+   "at": "2026-12-18T03:50:04.643Z"
   }
  },
  "telegram": {
@@ -3383,7 +3383,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-18T03:30:04.117Z",
+  "at": "2026-12-18T03:50:04.643Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4407,7 +4407,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-18T03:30:04.117Z",
+  "at": "2026-12-18T03:50:04.643Z",
   "via": "widget"
  }
 };
