@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-18T03:10:04.373Z",
+ "updated": "2026-12-18T03:20:04.681Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -252,13 +252,13 @@ const AUTO = {
      "round": "9 тур"
     },
     {
-     "id": "kf-2027-01-24-Спартак-Садовод",
-     "date": "2027-01-24",
-     "time": "",
+     "id": "kf-2027-01-21-Спартак-Садовод",
+     "date": "2027-01-21",
+     "time": "20:45",
      "home": "Спартак",
      "away": "Садовод",
      "score": null,
-     "venue": "",
+     "venue": "СК Металлург",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "10 тур"
     },
@@ -305,10 +305,32 @@ const AUTO = {
      "venue": "",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "15 тур"
+    },
+    {
+     "id": "kf-2027-03-14-Killprice-Садовод",
+     "date": "2027-03-14",
+     "time": "",
+     "home": "Killprice",
+     "away": "Садовод",
+     "score": null,
+     "venue": "",
+     "link": "https://www.goalstream.org/season/1097848#/schedule",
+     "round": "17 тур"
+    },
+    {
+     "id": "kf-2027-03-21-Садовод-СтройИнновация",
+     "date": "2027-03-21",
+     "time": "",
+     "home": "Садовод",
+     "away": "СтройИнновация",
+     "score": null,
+     "venue": "",
+     "link": "https://www.goalstream.org/season/1097848#/schedule",
+     "round": "18 тур"
     }
    ],
    "ok": true,
-   "at": "2026-12-18T03:10:04.373Z"
+   "at": "2026-12-18T03:20:04.681Z"
   },
   "fbl": {
    "standings": [
@@ -1364,7 +1386,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-18T03:10:04.373Z"
+   "at": "2026-12-18T03:20:04.681Z"
   },
   "cup": {
    "standings": [],
@@ -1395,7 +1417,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-18T03:10:04.373Z"
+   "at": "2026-12-18T03:20:04.681Z"
   }
  },
  "telegram": {
@@ -3361,7 +3383,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-18T03:10:04.373Z",
+  "at": "2026-12-18T03:20:04.681Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4385,7 +4407,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-18T03:10:04.373Z",
+  "at": "2026-12-18T03:20:04.681Z",
   "via": "widget"
  }
 };
