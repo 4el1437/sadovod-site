@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-18T01:50:04.583Z",
+ "updated": "2026-12-18T03:00:04.859Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -250,10 +250,32 @@ const AUTO = {
      "venue": "СК Тотем",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "9 тур"
+    },
+    {
+     "id": "kf-2027-01-24-Спартак-Садовод",
+     "date": "2027-01-24",
+     "time": "",
+     "home": "Спартак",
+     "away": "Садовод",
+     "score": null,
+     "venue": "",
+     "link": "https://www.goalstream.org/season/1097848#/schedule",
+     "round": "10 тур"
+    },
+    {
+     "id": "kf-2027-01-31-Садовод-Магистраль-ФК ФАВОРИТ",
+     "date": "2027-01-31",
+     "time": "",
+     "home": "Садовод",
+     "away": "Магистраль-ФК ФАВОРИТ",
+     "score": null,
+     "venue": "",
+     "link": "https://www.goalstream.org/season/1097848#/schedule",
+     "round": "11 тур"
     }
    ],
    "ok": true,
-   "at": "2026-12-18T01:50:04.583Z"
+   "at": "2026-12-18T03:00:04.859Z"
   },
   "fbl": {
    "standings": [
@@ -1309,7 +1331,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-18T01:50:04.583Z"
+   "at": "2026-12-18T03:00:04.859Z"
   },
   "cup": {
    "standings": [],
@@ -1340,7 +1362,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-18T01:50:04.583Z"
+   "at": "2026-12-18T03:00:04.859Z"
   }
  },
  "telegram": {
@@ -3306,7 +3328,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-18T01:50:04.583Z",
+  "at": "2026-12-18T03:00:04.859Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4330,7 +4352,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-18T01:50:04.583Z",
+  "at": "2026-12-18T03:00:04.859Z",
   "via": "widget"
  }
 };
