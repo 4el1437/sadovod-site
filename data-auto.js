@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-19T01:50:04.033Z",
+ "updated": "2026-12-19T05:40:04.293Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-19T01:50:04.033Z"
+   "at": "2026-12-19T05:40:04.293Z"
   },
   "fbl": {
    "standings": [
@@ -1386,7 +1386,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-19T01:50:04.033Z"
+   "at": "2026-12-19T05:40:04.293Z"
   },
   "cup": {
    "standings": [],
@@ -1417,7 +1417,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-19T01:50:04.033Z"
+   "at": "2026-12-19T05:40:04.293Z"
   }
  },
  "telegram": {
@@ -3383,11 +3383,24 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-19T01:50:04.033Z",
+  "at": "2026-12-19T05:40:04.293Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4135,
+    "date": "2026-12-19T05:38:34.000Z",
+    "text": "«Садовод» — «Легенда»: голы матча и итоговый результат 🏆🌟",
+    "photos": [],
+    "video": {
+     "title": "Видео от ФК «Садовод» | Красноярск",
+     "image": "https://sun9-56.userapi.com/impg/3T2WIqKiVeha8Rzz63wRVJcvypcO7x1yQ_rOGQ/jMpf9zUojAc.jpg?size=800x450&quality=95&keep_aspect_ratio=1&background=000000&sign=7149f59eb23ebdd01af4d2ccfd388257&type=video_thumb",
+     "clip": false,
+     "link": "https://vk.ru/video-214784904_456239411"
+    },
+    "link": "https://vk.ru/wall-214784904_4135"
+   },
    {
     "id": 4133,
     "date": "2026-12-17T05:57:31.000Z",
@@ -4407,7 +4420,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-19T01:50:04.033Z",
+  "at": "2026-12-19T05:40:04.293Z",
   "via": "widget"
  }
 };
