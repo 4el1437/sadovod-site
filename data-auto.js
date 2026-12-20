@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-20T08:40:04.138Z",
+ "updated": "2026-12-20T11:40:04.390Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T08:40:04.138Z"
+   "at": "2026-12-20T11:40:04.390Z"
   },
   "fbl": {
    "standings": [
@@ -1386,7 +1386,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T08:40:04.138Z"
+   "at": "2026-12-20T11:40:04.390Z"
   },
   "cup": {
    "standings": [],
@@ -1417,7 +1417,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T08:40:04.138Z"
+   "at": "2026-12-20T11:40:04.390Z"
   }
  },
  "telegram": {
@@ -3396,11 +3396,24 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-20T08:40:04.138Z",
+  "at": "2026-12-20T11:40:04.390Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4138,
+    "date": "2026-12-20T11:33:05.000Z",
+    "text": "❗️СОСТАВ НА МАТЧ ❗️",
+    "photos": [
+     {
+      "big": "https://sun9-62.userapi.com/s/v1/ig2/dq7efnFCQp9SZsX9gzgDQEQ6zz0euAx6a0X8bUpbFZB5a-V8LjbNodj9uViyWESGn4VVgVvbfAYJwM5Fggj5yiq4.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0",
+      "small": "https://sun9-62.userapi.com/s/v1/ig2/dq7efnFCQp9SZsX9gzgDQEQ6zz0euAx6a0X8bUpbFZB5a-V8LjbNodj9uViyWESGn4VVgVvbfAYJwM5Fggj5yiq4.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4138"
+   },
    {
     "id": 4137,
     "date": "2026-12-20T07:36:57.000Z",
@@ -4459,7 +4472,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-20T08:40:04.138Z",
+  "at": "2026-12-20T11:40:04.390Z",
   "via": "widget"
  }
 };
