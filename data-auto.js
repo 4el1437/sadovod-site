@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-20T02:30:05.852Z",
+ "updated": "2026-12-20T07:40:04.005Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T02:30:05.852Z"
+   "at": "2026-12-20T07:40:04.005Z"
   },
   "fbl": {
    "standings": [
@@ -1386,7 +1386,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T02:30:05.852Z"
+   "at": "2026-12-20T07:40:04.005Z"
   },
   "cup": {
    "standings": [],
@@ -1417,7 +1417,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T02:30:05.852Z"
+   "at": "2026-12-20T07:40:04.005Z"
   }
  },
  "telegram": {
@@ -3383,11 +3383,24 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-20T02:30:05.852Z",
+  "at": "2026-12-20T07:40:04.005Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4137,
+    "date": "2026-12-20T07:36:57.000Z",
+    "text": "❗️ДЕНЬ МАТЧА❗️\n\n💥ФК Садовод - КФСПбГУГА💥\n\n9 тур 2 дивизиона ФБЛ\n📆 20 декабря \n⏰ 19:30\n🏟 МФК СФУ \n💬 Телеграм - текстовая трансляция\n\nПриглашаем всех поддержать нас! Идём за победой!⚽️❤️",
+    "photos": [
+     {
+      "big": "https://sun9-81.userapi.com/s/v1/ig2/oid7x7dhBVILh7jHjwbhIUrd6qrPfVkRFc8uhKOC8BJ-bHdcw8wL0FN_fU-fymZcmYlx0gk41H5-CmuFiuGmlHHpzL73_Q.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=640x0",
+      "small": "https://sun9-81.userapi.com/s/v1/ig2/oid7x7dhBVILh7jHjwbhIUrd6qrPfVkRFc8uhKOC8BJ-bHdcw8wL0FN_fU-fymZcmYlx0gk41H5-CmuFiuGmlHHpzL73_Q.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4137"
+   },
    {
     "id": 4136,
     "date": "2026-12-19T05:58:12.000Z",
@@ -4433,7 +4446,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-20T02:30:05.852Z",
+  "at": "2026-12-20T07:40:04.005Z",
   "via": "widget"
  }
 };
