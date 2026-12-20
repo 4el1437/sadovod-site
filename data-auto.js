@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-20T14:53:07.088Z",
+ "updated": "2026-12-20T17:00:04.786Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T14:53:07.088Z"
+   "at": "2026-12-20T17:00:04.786Z"
   },
   "fbl": {
    "standings": [
@@ -1386,7 +1386,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T14:53:07.088Z"
+   "at": "2026-12-20T17:00:04.786Z"
   },
   "cup": {
    "standings": [],
@@ -1417,7 +1417,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T14:53:07.088Z"
+   "at": "2026-12-20T17:00:04.786Z"
   }
  },
  "telegram": {
@@ -3452,12 +3452,24 @@ const AUTO = {
      "photo": "https://cdn4.telesco.pe/file/P6ZbeN1q5kypHf0923cDythKRuYZfVbj2hZGva-qlPYryfr8bQZqyvKxaGd1recvUv-tcFsK8TdOtNK5IAGq-UuaF3xQyrTpFI5GPe7nrqNaB2RuPVvAx7HTkP0rNqSwEbdFfn7LeslAzn4jbGxALkjRPKps4CSQRv5xCnkq0LzMXDCAcMLR3zdvjwigJ5LFRP1xhxy37zjsQla_QiKSJyZVqn81DveQQ3in_CYh3EoCeVvxFCLu25o32RbxfmalUpj4fKg6rtwFo8RxWqMiVe4xR8twOKH7wiycDQP9BGXnwX-zu7k3qmk5-zWeGx63nHsD3Ol2GM43QE-4OwRsIg.jpg"
     },
     "endAt": "2026-12-20T13:33:47+00:00",
-    "finished": true
+    "finished": true,
+    "lineup": [
+     "Семён Проровский",
+     "Андрей Супрун",
+     "Евгений Новиков",
+     "Артём Лагерев",
+     "Никита Трифанов",
+     "Александр Андриевич",
+     "Артур Мустафин",
+     "Кирилл Герасимов",
+     "Андрей Пикалов",
+     "Даниил Кардашов"
+    ]
    }
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-20T14:53:07.088Z",
+  "at": "2026-12-20T17:00:04.786Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4533,7 +4545,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-20T14:53:07.088Z",
+  "at": "2026-12-20T17:00:04.786Z",
   "via": "widget"
  }
 };
