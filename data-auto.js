@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-20T11:40:04.390Z",
+ "updated": "2026-12-20T14:53:07.088Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T11:40:04.390Z"
+   "at": "2026-12-20T14:53:07.088Z"
   },
   "fbl": {
    "standings": [
@@ -1386,7 +1386,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T11:40:04.390Z"
+   "at": "2026-12-20T14:53:07.088Z"
   },
   "cup": {
    "standings": [],
@@ -1417,7 +1417,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T11:40:04.390Z"
+   "at": "2026-12-20T14:53:07.088Z"
   }
  },
  "telegram": {
@@ -3360,7 +3360,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2331,
-     "photo": "https://cdn4.telesco.pe/file/oS8lfbC7ppcqXeSTMyhH7Sn5zYGfjk0suGkaa8krE4tH0cbzZH6wp1pxpAyo5DnZn3TKOtFg1oVsOg4A2we--3E70MC4l29Bx_oHJ5zsKwB708DU9EkGz8vRXp7JPtmuXKv72Wccj8Mhfvg7TuVdMMCrSAn21HLBWEZ889SYrqSjbvKvWfTu-dQDtkNvPtfXfO43r52B6H07ZO97HXK1l-oOziJYnxhKdyJKzJiDWIeenaBrrjR4L_iRN2dnFrtpMEjRztPOWdcbIuGHv8IHI6x9s_z3FqhlIHkIxzisq2CiDDwoz4Mht6HtvGzntvyTiH3ny0mxjMqWZfz3FZmQqA.jpg"
+     "photo": "https://cdn4.telesco.pe/file/aoM-6FvMkng7hZ6wTUMVNTWhHvlHV2qlk2y67zUwHyiQlE12N_lKlW3X6P6hPvDAYH2MjlhlIbpPrIpdDf4SP90XD2kDhYSS63zIYnw0oVSzG4CerOYfMpUvvghcyMamEG2QQVAHVNFC0H43E2Yc8G6hGH6FShN4neCEOLge0IMBcYyHG_k7AlObrbcB0AQuRiei3EythixkPuSxv-IeJL8pdFmzBfC522o5J3c5fZKJMMdtxexe8vm0bFsMP3TRaOBm5hDFzzv1qRjW75Y6cY5IBUxoaNyGZohfSETo5HPYlfkzzdUR-eLwv2zsrCOcIQ2BM5Rx1xM91ZzOUVot3w.jpg"
     },
     "stream": "https://vk.ru/wall-218166313_2510",
     "endAt": "2026-12-16T14:19:47+00:00",
@@ -3384,19 +3384,80 @@ const AUTO = {
     "t": "fbl",
     "opponent": "КФСПбГУГА",
     "round": "9 тур",
-    "goals": [],
-    "score": null,
+    "goals": [
+     {
+      "score": "1:0",
+      "scorer": "Кирилл Герасимов",
+      "assist": "Артур Мустафин",
+      "post": 2355,
+      "at": "2026-12-20T12:44:41+00:00"
+     },
+     {
+      "score": "1:1",
+      "opp": true,
+      "post": 2356,
+      "at": "2026-12-20T12:46:29+00:00"
+     },
+     {
+      "score": "2:1",
+      "scorer": "Даниил Кардашов",
+      "assist": "Никита Трифанов",
+      "post": 2357,
+      "at": "2026-12-20T12:47:11+00:00"
+     },
+     {
+      "score": "2:2",
+      "opp": true,
+      "post": 2358,
+      "at": "2026-12-20T12:50:33+00:00"
+     },
+     {
+      "score": "2:3",
+      "opp": true,
+      "post": 2359,
+      "at": "2026-12-20T12:55:37+00:00"
+     },
+     {
+      "score": "3:3",
+      "scorer": "Автогол",
+      "assist": null,
+      "post": 2360,
+      "at": "2026-12-20T12:56:39+00:00"
+     },
+     {
+      "score": "3:4",
+      "opp": true,
+      "post": 2361,
+      "at": "2026-12-20T13:12:07+00:00"
+     },
+     {
+      "score": "4:6",
+      "scorer": "Даниил Кардашов",
+      "assist": "Андрей Супрун",
+      "post": 2362,
+      "at": "2026-12-20T13:33:45+00:00"
+     }
+    ],
+    "score": [
+     4,
+     6
+    ],
     "date": "2026-12-20",
     "time": "19:30",
     "venue": "МФК СФУ",
     "post": 2353,
     "announced": true,
-    "finished": false
+    "lineupPost": {
+     "id": 2354,
+     "photo": "https://cdn4.telesco.pe/file/P6ZbeN1q5kypHf0923cDythKRuYZfVbj2hZGva-qlPYryfr8bQZqyvKxaGd1recvUv-tcFsK8TdOtNK5IAGq-UuaF3xQyrTpFI5GPe7nrqNaB2RuPVvAx7HTkP0rNqSwEbdFfn7LeslAzn4jbGxALkjRPKps4CSQRv5xCnkq0LzMXDCAcMLR3zdvjwigJ5LFRP1xhxy37zjsQla_QiKSJyZVqn81DveQQ3in_CYh3EoCeVvxFCLu25o32RbxfmalUpj4fKg6rtwFo8RxWqMiVe4xR8twOKH7wiycDQP9BGXnwX-zu7k3qmk5-zWeGx63nHsD3Ol2GM43QE-4OwRsIg.jpg"
+    },
+    "endAt": "2026-12-20T13:33:47+00:00",
+    "finished": true
    }
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-20T11:40:04.390Z",
+  "at": "2026-12-20T14:53:07.088Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4472,7 +4533,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-20T11:40:04.390Z",
+  "at": "2026-12-20T14:53:07.088Z",
   "via": "widget"
  }
 };
