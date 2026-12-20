@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-20T07:40:04.005Z",
+ "updated": "2026-12-20T08:40:04.138Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T07:40:04.005Z"
+   "at": "2026-12-20T08:40:04.138Z"
   },
   "fbl": {
    "standings": [
@@ -1386,7 +1386,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T07:40:04.005Z"
+   "at": "2026-12-20T08:40:04.138Z"
   },
   "cup": {
    "standings": [],
@@ -1417,7 +1417,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-20T07:40:04.005Z"
+   "at": "2026-12-20T08:40:04.138Z"
   }
  },
  "telegram": {
@@ -3178,7 +3178,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2298,
-     "photo": "https://cdn4.telesco.pe/file/ot0g8ukk2ZmD2fL8h9HOFc-l6p4WC_k35CFcM_gBTX-9pZB-Crb_Ou9bh8yvS_bt0JUZG0Q5rPXPAzsGOZVYlHFOlWn3RvWQzfhzZP7Y9UkdGIbtdmZ3NUuzRhxKYHR_fFgp3AO9TMemRr1aeBUxPv2nMOeCOjp16NOo0YtDkenfJCiI3JuAAYOmvnGRHm_Mcu9XwWFbtYL4bZmPUXZdvagprj-BEKooRQu9d6l06snOvljUEPA6uera_LcVLE8TrHidutt5jkYqeBRdxjPVgRNIhdqhPThQvcCI7q5YIRpwoB0V2qGDHAJCI5KTc607EphyEIcRAezo4_TJViNRNw.jpg"
+     "photo": "https://cdn4.telesco.pe/file/vtnthzcAVPC_r07yleuYzk8ujz2fc3ZDBltwPy7kr0p0hv7uK2zz-D67gVeSovGdkuKVwZW3kHRU0hVqotoqLQ44o8E34mbXSscQCVd533QRV7rmqqqCTpZJIoS3sU5ckngy24vmQ2RH610gpgdz96MIW20xywu5yZ8sO3LVfJjPD2kVkm3jqi9UZzibANT5mZq4AnaIMHqqSzL04Gap__WPlkqhs1Pkn0BbP82cnqcqiJfLbO9H_K6EJ6tgm2pUNL-UrtTZeh0QQHnURVQI5bnFfDrGvrYNPSEWTXZagESDpquEGMBkGxuv_TOCQN67nQw0tWLtgGYjOozVKD_KiQ.jpg"
     },
     "endAt": "2026-12-12T13:55:45+00:00",
     "finished": true,
@@ -3360,7 +3360,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2331,
-     "photo": "https://cdn4.telesco.pe/file/EUdf6RtgLKVOACyv10AqEzdJ-nlhbcMNi12SfUyv6h20MYTrhYuLC2ZG8Q0pshhj629tpGTALQ5OroMuUVnA0yIx89J_Tbl-ZmmSXXpMlPMIrkxl9vOPv0IKTENaimDCjWqPqpWOMYFjahlyvsePh1ytHR5rSy7HdT1XgBhMSrrP8RpfU76_yXTjJYlAsHo8sZOj4Z2WjJwXPhplNz___7kKWrSqanDwCI3nitjFeA4-7aAvG6PfbAyQSs6LWSGHc7CA5Be8Vqnq1DHeU_yMI_ZvSVTFPJkA2IRuym1hljkpaIVjT1kTzXHqtnYytUEr6GXp04RNbhD5jyl14-pTkg.jpg"
+     "photo": "https://cdn4.telesco.pe/file/oS8lfbC7ppcqXeSTMyhH7Sn5zYGfjk0suGkaa8krE4tH0cbzZH6wp1pxpAyo5DnZn3TKOtFg1oVsOg4A2we--3E70MC4l29Bx_oHJ5zsKwB708DU9EkGz8vRXp7JPtmuXKv72Wccj8Mhfvg7TuVdMMCrSAn21HLBWEZ889SYrqSjbvKvWfTu-dQDtkNvPtfXfO43r52B6H07ZO97HXK1l-oOziJYnxhKdyJKzJiDWIeenaBrrjR4L_iRN2dnFrtpMEjRztPOWdcbIuGHv8IHI6x9s_z3FqhlIHkIxzisq2CiDDwoz4Mht6HtvGzntvyTiH3ny0mxjMqWZfz3FZmQqA.jpg"
     },
     "stream": "https://vk.ru/wall-218166313_2510",
     "endAt": "2026-12-16T14:19:47+00:00",
@@ -3379,11 +3379,24 @@ const AUTO = {
      "Андрей Суздаль",
      "Александр Шурыгин"
     ]
+   },
+   {
+    "t": "fbl",
+    "opponent": "КФСПбГУГА",
+    "round": "9 тур",
+    "goals": [],
+    "score": null,
+    "date": "2026-12-20",
+    "time": "19:30",
+    "venue": "МФК СФУ",
+    "post": 2353,
+    "announced": true,
+    "finished": false
    }
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-20T07:40:04.005Z",
+  "at": "2026-12-20T08:40:04.138Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4446,7 +4459,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-20T07:40:04.005Z",
+  "at": "2026-12-20T08:40:04.138Z",
   "via": "widget"
  }
 };
