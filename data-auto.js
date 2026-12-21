@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-21T12:30:05.048Z",
+ "updated": "2026-12-21T14:00:05.332Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-21T12:30:05.048Z"
+   "at": "2026-12-21T14:00:05.332Z"
   },
   "fbl": {
    "standings": [
@@ -1383,10 +1383,21 @@ const AUTO = {
      "venue": "Спорткомплекс СФУ",
      "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
      "round": ""
+    },
+    {
+     "id": "vs-2027-01-06-ОРИОН-МОТОРС (ВГ)",
+     "date": "2027-01-06",
+     "time": "20:15",
+     "home": "ОРИОН-МОТОРС (ВГ)",
+     "away": "СФУ",
+     "score": null,
+     "venue": "Красноярский автотранспортный техникум",
+     "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
+     "round": ""
     }
    ],
    "ok": true,
-   "at": "2026-12-21T12:30:05.048Z"
+   "at": "2026-12-21T14:00:05.332Z"
   },
   "cup": {
    "standings": [],
@@ -1417,7 +1428,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-21T12:30:05.048Z"
+   "at": "2026-12-21T14:00:05.332Z"
   }
  },
  "telegram": {
@@ -3469,7 +3480,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-21T12:30:05.048Z",
+  "at": "2026-12-21T14:00:05.332Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4545,7 +4556,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-21T12:30:05.048Z",
+  "at": "2026-12-21T14:00:05.332Z",
   "via": "widget"
  }
 };
