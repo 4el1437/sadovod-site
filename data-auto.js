@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-21T01:30:04.466Z",
+ "updated": "2026-12-21T05:50:04.402Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-21T01:30:04.466Z"
+   "at": "2026-12-21T05:50:04.402Z"
   },
   "fbl": {
    "standings": [
@@ -1386,7 +1386,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-21T01:30:04.466Z"
+   "at": "2026-12-21T05:50:04.402Z"
   },
   "cup": {
    "standings": [],
@@ -1405,19 +1405,19 @@ const AUTO = {
      "link": "https://www.goalstream.org/match/106434151/2dadb76e"
     },
     {
-     "id": "kf-2027-01-17-Тотем-Садовод",
-     "date": "2027-01-17",
-     "time": "",
+     "id": "kf-2027-01-13-Тотем-Садовод",
+     "date": "2027-01-13",
+     "time": "20:20",
      "home": "Тотем",
      "away": "Садовод",
      "score": null,
-     "venue": "",
+     "venue": "СК Тотем",
      "link": "https://www.goalstream.org/season/1100650#/schedule",
      "round": "1/8 финала"
     }
    ],
    "ok": true,
-   "at": "2026-12-21T01:30:04.466Z"
+   "at": "2026-12-21T05:50:04.402Z"
   }
  },
  "telegram": {
@@ -3469,7 +3469,8 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-21T01:30:04.466Z"
+  "at": "2026-12-21T05:50:04.402Z",
+  "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
@@ -4544,7 +4545,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-21T01:30:04.466Z",
+  "at": "2026-12-21T05:50:04.402Z",
   "via": "widget"
  }
 };
