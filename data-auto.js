@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-24T05:00:04.651Z",
+ "updated": "2026-12-24T05:10:04.071Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-24T05:00:04.651Z"
+   "at": "2026-12-24T05:10:04.071Z"
   },
   "fbl": {
    "standings": [
@@ -1397,7 +1397,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-24T05:00:04.651Z"
+   "at": "2026-12-24T05:10:04.071Z"
   },
   "cup": {
    "standings": [],
@@ -1428,7 +1428,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-24T05:00:04.651Z"
+   "at": "2026-12-24T05:10:04.071Z"
   }
  },
  "telegram": {
@@ -3371,7 +3371,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2331,
-     "photo": "https://cdn4.telesco.pe/file/a6U_3tkK9GJ7XY6u6J8y94Ey65e23FUY-aoHXnqEv0eiSnXLK6Lz5TfBCHFQ_bhZ0O0osTb9_1BY9CcHWbg7Z_eWTe1j-PVCiFGk4hRUmchmK6GpQy7yzzVx1qPX_rgMiy_AxCoxRefcWzK4o0gJzeCiIdwLuI02sS0a-Wuuc0A6RlZPGNpXr7BGs0mZnCEQ5xsIJXEL4y6gSuY4iPps02wlBR9FfTn5oHN8DZlVOgrNCHxcI46TMD0GbwejUpT60_9fLugfnv5qDYiVEGD87UfvDbYZg8b3VaBsn-PjwYLOh-PpzSeEdaio3lDKf7_HNtuqlhh26O01NTRY8G6bQg.jpg"
+     "photo": "https://cdn4.telesco.pe/file/ulHlcpgwftOuSyashDSk4jZPNf61_0ROTpkjPwZ1pmT2vOKrOT91M-4szVF7RIal4xoVgEpt5TBvaQDDPUtli7o5bMG6rXKGXAeMhy63IcuWl_AihgpwKLxjFwZthpfhPHOCT-jhI7mbBQI21zgm0DFkEc2XYilr2QSz-XyUVA7hrdJ69JJMGpPfoTMdp0eYzXvZ2b9MxLu-sm_epgCIGRZVR3hN6gKwuA8kasnZ1Atmu3totwz-hgoQI1KeRtQLQJSaiZZBDMIvyTIPJWAqhYsIBMZoh19mBw0N6CNIU-nyhplGaCY7_mMXmq8D-KcEvSln0uG2uSuDGTlbdUz03w.jpg"
     },
     "stream": "https://vk.ru/wall-218166313_2510",
     "endAt": "2026-12-16T14:19:47+00:00",
@@ -3479,8 +3479,9 @@ const AUTO = {
    }
   ],
   "ok": true,
-  "via": "telegram",
-  "at": "2026-12-24T05:00:04.651Z"
+  "via": "github",
+  "at": "2026-12-24T05:10:04.071Z",
+  "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
@@ -4555,7 +4556,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-24T05:00:04.651Z",
+  "at": "2026-12-24T05:10:04.071Z",
   "via": "widget"
  }
 };
