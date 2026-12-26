@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-26T15:10:04.378Z",
+ "updated": "2026-12-26T19:10:05.986Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-26T15:10:04.378Z"
+   "at": "2026-12-26T19:10:05.986Z"
   },
   "fbl": {
    "standings": [
@@ -1304,7 +1304,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-26T15:10:04.378Z"
+   "at": "2026-12-26T19:10:05.986Z"
   },
   "cup": {
    "standings": [],
@@ -1335,7 +1335,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-26T15:10:04.378Z"
+   "at": "2026-12-26T19:10:05.986Z"
   }
  },
  "telegram": {
@@ -3387,11 +3387,24 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-26T15:10:04.378Z",
+  "at": "2026-12-26T19:10:05.986Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4142,
+    "date": "2026-12-26T19:09:09.000Z",
+    "text": "❗ДЕНЬ МАТЧА❗\n\n💥ФК Садовод - Killprice💥\n\n📆 27 декабря \n⏰ 18:00\n🏟 МСК Сопка \n\nСмотри трансляцию, читай новости здесь или приходи поддержать нас лично!",
+    "photos": [
+     {
+      "big": "https://sun9-52.userapi.com/s/v1/ig2/1uyoYuqqE_pHGqhWKeMUFPIJeHqa5unFdf3ol_LMCV8CW-hjzgy7dMU57Fy_ekAjAjEB9CTqzi09nw9oeC6n15vJeSJQng.jpg?quality=95&crop=0,0,1121,1401&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1121x1401&from=bu&cs=640x0",
+      "small": "https://sun9-52.userapi.com/s/v1/ig2/1uyoYuqqE_pHGqhWKeMUFPIJeHqa5unFdf3ol_LMCV8CW-hjzgy7dMU57Fy_ekAjAjEB9CTqzi09nw9oeC6n15vJeSJQng.jpg?quality=95&crop=0,0,1121,1401&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1121x1401&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4142"
+   },
    {
     "id": 4138,
     "date": "2026-12-20T11:33:05.000Z",
@@ -4463,7 +4476,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-26T15:10:04.378Z",
+  "at": "2026-12-26T19:10:05.986Z",
   "via": "widget"
  }
 };
