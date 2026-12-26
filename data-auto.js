@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-26T19:10:05.986Z",
+ "updated": "2026-12-26T19:30:05.325Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -330,7 +330,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-26T19:10:05.986Z"
+   "at": "2026-12-26T19:30:05.325Z"
   },
   "fbl": {
    "standings": [
@@ -1304,7 +1304,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-26T19:10:05.986Z"
+   "at": "2026-12-26T19:30:05.325Z"
   },
   "cup": {
    "standings": [],
@@ -1335,7 +1335,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-26T19:10:05.986Z"
+   "at": "2026-12-26T19:30:05.325Z"
   }
  },
  "telegram": {
@@ -3278,7 +3278,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2331,
-     "photo": "https://cdn4.telesco.pe/file/re7exVa28kBdBcP4mZqI0pWUbLiyd6Ho0ku23EtD_2KThOL-1u_tJx4F2yipcqBs_wAz9q-ZhGdKtkytOCZQpwkLIWb3AwekPdRcsx_BHLt8VWjOFX_WRfpV5XL4fY7Cn9KYVRdsasYb-wXARD0z_j206jbH5z3KOjZGhx76eR8XckacZHuGiaoailOG34KpVcNYdoXa9uJcpZS7xTSZxokaCmSnKNqgWo1U_nXTh2Sw1cJMM7HSYx83oGwZOcZIw4z8p_B6tIgCs1XofYfxkcCR5Ul7x78lL3hiDmGOkVPskAGyaoojdB3R3tj7nCtd0oVjxmTCIeP5iLP8crHSSA.jpg"
+     "photo": "https://cdn4.telesco.pe/file/fw4kxvUUZrRMZi2eNCfSGpiX-05htMR2x_Nt1p4t-MGOGxyd184Y4vh_FmFL-4rXqzjkGnLc5fLzjy5I_VqlQOaS_Zf_v0oTqAWLcDPfEOP0c4RLL_2Oak19oKaFIKaAm1novIWstpvSVDmcGAzisC8fj_6JbrIoW3iGgFepZYwhdCgZw_3M-OJsYYZBDleyZ_W7eutcbrVREUnq7J3NQESXDYjg9Co8QpPyztnCTupJiBR4XwW32r1OMwxZqMDjU2c6LtNI_fG65fnmK8_SSeOihmTBDObb2h46JtQIqPPlxroR6eq2XWCiQcXsIFUPGXCykBA2wSccfGn5jC8J5A.jpg"
     },
     "stream": "https://vk.ru/wall-218166313_2510",
     "endAt": "2026-12-16T14:19:47+00:00",
@@ -3367,7 +3367,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2354,
-     "photo": "https://cdn4.telesco.pe/file/TD9nc8po5jZ3exyKrWljo_g_ZGSBhyKyZRSA7dbhuCiKHWjzhDAt9otzSN3WcLjC_k94f01CTBPp9EnBcJFQ56gSwNuWSdzjyJyTLaYj9Wxu5pfrCAN76g7XmSzLREkM2vtGTe9eCewJiSgrfjnkL1IlsJp45q074nh6RcBCKaXUp-n3MjsReIAi3_eDL1zwMfcIMvHZHFyJQOa1C0BkPInjUlpnbZsfk-vGRXlk0L49KbfUjC5iZESHOjMcX77UVHMJXvDz5tAjqAVMjtodLNo4usidgUffIoXOOkYoH9rhKgZNgaUDixA61-gug_PnajfAw6cRLthZcHSooLmHYA.jpg"
+     "photo": "https://cdn4.telesco.pe/file/v78yvmHMOqqdBr0A81zocJVZPdwHJhWg0gcovyfYQOjPmeDDLXN-tQe2jM1EuwGtYa7_Cu3rO0VFUELof1nZC_zzp2s8-d8z_z7cd4GIvcsTtbFZXBRrxEWEgubMH_2MFj0B4yoDB54UtnBhuyRMz3wF8uzr2NunU1RJfHNl8zftDanm2zeg0hXCsxdVZvNASTfCrgkRO291-YQR7JTxkeI4C0FfEq2BwANTN9p75VHiC8SNawN5Z1wGT0xMZc0wqkXw3ob_Y1hesk_6ieQF_G9K0dc47q3xXwnuAgl1lKVyhg41KGcfDb-PJxEqk3OUt6TVztx1Hq-vHC4vKTPpNA.jpg"
     },
     "endAt": "2026-12-20T13:33:47+00:00",
     "finished": true,
@@ -3383,12 +3383,24 @@ const AUTO = {
      "Андрей Пикалов",
      "Даниил Кардашов"
     ]
+   },
+   {
+    "t": "city",
+    "opponent": "Killprice",
+    "round": "",
+    "goals": [],
+    "score": null,
+    "date": "2026-12-27",
+    "time": "18:00",
+    "venue": "МСК Сопка",
+    "post": 2366,
+    "announced": true,
+    "finished": false
    }
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-26T19:10:05.986Z",
-  "error": "телеграм недоступен (повтор через 5 минут)"
+  "at": "2026-12-26T19:30:05.325Z"
  },
  "vk": {
   "posts": [
@@ -4476,7 +4488,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-26T19:10:05.986Z",
+  "at": "2026-12-26T19:30:05.325Z",
   "via": "widget"
  }
 };
