@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-27T14:00:05.591Z",
+ "updated": "2026-12-27T16:30:04.513Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -333,7 +333,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-27T14:00:05.591Z"
+   "at": "2026-12-27T16:30:04.513Z"
   },
   "fbl": {
    "standings": [
@@ -1307,7 +1307,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-27T14:00:05.591Z"
+   "at": "2026-12-27T16:30:04.513Z"
   },
   "cup": {
    "standings": [],
@@ -1338,7 +1338,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-27T14:00:05.591Z"
+   "at": "2026-12-27T16:30:04.513Z"
   }
  },
  "telegram": {
@@ -3281,7 +3281,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2331,
-     "photo": "https://cdn4.telesco.pe/file/GESZEOqCO_IgTUFroOV33AalnZHBfjEYacNwIfUTrhhImwjRgZzZugtYxvPyhAim9ctouzHaaHYIujDC_KOT5LXtDuU5S7dRkxcvOZCigb1_TkXfyfKg3lTa1WhgihF1R-P_OHc2WTJ-UKJNjeGOhruwCLozdnweouVYCSrwrbRpx6OWQ3e7rYJawxiMu7lYkZKhpQutsyfDFVCyXkgnjOpAkKq_ky2A1eT7sMhX9pLbBayQ95ybywnj9pR-5-aED_tjcOII0mXR-0EKa3Q-aGHpNAYzh2KjbwGQNTZRT0gZWOFPigAfpHZC7-MsuZQxo3mzXXSFZx551Qmfxkm77Q.jpg"
+     "photo": "https://cdn4.telesco.pe/file/KBmoCMprQ8RWBD90WA58LfAqfSU9JW2RecP0wU_2whkYjY-atZEo46CdbLAfKwNScUWTXb3p-MmQhwXQC8W_sfX5QVisHVOOvBpcThlhvIYlj64ZQHGmeZT4kRsdtM5JGMqUDLR9A0UvZaW3bSCJvOGZxfiZIuMmkPcLNsPYg_j2Nu93ZqDQugYHNXNb92VnRVoLjlbMKHJzsSoCe2Acx7zJ6j6WEwPTtEH_jUCULA6i5_w4j2_dpQ7DPwgIsGhBMbR-iN1SIfY7o6FhKgpegKHgGgRl9wjDYt-IH6EAEWFUx8ZtV3XYeKRAhWWD31mPC0xkQurkwy5tD-bPcHVz-A.jpg"
     },
     "stream": "https://vk.ru/wall-218166313_2510",
     "endAt": "2026-12-16T14:19:47+00:00",
@@ -3370,7 +3370,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2354,
-     "photo": "https://cdn4.telesco.pe/file/Vj_sUTJK-BVniXBZ2w7ttUd8cEig0rW9O0GUeYzJ_eZylkb86gw2SDIawSqFBZ2juUxp92cI38PWz9WClyL1r_-lHbrhAO0TNmasMXLPoHjKAxYgizzDhlCWw93sr8nk54kZ7C0ZGQ8aTWTTnOd3s3I8Tg9EkSyGqOkdy00ODvFW7wHFpOO3ceSiqW56oAXnVIGlByFveIWayEEOezH1365kbkbkLPNsWhB1wSP6MwwqbO8BnLSvDNKkQ7n1QDtdIb-QsRoXT4DpWayh0PNtNu-7g7WkmX0ve9DNR8hahRMcomFuLQ-t-CWSxKBVpXhTQvg949zuXILW0o-Bl9YXuw.jpg"
+     "photo": "https://cdn4.telesco.pe/file/qaRrlJ2h7CkP4AL43xXCrmRTzGX0fHDfHW2WRB7IjFwkK2UBSAkqv1SLF7GS3h1CSA7paIN1E4Xe_K7PkzjqhHB4XREITxa5QNow2gWRSI7cycMlrAwX_4L6jp7loMPYcJUNNazZUz93tD0mLG7k8G9BzszXUPC1lgh3BOMCvGA6_q0bvn4Vug-R3uvnxrL1xz3TS8MZ4aRlgHd0jzgntJuGeW_jG_-ZSA3_qkyg2Z3tnOunyfZGVckC2bKXpQpyyY9yOKXQzgRz7SlOE6aMF1CaH8S9AJoRdzAuQZg46yTI_4tADnnsimekyRlZMz4ssHoKXfVsN8YWfP4LKNSC2g.jpg"
     },
     "endAt": "2026-12-20T13:33:47+00:00",
     "finished": true,
@@ -3391,20 +3391,56 @@ const AUTO = {
     "t": "city",
     "opponent": "Killprice",
     "round": "",
-    "goals": [],
-    "score": null,
+    "goals": [
+     {
+      "score": "0:1",
+      "opp": true,
+      "post": 2367,
+      "at": "2026-12-27T11:14:02+00:00"
+     },
+     {
+      "score": "0:2",
+      "opp": true,
+      "post": 2368,
+      "at": "2026-12-27T11:22:21+00:00"
+     },
+     {
+      "score": "0:3",
+      "opp": true,
+      "post": 2369,
+      "at": "2026-12-27T11:26:23+00:00"
+     },
+     {
+      "score": "1:3",
+      "scorer": "Александр Андриевич",
+      "assist": null,
+      "post": 2370,
+      "at": "2026-12-27T11:36:58+00:00"
+     },
+     {
+      "score": "2:3",
+      "scorer": null,
+      "assist": null,
+      "post": 2371,
+      "at": "2026-12-27T12:02:47+00:00"
+     }
+    ],
+    "score": [
+     2,
+     3
+    ],
     "date": "2026-12-27",
     "time": "18:00",
     "venue": "МСК Сопка",
     "post": 2366,
     "announced": true,
-    "finished": false
+    "endAt": "2026-12-27T12:03:00+00:00",
+    "finished": true
    }
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-27T14:00:05.591Z",
-  "error": "телеграм недоступен (повтор через 5 минут)"
+  "at": "2026-12-27T16:30:04.513Z"
  },
  "vk": {
   "posts": [
@@ -4492,7 +4528,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-27T14:00:05.591Z",
+  "at": "2026-12-27T16:30:04.513Z",
   "via": "widget"
  }
 };
