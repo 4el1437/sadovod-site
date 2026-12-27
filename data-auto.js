@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-27T16:30:04.513Z",
+ "updated": "2026-12-27T21:00:05.571Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -333,7 +333,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-27T16:30:04.513Z"
+   "at": "2026-12-27T21:00:05.571Z"
   },
   "fbl": {
    "standings": [
@@ -1307,7 +1307,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-27T16:30:04.513Z"
+   "at": "2026-12-27T21:00:05.571Z"
   },
   "cup": {
    "standings": [],
@@ -1338,7 +1338,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-27T16:30:04.513Z"
+   "at": "2026-12-27T21:00:05.571Z"
   }
  },
  "telegram": {
@@ -3370,7 +3370,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2354,
-     "photo": "https://cdn4.telesco.pe/file/qaRrlJ2h7CkP4AL43xXCrmRTzGX0fHDfHW2WRB7IjFwkK2UBSAkqv1SLF7GS3h1CSA7paIN1E4Xe_K7PkzjqhHB4XREITxa5QNow2gWRSI7cycMlrAwX_4L6jp7loMPYcJUNNazZUz93tD0mLG7k8G9BzszXUPC1lgh3BOMCvGA6_q0bvn4Vug-R3uvnxrL1xz3TS8MZ4aRlgHd0jzgntJuGeW_jG_-ZSA3_qkyg2Z3tnOunyfZGVckC2bKXpQpyyY9yOKXQzgRz7SlOE6aMF1CaH8S9AJoRdzAuQZg46yTI_4tADnnsimekyRlZMz4ssHoKXfVsN8YWfP4LKNSC2g.jpg"
+     "photo": "https://cdn4.telesco.pe/file/g5A5q5Iq1k_bwfBqGLbBj7iBCsF7jk3HWcCcbrnNu9psUbfoNcFRxXBsN6COIQGcSZaBSa0NoH_BKpXpTHC2lHCSBMSaN-T_GsWthHlJ1uOHwz2U6lT37Lqo6G6nj7CdJk1-78_acEWlI01sj4u0EyIcUhELW2xdSTo9haFccaDhTn-jAwfJDclrqJCJ_-wr3Nj4m0f2uy3x_qbvk1KbL01sMSYymU9JVxqUnu9bOhv1ZflNIbBTxkdscgJWm9F8QO7GHiq5p2ZUT6sf3qUp-BdkHpX0-bUcq6NNeY4ZLG6RClpZ1JGXjcN3TA99j9YT-m5T_4p2Op-oO0diFjE5BA.jpg"
     },
     "endAt": "2026-12-20T13:33:47+00:00",
     "finished": true,
@@ -3440,7 +3440,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-27T16:30:04.513Z"
+  "at": "2026-12-27T21:00:05.571Z"
  },
  "vk": {
   "posts": [
@@ -4528,7 +4528,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-27T16:30:04.513Z",
+  "at": "2026-12-27T21:00:05.571Z",
   "via": "widget"
  }
 };
