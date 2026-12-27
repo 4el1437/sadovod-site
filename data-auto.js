@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-27T13:50:05.948Z",
+ "updated": "2026-12-27T14:00:05.591Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -31,14 +31,14 @@ const AUTO = {
     },
     {
      "team": "Садовод",
-     "p": 7,
+     "p": 8,
      "w": 5,
      "d": 0,
-     "l": 1,
+     "l": 2,
      "wp": 0,
      "lp": 1,
-     "gf": 33,
-     "ga": 22,
+     "gf": 35,
+     "ga": 25,
      "pts": 16
     },
     {
@@ -90,6 +90,18 @@ const AUTO = {
      "pts": 7
     },
     {
+     "team": "Killprice",
+     "p": 8,
+     "w": 2,
+     "d": 0,
+     "l": 5,
+     "wp": 0,
+     "lp": 1,
+     "gf": 31,
+     "ga": 41,
+     "pts": 7
+    },
+    {
      "team": "Спартак",
      "p": 8,
      "w": 0,
@@ -100,18 +112,6 @@ const AUTO = {
      "gf": 28,
      "ga": 46,
      "pts": 5
-    },
-    {
-     "team": "Killprice",
-     "p": 7,
-     "w": 1,
-     "d": 0,
-     "l": 5,
-     "wp": 0,
-     "lp": 1,
-     "gf": 28,
-     "ga": 39,
-     "pts": 4
     },
     {
      "team": "Легенда",
@@ -232,10 +232,13 @@ const AUTO = {
     {
      "id": "kf-2026-12-27-Садовод-Killprice",
      "date": "2026-12-27",
-     "time": "18:00",
+     "time": "",
      "home": "Садовод",
      "away": "Killprice",
-     "score": null,
+     "score": [
+      2,
+      3
+     ],
      "venue": "МСК Сопка",
      "link": "https://www.goalstream.org/season/1097848#/schedule",
      "round": "8 тур"
@@ -330,7 +333,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-27T13:50:05.948Z"
+   "at": "2026-12-27T14:00:05.591Z"
   },
   "fbl": {
    "standings": [
@@ -1304,7 +1307,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-27T13:50:05.948Z"
+   "at": "2026-12-27T14:00:05.591Z"
   },
   "cup": {
    "standings": [],
@@ -1335,7 +1338,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-27T13:50:05.948Z"
+   "at": "2026-12-27T14:00:05.591Z"
   }
  },
  "telegram": {
@@ -3400,7 +3403,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-27T13:50:05.948Z",
+  "at": "2026-12-27T14:00:05.591Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4489,7 +4492,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-27T13:50:05.948Z",
+  "at": "2026-12-27T14:00:05.591Z",
   "via": "widget"
  }
 };
