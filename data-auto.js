@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-28T15:20:05.494Z",
+ "updated": "2026-12-28T17:20:04.651Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -333,7 +333,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-28T15:20:05.494Z"
+   "at": "2026-12-28T17:20:04.651Z"
   },
   "fbl": {
    "standings": [
@@ -1307,7 +1307,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-28T15:20:05.494Z"
+   "at": "2026-12-28T17:20:04.651Z"
   },
   "cup": {
    "standings": [],
@@ -1338,7 +1338,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-28T15:20:05.494Z"
+   "at": "2026-12-28T17:20:04.651Z"
   }
  },
  "telegram": {
@@ -3440,11 +3440,24 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-28T15:20:05.494Z",
+  "at": "2026-12-28T17:20:04.651Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4143,
+    "date": "2026-12-28T17:15:32.000Z",
+    "text": "❗ИТОГ МАТЧА❗\n\nУступаем в последнем матче в 2026 году. Нужна новогодняя перезагрузка и новые силы!\n\nДальше больше!🌟",
+    "photos": [
+     {
+      "big": "https://sun9-2.userapi.com/s/v1/ig2/quI8q5Eqp5Sv_Z7VPMraCEnPrkHWi6WdIBNZhI0jtBjRQ7ZxYCOhATu4ThazTI0Vx6cVbm9mMhDA_gsdP354g7BGZWhjsw.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0",
+      "small": "https://sun9-2.userapi.com/s/v1/ig2/quI8q5Eqp5Sv_Z7VPMraCEnPrkHWi6WdIBNZhI0jtBjRQ7ZxYCOhATu4ThazTI0Vx6cVbm9mMhDA_gsdP354g7BGZWhjsw.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4143"
+   },
    {
     "id": 4142,
     "date": "2026-12-26T19:09:09.000Z",
@@ -4529,7 +4542,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-28T15:20:05.494Z",
+  "at": "2026-12-28T17:20:04.651Z",
   "via": "widget"
  }
 };
