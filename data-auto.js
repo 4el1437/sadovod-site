@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-28T00:50:06.227Z",
+ "updated": "2026-12-28T07:40:04.620Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -333,7 +333,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-28T00:50:06.227Z"
+   "at": "2026-12-28T07:40:04.620Z"
   },
   "fbl": {
    "standings": [
@@ -1307,7 +1307,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-28T00:50:06.227Z"
+   "at": "2026-12-28T07:40:04.620Z"
   },
   "cup": {
    "standings": [],
@@ -1338,7 +1338,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-28T00:50:06.227Z"
+   "at": "2026-12-28T07:40:04.620Z"
   }
  },
  "telegram": {
@@ -3281,7 +3281,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2331,
-     "photo": "https://cdn4.telesco.pe/file/KBmoCMprQ8RWBD90WA58LfAqfSU9JW2RecP0wU_2whkYjY-atZEo46CdbLAfKwNScUWTXb3p-MmQhwXQC8W_sfX5QVisHVOOvBpcThlhvIYlj64ZQHGmeZT4kRsdtM5JGMqUDLR9A0UvZaW3bSCJvOGZxfiZIuMmkPcLNsPYg_j2Nu93ZqDQugYHNXNb92VnRVoLjlbMKHJzsSoCe2Acx7zJ6j6WEwPTtEH_jUCULA6i5_w4j2_dpQ7DPwgIsGhBMbR-iN1SIfY7o6FhKgpegKHgGgRl9wjDYt-IH6EAEWFUx8ZtV3XYeKRAhWWD31mPC0xkQurkwy5tD-bPcHVz-A.jpg"
+     "photo": "https://cdn4.telesco.pe/file/HSS7NOMi4kuZLY6DOiQvOo8tz55oWb_E12T1ftBXMeYvQxunZDaiH_Fo-VbeuZr1ZfgeNSQFI-RdJOpA0ts8WTOAQ8ahBAUMp3_mPhi_jZyp6pECFd96mQKY1MBugJKtvqZvM9ejQcGpKezB95sjcxvHGXAPAHMk-U9cZfijzEFJ-Uv3yp1sL9c-_GDnvqJzBQl0srzW2PcpnaHex9gVTEj-BRWu1mP6r9ahcbz5SwDlit3-7Ymys5Ua9OO1fsltsHkYeteIBmuPpO4GqbGZKkDKWLM_WLiivzRg_HHvGV4i-QIRtshrrVRXb034i610ylffx9jywsW2BCELvIBgGA.jpg"
     },
     "stream": "https://vk.ru/wall-218166313_2510",
     "endAt": "2026-12-16T14:19:47+00:00",
@@ -3419,7 +3419,7 @@ const AUTO = {
      },
      {
       "score": "2:3",
-      "scorer": null,
+      "scorer": "Андрей Суздаль",
       "assist": null,
       "post": 2371,
       "at": "2026-12-27T12:02:47+00:00"
@@ -3440,7 +3440,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-28T00:50:06.227Z",
+  "at": "2026-12-28T07:40:04.620Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4529,7 +4529,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-28T00:50:06.227Z",
+  "at": "2026-12-28T07:40:04.620Z",
   "via": "widget"
  }
 };
