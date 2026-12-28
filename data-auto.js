@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-28T07:40:04.620Z",
+ "updated": "2026-12-28T12:50:04.865Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -333,7 +333,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-28T07:40:04.620Z"
+   "at": "2026-12-28T12:50:04.865Z"
   },
   "fbl": {
    "standings": [
@@ -1307,7 +1307,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-28T07:40:04.620Z"
+   "at": "2026-12-28T12:50:04.865Z"
   },
   "cup": {
    "standings": [],
@@ -1338,7 +1338,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-28T07:40:04.620Z"
+   "at": "2026-12-28T12:50:04.865Z"
   }
  },
  "telegram": {
@@ -3440,7 +3440,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-28T07:40:04.620Z",
+  "at": "2026-12-28T12:50:04.865Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -3516,8 +3516,8 @@ const AUTO = {
     "text": "Поздравляем капитана ФК «Садовод» Александра Андриевича с 300-м голом за клуб!⚽️\n\nРубеж в 300 забитых мячей — это показатель настоящего мастерства и верности команде!😍\nЗа плечами Александра — не просто цифры, а годы упорного труда, лидерство, характер и преданность клубу. Под номером 17 на поле выходит настоящий капитан, который ведет команду за собой и вдохновляет на победы!💪\n\nМы гордимся тем, что такой футболист защищает цвета «Садовода» с 2018 года. Желаем крепкого здоровья, не останавливаться на достигнутом и вести команду к новым вершинам!🌟\n\nОт имени всей команды, тренерского штаба и болельщиков благодарим за яркую игру и желаем новых побед и голов в красной форме!\n\nГордимся! 💪🔴",
     "photos": [
      {
-      "big": "https://sun9-84.userapi.com/s/v1/ig2/xwec8AaVLUZHH0I3u3ajQBv3AHApzAKGbCV37OVgA0fcXwQalohCW4jGYzBpnx6qIY-cus77kTe-8H-cdVagD6iV.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0",
-      "small": "https://sun9-84.userapi.com/s/v1/ig2/xwec8AaVLUZHH0I3u3ajQBv3AHApzAKGbCV37OVgA0fcXwQalohCW4jGYzBpnx6qIY-cus77kTe-8H-cdVagD6iV.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0"
+      "big": "https://sun9-40.userapi.com/s/v1/ig2/xwec8AaVLUZHH0I3u3ajQBv3AHApzAKGbCV37OVgA0fcXwQalohCW4jGYzBpnx6qIY-cus77kTe-8H-cdVagD6iV.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0",
+      "small": "https://sun9-40.userapi.com/s/v1/ig2/xwec8AaVLUZHH0I3u3ajQBv3AHApzAKGbCV37OVgA0fcXwQalohCW4jGYzBpnx6qIY-cus77kTe-8H-cdVagD6iV.jpg?quality=95&crop=0,0,1122,1402&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,1080x1350,1122x1402&from=bu&cs=640x0"
      }
     ],
     "video": null,
@@ -4529,7 +4529,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-28T07:40:04.620Z",
+  "at": "2026-12-28T12:50:04.865Z",
   "via": "widget"
  }
 };
