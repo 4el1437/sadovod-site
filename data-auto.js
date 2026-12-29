@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-29T16:50:04.107Z",
+ "updated": "2026-12-29T17:30:04.818Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -333,7 +333,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-29T16:50:04.107Z"
+   "at": "2026-12-29T17:30:04.818Z"
   },
   "fbl": {
    "standings": [
@@ -1307,7 +1307,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-29T16:50:04.107Z"
+   "at": "2026-12-29T17:30:04.818Z"
   },
   "cup": {
    "standings": [],
@@ -1338,7 +1338,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-29T16:50:04.107Z"
+   "at": "2026-12-29T17:30:04.818Z"
   }
  },
  "telegram": {
@@ -3370,7 +3370,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2354,
-     "photo": "https://cdn4.telesco.pe/file/TRz3JvNCcz9tjIi8rGQREK2LgKUr3kygsbJzKDlopQ684RPaZD4KhOSahQGnnEfKEpdn3mwMY85A5y51M3t-F2iInw2Py0CakEmwa6JOtJa7tRDG95ylkk7KEZHOGKueigphGAdWeOpuu0i6spCNIsNKv_W5wMjJK44MQ9YzEQcTEvDVUncgQeUy7dJm-1M9maiX6ozUz0TxdvyO3eHaoVQnXSllSfseeSDJMUhKy4rBwJrgHOxXyYyS7OYKO09jCPH3nK_1mA_3kDbkffVokiDcHTmSRujUF1l7pIzvYHfL9h-MmNL55nw0kAHFUG_dpu9WM2D-vycVjLPnY_YucQ.jpg"
+     "photo": "https://cdn4.telesco.pe/file/nd7whE42YZ5vIqGW9kgTiJyooBusmvILDfcBNlH0CEqATY1-6yeuIZVFGXD1WjWv3xXFcx2-eAG-0g6DNMeQ8egpx4djmevoHQ_quFC1GNXIhp0e5_KB9C_VO4FDTYTUF29aaWxLlifs-uLtgP2rp3qOz0zwaGN8ghycrKuB28dULDzZkOvRtETtJ_KokykIX3Xgi1jg-8KdwLcP0oKgUsgKiMIzcX8H-9g7g1LGE4c6uZ9_aJzveQ7qp6k-ofIgF5-UMHczhxYB0X6neikXPTIuoBYU6vOycY_TaOVwjqC_lUKZlBvvAvGFYBZEMGTznrc7wp7nooQ4XjvxcDrmiA.jpg"
     },
     "endAt": "2026-12-20T13:33:47+00:00",
     "finished": true,
@@ -3440,8 +3440,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-29T16:50:04.107Z",
-  "error": "телеграм недоступен (повтор через 5 минут)"
+  "at": "2026-12-29T17:30:04.818Z"
  },
  "vk": {
   "posts": [
@@ -4542,7 +4541,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-29T16:50:04.107Z",
+  "at": "2026-12-29T17:30:04.818Z",
   "via": "widget"
  }
 };
