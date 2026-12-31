@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-31T12:30:04.751Z",
+ "updated": "2026-12-31T19:50:04.572Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -355,7 +355,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-31T12:30:04.751Z"
+   "at": "2026-12-31T19:50:04.572Z"
   },
   "fbl": {
    "standings": [
@@ -1329,7 +1329,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-31T12:30:04.751Z"
+   "at": "2026-12-31T19:50:04.572Z"
   },
   "cup": {
    "standings": [],
@@ -1360,7 +1360,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-31T12:30:04.751Z"
+   "at": "2026-12-31T19:50:04.572Z"
   }
  },
  "telegram": {
@@ -3303,7 +3303,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2331,
-     "photo": "https://cdn4.telesco.pe/file/guhSsHrU6xxpncQyalqLlcOh1Y288aULM36vdAWQbioNuSt6MPHRZTjCQg8XkbfEANcRFhqOZVfF0AkS_BNBy0SgygzyrtpiRMz5GTA6RxqAyR0XbJZ6QlemcZ5_X4JbEgq_OH8Lp7Dwj1QJuIbODhoXp4Plyvoomx6Prm8EwDd1UEVjKPAmkeRhsT8nha6MuJFEz3ypmHbesW0A2DdXpe7S7SNuQwqZLXt6-ycbbDzLyq2mXxOSI-kpx5A3EaHSoc08Oi6sPhpJYEM-sQuPeSQ_8AVyW-g4I0m8_T1gEvnz2iQ-CqVUdH2kNG0IALEQgxYbneDtLJxzt1GJsaKy7w.jpg"
+     "photo": "https://cdn4.telesco.pe/file/v_Y9C8EQv4HHbsKgioj8FM1LPMiKj0i8fFSQvDvHwnChrOfVU1xhmpcEd9npX8zuQez03veR5ur92_BBz5VsysiF0waZmwivBI7JCY4OdB6yNtt0AReaeYL9zIp1WshuhYQ0ud7tDza9oEbusCJVW_t7y7tHnOGacV4fQw0VUiCmgaKN8TnClettxVj20o-aIjq4GZ-WVIG_oW4TJT4w5Z1bTYpFQ8YozwkzoBNjoflw1ZowdWp2F0LMzT-drDOpANKAyzgtH5PxS8FnLHT7B9FmeA5r7ZusNouQeMgWJPeraPQK8uRty3t46YJzBn2YNRhwdBBKR1MLWiUY0awq5g.jpg"
     },
     "stream": "https://vk.ru/wall-218166313_2510",
     "endAt": "2026-12-16T14:19:47+00:00",
@@ -3392,7 +3392,7 @@ const AUTO = {
     "announced": true,
     "lineupPost": {
      "id": 2354,
-     "photo": "https://cdn4.telesco.pe/file/pP8UlX2zh_t_JK4N4g3gnztxPWL-WOmSguw3w9p2jdAq1yh8IqycbmHs1ijHVXQGsGv4GWyE2kO5ojwmVnxVX3T2I5DSWAq7jlp21Q8iRmVNUWUexjWuWbnQf5fyZqJveIdPgUnPK2cwVKJ4B-uu9FPz4Uhg96oyfHDX65WjmoQZ38xsm2wrStHIdrdZAmaq9xblzWUu7ekcaATC7U8nIEQ3ipgwuVmAGo-mMv36mUAzwLSWdUWGBkmo4ALy4roS1pcsAq-k86pfQ26Awgc6PEcWhLp4Xm6GUZHW7X0Vzwqk6aOiiBRfwGyYH0R0Xwi51ZEcnoEDlY7X9tICd66S_g.jpg"
+     "photo": "https://cdn4.telesco.pe/file/ivoJbHFJbLr1_SYLLhqFaWJZJ4uwUrnm1eL7Fj_xhrIm0IAtZU3JE2nO5iwQ5lUNQshdjLis5C0thuOuVRxB49snPK1WNXv-RhOWDkLQcmDfOCplygHkr_UprDP709Pa3eoPl8B42_WZ31icOTgoxdflj5YK1hT_CtxSfgHLFn5EDllTWUCydlGJv_rpQObQnVlR052fn1Q9StrB4kQt_UHifXTWwj1yhY7F7fQ0oNSr1kz-tSBHlz8bd7N3B42F_AEVTWhTGmyNinuQHSQDqr6OmcMG4Rkn3Ff_PQOHLbSj5UQNt8Ba2l3r6WBOveyKOfV5v6LYNWr9Ka3MO7XASQ.jpg"
     },
     "endAt": "2026-12-20T13:33:47+00:00",
     "finished": true,
@@ -3462,7 +3462,8 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-31T12:30:04.751Z"
+  "at": "2026-12-31T19:50:04.572Z",
+  "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
@@ -4609,7 +4610,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-31T12:30:04.751Z",
+  "at": "2026-12-31T19:50:04.572Z",
   "via": "widget"
  }
 };
