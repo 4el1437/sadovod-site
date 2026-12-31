@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2026-12-30T23:40:04.173Z",
+ "updated": "2026-12-31T09:40:04.654Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -355,7 +355,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-30T23:40:04.173Z"
+   "at": "2026-12-31T09:40:04.654Z"
   },
   "fbl": {
    "standings": [
@@ -1329,7 +1329,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-30T23:40:04.173Z"
+   "at": "2026-12-31T09:40:04.654Z"
   },
   "cup": {
    "standings": [],
@@ -1360,7 +1360,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2026-12-30T23:40:04.173Z"
+   "at": "2026-12-31T09:40:04.654Z"
   }
  },
  "telegram": {
@@ -3462,11 +3462,44 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2026-12-30T23:40:04.173Z",
+  "at": "2026-12-31T09:40:04.654Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
   "posts": [
+   {
+    "id": 4145,
+    "date": "2026-12-31T09:31:35.000Z",
+    "text": "Давненько у нас не было фотографий, исправляемся!☺📷\n\nУже добавили новый альбом с игры ФК Садовод - KILLPRICE⚽\nhttps://vk.ru/album-214784904_311250015👈🏻",
+    "photos": [
+     {
+      "big": "https://sun9-15.userapi.com/impg/fPZJNX4r2CfnvxXoWE6VHSBio-tRGqxQjUoaFw/BW72M4cdsjM.jpg?size=402x604&quality=95&sign=de2b0c194f1cf13fb516da8c377780e7&type=album",
+      "small": "https://sun9-15.userapi.com/impg/fPZJNX4r2CfnvxXoWE6VHSBio-tRGqxQjUoaFw/BW72M4cdsjM.jpg?size=402x604&quality=95&sign=de2b0c194f1cf13fb516da8c377780e7&type=album"
+     },
+     {
+      "big": "https://sun9-37.userapi.com/impg/r_wmzdON8D8lPbL8GfGvSoyvbGnmB5zSgTk8cA/ps2g24s_pEc.jpg?size=604x401&quality=95&sign=6c8979ea2bcc446c6ddbdd0a7c482204&type=album",
+      "small": "https://sun9-37.userapi.com/impg/r_wmzdON8D8lPbL8GfGvSoyvbGnmB5zSgTk8cA/ps2g24s_pEc.jpg?size=604x401&quality=95&sign=6c8979ea2bcc446c6ddbdd0a7c482204&type=album"
+     },
+     {
+      "big": "https://sun9-63.userapi.com/impg/6ZLAokUtpt2HJ--Dw5NA4gc2saAYAlwq8AcjDQ/7t0I2b4CCqE.jpg?size=604x402&quality=95&sign=888296516e938fb03c7b2add3ed45bcf&type=album",
+      "small": "https://sun9-63.userapi.com/impg/6ZLAokUtpt2HJ--Dw5NA4gc2saAYAlwq8AcjDQ/7t0I2b4CCqE.jpg?size=604x402&quality=95&sign=888296516e938fb03c7b2add3ed45bcf&type=album"
+     },
+     {
+      "big": "https://sun9-72.userapi.com/impg/mONIqU54jM1YuqV098g5gg2AMLknYGDGpDKYNg/W30U8IqJy6s.jpg?size=402x604&quality=95&sign=7015ace05bf0a2b6617183925d41ab27&type=album",
+      "small": "https://sun9-72.userapi.com/impg/mONIqU54jM1YuqV098g5gg2AMLknYGDGpDKYNg/W30U8IqJy6s.jpg?size=402x604&quality=95&sign=7015ace05bf0a2b6617183925d41ab27&type=album"
+     },
+     {
+      "big": "https://sun9-51.userapi.com/impg/j5ML6uYwdPnG_SHx-w0hZsoX65XAGGCyuXCV0A/vgP3yr4eGJc.jpg?size=604x402&quality=95&sign=11205d563b7415bb12a83c6095551b66&type=album",
+      "small": "https://sun9-51.userapi.com/impg/j5ML6uYwdPnG_SHx-w0hZsoX65XAGGCyuXCV0A/vgP3yr4eGJc.jpg?size=604x402&quality=95&sign=11205d563b7415bb12a83c6095551b66&type=album"
+     },
+     {
+      "big": "https://sun9-39.userapi.com/impg/v-sn9xBbOntmY8GhewcldBEgrlN7XfIhkqQlyA/SK9tvATjIsk.jpg?size=402x604&quality=95&sign=73fc10e3ec211ddd4a649e1f88b71051&type=album",
+      "small": "https://sun9-39.userapi.com/impg/v-sn9xBbOntmY8GhewcldBEgrlN7XfIhkqQlyA/SK9tvATjIsk.jpg?size=402x604&quality=95&sign=73fc10e3ec211ddd4a649e1f88b71051&type=album"
+     }
+    ],
+    "video": null,
+    "link": "https://vk.ru/wall-214784904_4145"
+   },
    {
     "id": 4143,
     "date": "2026-12-28T17:15:32.000Z",
@@ -4564,7 +4597,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2026-12-30T23:40:04.173Z",
+  "at": "2026-12-31T09:40:04.654Z",
   "via": "widget"
  }
 };
