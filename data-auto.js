@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом update.js — не редактируйте вручную.
 // Ручные правки делайте в data.js (MANUAL_MATCHES / MANUAL_STANDINGS).
 const AUTO = {
- "updated": "2027-01-01T22:30:04.714Z",
+ "updated": "2027-01-02T00:00:05.350Z",
  "tournaments": {
   "city": {
    "standings": [
@@ -355,7 +355,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2027-01-01T22:30:04.714Z"
+   "at": "2027-01-02T00:00:05.350Z"
   },
   "fbl": {
    "standings": [
@@ -1326,10 +1326,21 @@ const AUTO = {
      "venue": "Красноярский автотранспортный техникум",
      "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
      "round": ""
+    },
+    {
+     "id": "vs-2027-01-11-Красноярский автотранспортный техникум",
+     "date": "2027-01-11",
+     "time": "20:00",
+     "home": "Красноярский автотранспортный техникум",
+     "away": "СФУ",
+     "score": null,
+     "venue": "Красноярский автотранспортный техникум",
+     "link": "https://vsport.su/football/football-corporate/2-divizion-[fbl]---korporativnaia-futbolnaia-liga-2026272765/",
+     "round": ""
     }
    ],
    "ok": true,
-   "at": "2027-01-01T22:30:04.714Z"
+   "at": "2027-01-02T00:00:05.350Z"
   },
   "cup": {
    "standings": [],
@@ -1360,7 +1371,7 @@ const AUTO = {
     }
    ],
    "ok": true,
-   "at": "2027-01-01T22:30:04.714Z"
+   "at": "2027-01-02T00:00:05.350Z"
   }
  },
  "telegram": {
@@ -3462,7 +3473,7 @@ const AUTO = {
   ],
   "ok": true,
   "via": "github",
-  "at": "2027-01-01T22:30:04.714Z",
+  "at": "2027-01-02T00:00:05.350Z",
   "error": "телеграм недоступен (повтор через 5 минут)"
  },
  "vk": {
@@ -4610,7 +4621,7 @@ const AUTO = {
   ],
   "albums": [],
   "ok": true,
-  "at": "2027-01-01T22:30:04.714Z",
+  "at": "2027-01-02T00:00:05.350Z",
   "via": "widget"
  }
 };
